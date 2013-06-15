@@ -1,0 +1,26 @@
+This Page describes setup and important usage information about development environment.
+
+# Entwickler VM Installation
+
+We develop in an Ubuntu VM.
+Setup by: Benjamin Müller and Sandra Weber
+
+1. Download and install Oracle VM VirtualBox:
+https://www.virtualbox.org/wiki/Downloads
+
+2. Copy the VM from:
+TODO URL ergänzen
+
+# VM Configuration (Personalization)
+
+After copying the VM and starting it you have to personalize your VM as follows:
+
+1. Setting your GIT account username and email to use, type the following in the command line:
+
+  > git config --global user.name "yourgitusername"
+
+  > git config --global user.email "youremail@yourdomian.com"
+
+That's it so far.
+
+Remark: As soon as this procedure becomes more difficult, we should introduce a script for personalising the VM.

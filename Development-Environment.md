@@ -1,6 +1,6 @@
 This Page describes setup and important usage information about development environment.
 
-# Entwickler VM Installation
+# VM Installation
 
 We develop in an Ubuntu VM.
 Setup by: Benjamin Müller and Sandra Weber
@@ -24,3 +24,17 @@ After copying the VM and starting it you have to personalize your VM as follows:
 That's it so far.
 
 Remark: As soon as this procedure becomes more difficult, we should introduce a script for personalising the VM.
+
+# GIT Usage
+
+As a repository we use GIT on github.
+
+Our repository is located here:
+https://github.com/forkch/ngUSD
+
+The eclipse installation has EGit as plugin installed for checkouts and commits directly from the IDE.
+Sometimes we probably will also have to use command line GIT tooling.
+
+## Important GIT commands
+We will document important GIT commands that we need here.
+

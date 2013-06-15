@@ -38,3 +38,19 @@ Sometimes we probably will also have to use command line GIT tooling.
 ## Important GIT commands
 We will document important GIT commands that we need here.
 
+### Checkout latest changes from repository
+
+  > git pull
+
+### Commit your changes to the repository
+
+1. adding your changes
+  > git add <dateiname>
+  > git add *
+
+2. commiting your changes
+  > git commit -m "some description of your commit"
+
+3. pushing all your commits to the remote repository 
+  > git push origin master 
+

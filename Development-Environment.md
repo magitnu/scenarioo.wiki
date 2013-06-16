@@ -54,3 +54,7 @@ We will document important GIT commands that we need here.
 3. pushing all your commits to the remote repository 
   > git push origin master 
 
+## Howto use Yeoman, Grunt, Bower
+
+See http://yeoman.io/ for installation
+

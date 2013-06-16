@@ -60,5 +60,9 @@ We will document important GIT commands that we need here.
 
 ## Howto use Yeoman, Grunt, Bower
 
-See http://yeoman.io/ for installation
+For installations see: http://yeoman.io/ (on our VM just run the update script)
+
+For usage with angular JS see the following recommended tutorial:
+http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
+
 

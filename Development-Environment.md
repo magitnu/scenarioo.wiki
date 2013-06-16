@@ -69,12 +69,14 @@ http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
 
 Go to the client directory ~/Code/ngUSD/ngUSD-client
 
-Run the following command to build:
+Building:
 > bower install
 
-Run the following command to run the server:
-> grunt server
+Running e2e webtests with karma:
+> grunt karma
 
+Running client on webserver:
+> grunt server
 
 
 

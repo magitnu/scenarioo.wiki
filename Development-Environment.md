@@ -59,23 +59,26 @@ We will document important GIT commands that we need here.
 3. pushing all your commits to the remote repository 
   > git push origin master 
 
-## Howto use Yeoman, Grunt, Bower
+# Howto use Yeoman, Grunt, Bower, Karma for Angular JS client
 
 For installations see: http://yeoman.io/ (on our VM just run the update script)
 For usage with angular JS see the following recommended tutorial:
 http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
 
-### Compiling and running the client with bower & grunt
+## How to build, test and run the client
 
 Go to the client directory ~/Code/ngUSD/ngUSD-client
 
-Building:
+### Build the client
+Use following command on command line
 > bower install
 
-Running e2e webtests with karma:
+### Running e2e webtests with karma
+Use following command on command line
 > grunt karma
 
-Running client on webserver:
+### Start webserver with client
+Use following command on command line
 > grunt server
 
 

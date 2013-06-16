@@ -25,6 +25,10 @@ That's it so far.
 
 Remark: As soon as this procedure becomes more difficult, we should introduce a script for personalising the VM.
 
+# VM Updates
+
+Important changes to the VM will be shared between developers as VM upodate scripts, you can find these in our git repository under ~/Code/ngUSD/vm-setup-scripts. Just update the folder and run all scripts in alphabetical/temporal-order.
+
 # GIT Usage
 
 As a repository we use GIT on github.

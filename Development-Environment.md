@@ -48,9 +48,10 @@ We will document important GIT commands that we need here.
 
 ### Commit your changes to the repository
 
-1. adding your changes
+1. adding/removing files to the index::
   > git add <dateiname>
   > git add *
+  > git rm <dateiname>
 
 2. commiting your changes
   > git commit -m "some description of your commit"
@@ -61,8 +62,19 @@ We will document important GIT commands that we need here.
 ## Howto use Yeoman, Grunt, Bower
 
 For installations see: http://yeoman.io/ (on our VM just run the update script)
-
 For usage with angular JS see the following recommended tutorial:
 http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
+
+### Compiling and running the client with bower & grunt
+
+Go to the client directory ~/Code/ngUSD/ngUSD-client
+
+Run the following command to build:
+> bower install
+
+Run the following command to run the server:
+> grunt server
+
+
 
 

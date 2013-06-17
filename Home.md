@@ -14,5 +14,5 @@ Coming soon.... you will find information about how to download the latest relea
 * [Setup and Usage](wiki/Development-Environment)
 
 ### Technologies
-* [AngularJS](wiki/tech/angularjs)
+* [AngularJS](wiki/angularjs)
 * [RESTful Webservices with "JBoss resteasy"](wiki/tech/restful_with_resteasy)

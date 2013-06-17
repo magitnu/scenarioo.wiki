@@ -13,3 +13,7 @@ Coming soon.... you will find information about how to download the latest relea
 
 [Development Environment - Setup and Usage](wiki/Development-Environment)
 
+### Technologies
+
+[AngularJS](wiki/tech/angularjs)
+

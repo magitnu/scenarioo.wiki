@@ -15,4 +15,4 @@ Coming soon.... you will find information about how to download the latest relea
 
 ### Technologies
 * [AngularJS](wiki/angularjs)
-* [RESTful Webservices with "JBoss resteasy"](wiki/tech/restful_with_resteasy)
+* [RESTful Webservices with "JBoss resteasy"](wiki/REST-services-with-RESTeasy)

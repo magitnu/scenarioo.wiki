@@ -64,6 +64,7 @@ After execution of the appropriate VM-Updatescript there are three graphical git
   * gitk : Very rich functionality
   * gitg : Simple git interface
   * giggle : more of a git viewer to review changes in the files graphically
+
 # Howto use Yeoman, Grunt, Bower, Karma for Angular JS client
 
 For installations see: http://yeoman.io/ (on our VM just run the update script)

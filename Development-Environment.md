@@ -75,6 +75,10 @@ http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
 
 Go to the client directory ~/Code/ngUSD/ngUSD-client
 
+### Download needed node.js modules
+Use following command on command line
+> npm install
+
 ### Build the client
 Use following command on command line
 > bower install

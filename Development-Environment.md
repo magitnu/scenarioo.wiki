@@ -82,4 +82,9 @@ Use following command on command line
 > grunt server
 
 
+# REST implementation
+## compilation problems, wadl modifications
+1. select ngusd-web/Run As/Maven clean
+2. select ngusd-web/Run As/Maven generate-sources
+3. done
 

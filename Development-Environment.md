@@ -59,6 +59,11 @@ We will document important GIT commands that we need here.
 3. pushing all your commits to the remote repository 
   > git push origin master 
 
+## Graphical GIT-Tools
+After execution of the appropriate VM-Updatescript there are three graphical git tools installed
+  * gitk : Very rich functionality
+  * gitg : Simple git interface
+  * giggle : more of a git viewer to review changes in the files graphically
 # Howto use Yeoman, Grunt, Bower, Karma for Angular JS client
 
 For installations see: http://yeoman.io/ (on our VM just run the update script)

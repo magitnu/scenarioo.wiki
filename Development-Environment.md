@@ -93,13 +93,8 @@ Use following command on command line
 
 ## Files:
 Files:
-/ngUSD-server/src/main/wadl/examples.wadl
-defines our REST services -> 
-/ngUSD-server/src/main/resources/rest/xsd/examples.xsd
-defines data structure for POST requests and responses
-/ngUSD-server/src/main/java/org/ngusd/rest/examples/EchoImpl.java
-rest service implementation
-/ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/Echo.java
-generated service interface
-/ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/model/EchoItem.java
-generated data structure, from examples.xsd
+ - /ngUSD-server/src/main/wadl/examples.wadl defines our REST services -> 
+ - /ngUSD-server/src/main/resources/rest/xsd/examples.xsd defines data structure for POST requests and responses
+ - /ngUSD-server/src/main/java/org/ngusd/rest/examples/EchoImpl.java rest service implementation
+ - /ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/Echo.java generated service interface
+ - /ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/model/EchoItem.java generated data structure, from examples.xsd

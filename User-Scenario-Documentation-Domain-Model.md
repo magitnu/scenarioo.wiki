@@ -13,7 +13,7 @@ This directly maps to the resources that are available from server.
 The following examples show the most important URLs for accessing our rest services. This demonstartes how these URLs are consistently structured in our application.
 
 * Getting all branches:
-[http://localhost:8080/ngusd/rest/branches]
+[http://localhost:8080/ngusd/rest/branches](http://localhost:8080/ngusd/rest/branches)
 
 * Getting usecases and scenarios of a specific build:
 [http://localhost:8080/ngusd/rest/branches/{branchName}/builds/{buildName}/usecases/]

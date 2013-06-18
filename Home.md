@@ -10,8 +10,8 @@ ngUSD is an education project by some developers from Switzerland to develop a w
 Coming soon.... you will find information about how to download the latest release and about how to configure and use it here.
 
 ## Developer Information
-### Development Environment
-* [Setup and Usage](wiki/Development-Environment)
+* [Development Environment - Setup and Usage](wiki/Development-Environment)
+* [User Scenario Documentation Domain Model](wiki/User Scenario Documentation Domain Model]
 
 ### Technologies
 * [AngularJS](wiki/angularjs)

@@ -6,7 +6,7 @@ The following picture shows our most basic domain model.
 
 # RESTful services URLs
 
-The following most important
+The following examples show the most important URLs for accessing our rest services. This demonstartes how these URLs are consistently structured in our application.
 
 * Getting all branches:
 http://localhost:8080/rest/branches/
@@ -20,7 +20,7 @@ http://localhost:8080/rest/branches/{branchName}/builds/{buildName}/usecases/
 * Getting details for a specific page step:
 /rest/branches/{branchId}/builds/{buildName}/usecases/{usecaseName}/scenarios/{scenarioName}/pages/{pageName}/{pageOccurenceInScenario}/steps/{stepIndex}
 
-* Getting details for a specific page step with matching names that changed by taking the most similar name:
+* Getting details for a specific page step with matching the names in the URL when they changed by taking the most similar name:
 /rest/branches/{branchId}/builds/{buildName}/usecases/{usecaseName}/scenarios/{scenarioName}/searchSimilar
 
 

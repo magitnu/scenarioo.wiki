@@ -4,6 +4,8 @@ This page describes the domain model of our user scenario documentation, which d
 
 The following picture shows our most basic domain model.
 
+This directly maps to the resources that are available from server.
+
 # RESTful services URLs
 
 The following examples show the most important URLs for accessing our rest services. This demonstartes how these URLs are consistently structured in our application.

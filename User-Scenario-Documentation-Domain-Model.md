@@ -39,21 +39,17 @@ where ...
   * in use case view: /{useCaseName}/{scenarioName}
   * in step view: /{useCaseName}/{scenarioName}/pageName}/{indexOfOccurenceOfThisPageInScenario}/{stepIndex}
 * [queryParameters] are optional query parmameters in the URL, the following things may be passed as query parameters:
-  * branch = the name of the branch to browse in (by default "trunk2 is selected, or whatever was last selected in the user session)
-  * build = the name of the buils to browse in (by default "latest"
-
+  * branch = the name of the branch to browse in (by default "trunk" is selected, or whatever was last selected in the user session)
+  * build = the name of the build to browse in (by default "current")
 
 Some client URL examples:
  * localhost:9000/useCase/BrowsingShopItems
- * localhost:9000/step/BrowsingShopItems/buying_3_cds/basketOverviewPage/3/2  (which means that the user is the 3rd time on the basket overview page and doing the second interaction step)
+ * localhost:9000/step/BrowsingShopItems/buying_3_cds/basketOverviewPage/3/2<br/>this means that the user is the 3rd time on the basket overview page and doing the second interaction step
+ * localhost:9000/scenario/BrowsingShopItems/buying_3_cds?branch=februar_release&build=v2.1.1<br/>
+   This is a link to a specific build on a specific branch
 
 # Webapplication configuration
 
 The following things should be configurable (on the server):
 * name of the build to select by default
 * name of the trunk to select by default
-
-
-
-
-

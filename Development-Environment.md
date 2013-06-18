@@ -90,21 +90,3 @@ Use following command on command line
 ### Start webserver with client
 Use following command on command line
 > grunt server
-
-
-# REST implementation
-## compilation problems, wadl modifications, execute in eclipse:
-1. select ngUSD-server/Run As/Maven clean
-2. select ngUSD-server/Run As/Maven generate-sources
-3. done
-
- - manual test: http://localhost:8080/ngUSD-server/rest/echo?resourceParam=x&methodParam=y 
- - request/response monitoring: use Eclipse/Window/Preferences/Run-Debug/TCP-IP Monitor
-
-## Files:
-Files:
- - /ngUSD-server/src/main/wadl/examples.wadl defines our REST services -> 
- - /ngUSD-server/src/main/resources/rest/xsd/examples.xsd defines data structure for POST requests and responses
- - /ngUSD-server/src/main/java/org/ngusd/rest/examples/EchoImpl.java rest service implementation
- - /ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/Echo.java generated service interface
- - /ngUSD-server/target/generated-sources/cxf/org/ngusd/rest/generated/examples/model/EchoItem.java generated data structure, from examples.xsd

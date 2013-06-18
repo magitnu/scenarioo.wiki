@@ -4,11 +4,19 @@ This page describes the domain model of our user scenario documentation, which d
 
 The following picture shows our most basic domain model.
 
-
-
 # URL Patterns for accessing REST resources
 
-TODO
+The REST services URL pathes are structured as follows:
+
+* Getting all branches:
+http://localhost:8080/rest/branches/
+
+* Getting usecases and scenarios of a specific build:
+http://localhost:8080/rest/branches/{branchName}/builds/{buildName}/usecases/
+
+* Getting pages and steps of a use case scenario:
+/rest/branches/{branchId}/builds/{buildId}/usecases/{usecaseId}/scenarios/{scenarioId}/pages/
+
 
 # URLs in client
 

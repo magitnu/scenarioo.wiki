@@ -3,7 +3,7 @@ This page describes the domain model of our user scenario documentation, which d
 # Domain Model Objects
 
 The following picture shows our most basic domain model.
-![the domain model, with most importan resource objects](/wiki/ngUSD-domain-model.png)
+![the domain model with most importan resource objects](ngUSD-domain-model.png)
 
 This directly maps to the resources that are available from server.
 

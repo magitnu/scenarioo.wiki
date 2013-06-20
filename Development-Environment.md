@@ -83,9 +83,12 @@ Use following command on command line
 Use following command on command line
 > bower install
 
-### Running e2e webtests with karma
+### Running webtests with karma
 Use following command on command line
 > grunt karma
+
+Or create a run-target in webstorm:
+http://blog.jdriven.com/2013/05/integrating-karma-testacular-test-runner-in-webstorm-idea/
 
 ### Start webserver with client
 Use following command on command line

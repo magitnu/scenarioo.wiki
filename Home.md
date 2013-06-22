@@ -11,7 +11,7 @@ Coming soon.... you will find information about how to download the latest relea
 
 ## Developer Information
 * [Development Environment - Setup and Usage](wiki/Development-Environment)
-* [User Scenario Documentation Domain Model](wiki/User Scenario Documentation Domain Model)
+* [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
 
 ### Technologies
 * [AngularJS](wiki/angularjs)

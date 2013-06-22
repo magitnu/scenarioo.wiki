@@ -27,7 +27,7 @@ Remark: As soon as this procedure becomes more difficult, we should introduce a 
 
 # VM Updates
 
-Important changes to the VM will be shared between developers as VM upodate scripts, you can find these in our git repository under ~/Code/ngUSD/vm-setup-scripts. Just update the folder and run all scripts in alphabetical/temporal-order.
+Important changes to the VM will be shared between developers as VM update scripts, you can find these in our git repository under ~/Code/ngUSD/vm-setup-scripts. Just update the folder and run all scripts in alphabetical/temporal-order.
 
 # GIT Usage
 
@@ -37,6 +37,10 @@ Our repository is located here:
 https://github.com/forkch/ngUSD
 
 The eclipse installation has EGit as plugin installed for checkouts and commits directly from the IDE.
+But this is not recommended to use since we had a lot of problems with using it.
+
+Better is the integration of GIT in the WebStorms development IDE, it is recommended to use this, also for commiting changes outside of the client.
+
 Sometimes we probably will also have to use command line GIT tooling.
 
 ## Important GIT commands
@@ -48,15 +52,18 @@ We will document important GIT commands that we need here.
 
 ### Commit your changes to the repository
 
-1. adding/removing files to the index::
+1. adding/removing files to the index:
+
   > git add <dateiname>
   > git add *
   > git rm <dateiname>
 
 2. commiting your changes
+
   > git commit -m "some description of your commit"
 
-3. pushing all your commits to the remote repository 
+3. pushing all your commits to the remote repository
+ 
   > git push origin master 
 
 ## Graphical GIT-Tools
@@ -92,4 +99,7 @@ http://blog.jdriven.com/2013/05/integrating-karma-testacular-test-runner-in-webs
 
 ### Start webserver with client
 Use following command on command line
-> grunt server
+> grunt proxy server
+
+The proxy is needed to proxy the REST calls to the tomcat server where the REST services are running.
+

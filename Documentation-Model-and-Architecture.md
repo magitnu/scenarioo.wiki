@@ -1,4 +1,4 @@
-This page describes the domain model of our user scenario documentation, which directly maps to the REST services associated with it.
+This page describes the domain model of our user scenario documentation.
 
 # Domain Model Objects
 

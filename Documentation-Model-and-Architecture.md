@@ -2,11 +2,19 @@ This page describes the domain model of our user scenario documentation.
 
 # Domain Model Objects
 
-The following picture shows our most basic domain model.
+The following picture shows our most basic domain model, which corresponds to the input model of the files delivered by the build system or by the ui tests as input to the ngUSD-webapplication-server.
 
 ![the domain model with most importan resource objects](ngUSD-domain-model.png)
 
-This directly maps to the resources that are available from server.
+
+## Builds: May be tagged using links in the filesystem
+One important speciality to mention are the build directories:
+Using simple links in the filesystem it should be possible to link a build under a different name.
+This gives the users the possibility to give important builds a tag and make such builds available under a unique name (some useful examples: "current" for the latest build that was successful or just "latest" for the latest no matter whether it was successful or not)
+
+Links on unix filesystem may simply be set using the following command:
+> ln -sf <destination-dir> <link-name>
+
 
 # RESTful services URLs
 

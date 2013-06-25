@@ -13,7 +13,7 @@ Using simple links in the filesystem it should be possible to link a build under
 This gives the users the possibility to give important builds a tag and make such builds available under a unique name (some useful examples: "current" for the latest build that was successful or just "latest" for the latest no matter whether it was successful or not)
 
 Links on unix filesystem may simply be set using the following command:
-> ln -sf <destination-dir> <link-name>
+> ln -sf {destination-dir} {link-name}
 
 
 # RESTful services URLs

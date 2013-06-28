@@ -16,3 +16,6 @@ Using this approach the grunt webserver has to be started using **grunt proxy se
 To access RESTful resources from the client use the ngResource service provided by angular.
 
 http://docs.angularjs.org/api/ngResource.$resource
+
+# Use YO to generate new components
+Enter **/yo/** and select the generator you need (e.g. controller).

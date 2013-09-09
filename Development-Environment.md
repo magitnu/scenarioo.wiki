@@ -21,7 +21,7 @@ After copying the VM and starting it you have to personalize your VM as follows:
 
   > git config --global user.email "youremail@yourdomian.com"
 
-That's it so far.
+That's it so far. You can check the config settings with `git config -l`:
 
 Remark: As soon as this procedure becomes more difficult, we should introduce a script for personalising the VM.
 
@@ -106,4 +106,3 @@ Use following command on command line
 > grunt proxy server
 
 The proxy is needed to proxy the REST calls to the tomcat server where the REST services are running.
-

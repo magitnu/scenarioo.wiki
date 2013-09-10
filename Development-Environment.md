@@ -111,4 +111,5 @@ The proxy is needed to proxy the REST calls to the tomcat server where the REST 
 
 The following command creates a war file under `~/Code/ngUSD/ngUSD-server/build/libs` which contains the server and the client code.
 > cd ~/Code/ngUSD/ngUSD-server
+
 > gradle war

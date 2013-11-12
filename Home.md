@@ -1,3 +1,5 @@
+Scenarioo: Automated documentation of applications through UI tests
+
 # What is Scenarioo?
 
 Scenarioo is two things:

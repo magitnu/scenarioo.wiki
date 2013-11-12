@@ -1,8 +1,8 @@
-Scenarioo: Automated documentation of applications through UI tests
-
 # What is Scenarioo?
 
-Scenarioo is two things:
+Scenarioo = Automated documentation of your applications through UI tests.
+
+Technically speaking Scenarioo provides to you two things:
 
 1. A **webapplication to browse "User Scenario Documentations", which are documentations generated automatically from your UI tests (e.g. by Selenium) to document the functionality of your software by step-by-step screenshots.** The webapplication makes such "user scenarios" visible and browsable to anybody that might be interessted in it in your project (developers, requirement engineers, customers, testers, technical support and who ever might be interessted in current screenshots and user scenarios of your software).
 

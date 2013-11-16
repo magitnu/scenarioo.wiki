@@ -6,7 +6,7 @@ A so called "User Scenario Documentation" generated and visualized using Scenari
 
 Technically speaking Scenarioo provides two things:
 
-1. A **webapplication to browse such automatically generated "User Scenario Documentations"** The webapplication makes the relevant (=tested) "user scenarios" visible and browsable to anybody that might be interessted in it in your project, like: developers, requirement engineers, customers, testers, technical support and who ever might be interessted in current step-by-step screenshots and user scenarios of your software.
+1. A **webapplication to browse such automatically generated "User Scenario Documentations"** The webapplication makes the relevant (=tested) "user scenarios" visible and browsable to anybody that might be interessted in it in your project such as: developers, requirement engineers, customers, testers, technical support and who ever might be interessted in current step-by-step screenshots and user scenarios of your software.
 
 2. **A simple JAVA API library (more languages to be supported later) to easily generate such "User Scenario Documentations" directly from your UI tests.**
 

@@ -94,9 +94,15 @@ Use following command on command line
 Use following command on command line
 > bower install
 
-### Running webtests with karma
-Use following command on command line
-> grunt karma
+Make sure you execute this line the first time you check out the code or after moving the client directory:
+> grunt build --force
+
+### Run unit tests
+Run them once:
+> grunt test:unit
+
+Run them every time a file changes:
+> grund test:unitwatch
 
 Or create a run-target in webstorm:
 http://blog.jdriven.com/2013/05/integrating-karma-testacular-test-runner-in-webstorm-idea/

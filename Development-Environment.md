@@ -84,14 +84,14 @@ http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
 
 ## How to build, test and run the client
 
-Go to the client directory ~/Code/ngUSD/ngUSD-client
+Go to the client directory ~/Code/scenarioo/scenarioo-client
 
 ### Download needed node.js modules
-Use following command on command line
+Installs dependencies (mainly tools) as configured in package.json.
 > npm install
 
-### Build the client
-Use following command on command line
+### Download client dependencies
+Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json.
 > bower install
 
 Make sure you execute this line the first time you check out the code or after moving the client directory:
@@ -107,14 +107,11 @@ Run them every time a file changes:
 Or create a run-target in webstorm:
 http://blog.jdriven.com/2013/05/integrating-karma-testacular-test-runner-in-webstorm-idea/
 
-### Start webserver with client
-Use following command on command line
-> grunt proxy server
-
-The proxy is needed to proxy the REST calls to the tomcat server where the REST services are running.
+### Start client for development
+If you use this command, each client file change is monitored and the browser is automatically updated.
+> grunt server
 
 # Build WAR file for Server deployement
-
 The following command creates a war file under `~/Code/ngUSD/ngUSD-server/build/libs` which contains the server and the client code.
 > cd ~/Code/ngUSD/ngUSD-server
 

@@ -118,6 +118,8 @@ Name: grunt test:unitwatch
 Program: grunt
 Parameters: test:unitwatch
 Working directory: <scenarioo-client>
+
+run unitwatch by: Tools / grunt test:unitwatch
 ```
 
 # Build WAR file for Server deployement

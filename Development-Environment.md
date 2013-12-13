@@ -102,14 +102,23 @@ Run them once:
 > grunt test:unit
 
 Run them every time a file changes:
-> grund test:unitwatch
+> grunt test:unitwatch
 
-Or create a run-target in webstorm:
-http://blog.jdriven.com/2013/05/integrating-karma-testacular-test-runner-in-webstorm-idea/
+see also [Webstorm](#webstorm)
 
 ### Start client for development
 If you use this command, each client file change is monitored and the browser is automatically updated.
 > grunt server
+
+### Webstorm
+Run unit tests every time a file changes:
+```
+File/Settings ... / External Tools / +
+Name: grunt test:unitwatch
+Program: grunt
+Parameters: test:unitwatch
+Working directory: <scenarioo-client>
+```
 
 # Build WAR file for Server deployement
 The following command creates a war file under `~/Code/ngUSD/ngUSD-server/build/libs` which contains the server and the client code.

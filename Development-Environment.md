@@ -104,7 +104,7 @@ Run them once:
 Run them every time a file changes:
 > grunt test:unitwatch
 
-see also [Webstorm](#webstorm)
+see also [Webstorm](.#webstorm)
 
 ### Start client for development
 If you use this command, each client file change is monitored and the browser is automatically updated.

@@ -18,6 +18,7 @@ Coming soon.... you will find information about how to download the latest relea
 
 ## Developer Information
 * [Development Environment - Setup and Usage](wiki/Development-Environment)
+* [Coding Guidelines](wiki/Coding-Guidelines)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
 
 ### Technologies

@@ -1,5 +1,11 @@
 # JavaScript
 * .js code has to conform to versioned .jshintrc (configure your environment accordingly)
+* The prefix for angular-components (directives, controllers, filters, etc.) is `sc`.
+  * Examples: `scFilterArray`, `scBreadcrumb`
+
+# CSS
+* The prefix for our own CSS classes is `sc`.
+  * Examples: `sc-tree`, `sc-node-label`
 
 # Java
 

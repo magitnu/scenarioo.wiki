@@ -5,9 +5,11 @@ This Page describes setup and important usage information about development envi
 * Java-IDE, i.e. Eclipse, with Lombok Plugin
 * Web-IDE, i.e. WebStorm or your favourite text editor ;-)
 * node.js
+* git
 * ... what else?
 
-# VM Installation
+# Using our virtual machine
+##  VM Installation
 
 We develop in an Ubuntu VM.
 Setup by: Benjamin Müller and Sandra Weber
@@ -18,7 +20,7 @@ https://www.virtualbox.org/wiki/Downloads
 2. Copy the VM from:
 TODO URL ergänzen
 
-# VM Configuration (Personalization)
+##  VM Configuration (Personalization)
 
 After copying the VM and starting it you have to personalize your VM as follows:
 
@@ -32,7 +34,7 @@ That's it so far. You can check the config settings with `git config -l`:
 
 Remark: As soon as this procedure becomes more difficult, we should introduce a script for personalising the VM.
 
-# VM Updates
+## VM Updates
 
 Important changes to the VM will be shared between developers as VM update scripts, you can find these in our git repository under ~/Code/ngUSD/vm-setup-scripts. Just update the folder and run all scripts in alphabetical/temporal-order.
 

@@ -1,5 +1,12 @@
 This Page describes setup and important usage information about development environment.
 
+# Setting up your own development environment
+
+* Java-IDE, i.e. Eclipse, with Lombok Plugin
+* Web-IDE, i.e. WebStorm or your favourite text editor ;-)
+* node.js
+* ... what else?
+
 # VM Installation
 
 We develop in an Ubuntu VM.

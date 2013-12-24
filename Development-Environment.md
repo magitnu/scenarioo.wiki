@@ -6,6 +6,7 @@ This Page describes setup and important usage information about development envi
 * Web-IDE, i.e. WebStorm or your favourite text editor ;-)
 * node.js
 * git
+* gradle
 * ... what else?
 
 # Using our virtual machine

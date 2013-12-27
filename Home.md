@@ -1,4 +1,4 @@
-# What is Scenarioo? What does this repository provide to you?
+# What is Scenarioo?
 
 For a management summary, please see http://www.scenarioo.org
 

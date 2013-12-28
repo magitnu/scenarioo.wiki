@@ -13,9 +13,9 @@ All Scenarioo developers should carefully read this and follow this rules when w
   put some more details about your checkin on following lines ...
    * close issues, when you think that an issue is finished. If possible let it review by a colleague (ask them to review by putting a comment on the issue and assign it, the reviewer will then close the issue after the review)
 
-2. **Coding Guidelines**: your code has to fulfill the Coding Guidelines before pushing to the repository!
+2. **Coding Guidelines**: your code has to fulfill the Scenarioo Coding Guidelines before pushing to the repository: see [Coding Guidelines](wiki/Coding-Guidelines)!
 
-3. **Passing unit tests**: do not push code to the repository before all unit tests are green: both alls Javascript and all Java Unit Tests!
+3. **Passing Unit Tests**: Do not push code to the repository before all unit tests are green: all Javascript and all Java Unit Tests!
 
 
 

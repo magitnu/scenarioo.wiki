@@ -27,9 +27,6 @@ https://github.com/scenarioo/scenarioo/issues
 You can download the latest development build from this location:
 [Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
-Please first check wether the build is in a stable state, before using the latest development release:
-TODO
-
 We will provide latest stable builds milestones as soon as the project has produced the first stable version. Currently only the API and the file format can be assumed to be more or less stable (except for some fields in the entities that are deprecated and will be removed in future versions).
 
 ### Configuration & Usage

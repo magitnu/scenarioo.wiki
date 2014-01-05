@@ -31,18 +31,20 @@ We will provide latest stable builds milestones as soon as the project has produ
 
 ### Configuration & Usage
 
-The JAR-file provides the API for Java to use in your webtests to produce documentation content that the webapplication can browse (see scenarioo- in the github repository for example on how to use it).
+The JAR-file provides the API for Java to use in your Java UI tests to produce documentation content for the scenarioo webapplication: see [scenarioo-docu-generation-example](https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example) in the github repository for example on how to use it.
 
 The webapplication is contained in a WAR file that can be simply deployed to a Java web container (like tomcat). Use the webapplication frontend to configure the documentation directory where the webapplication will read your generated documentation content files from.
 
 Additional information on how to configure and use scenarioo will be added soon here. Please contact us, if you have questions.
 
 ## Developer Information
+Developers should read the following information before starting:
 * [Development Environment - Setup and Usage](wiki/Development-Environment)
 * [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
 * [Coding Guidelines](wiki/Coding-Guidelines)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
 
 ### Technologies
+Scenarioo is based on following technologies:
 * [AngularJS](wiki/angularjs)
 * [RESTful Webservices with "JBoss resteasy"](wiki/REST-services-with-RESTeasy)

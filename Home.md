@@ -22,7 +22,23 @@ https://github.com/scenarioo/scenarioo/issues
 
 ## User Information
 
-Coming soon.... you will find information about how to download the latest release and about how to configure and use it here.
+### Downloads
+
+You can download the latest development build from this location:
+[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo/51/artifact/*zip*/archive.zip)
+
+Please first check wether the build is in a stable state, before using the latest development release:
+TODO
+
+We will provide latest stable builds milestones as soon as the project has produced the first stable version. Currently only the API and the file format can be assumed to be more or less stable (except for some fields in the entities that are deprecated and will be removed in future versions).
+
+### Configuration & Usage
+
+The JAR-file provides the API for Java to use in your webtests to produce documentation content that the webapplication can browse (see scenarioo- in the github repository for example on how to use it).
+
+The webapplication is contained in a WAR file that can be simply deployed to a Java web container (like tomcat). Use the webapplication frontend to configure the documentation directory where the webapplication will read your generated documentation content files from.
+
+Additional information on how to configure and use scenarioo will be added soon here. Please contact us, if you have questions.
 
 ## Developer Information
 * [Development Environment - Setup and Usage](wiki/Development-Environment)

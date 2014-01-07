@@ -18,6 +18,11 @@ But hey, the journey from automated testing to automated documentation using Sce
 Just have a look at our backlog:
 https://github.com/scenarioo/scenarioo/issues
 
+## Demo
+
+Just check out the current features of the Scenarioo Webapplication on our test server under:
+http://forkch.dyndns.org/scenarioo
+
 # Getting started - most important links
 
 ## User Information
@@ -28,6 +33,13 @@ You can download the latest development build from this location:
 [Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
 We will provide latest stable builds milestones as soon as the project has produced the first stable version. Currently only the API and the file format can be assumed to be more or less stable (except for some fields in the entities that are deprecated and will be removed in future versions).
+
+### Maven-Repo for Scenarioo-API
+
+To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) you can simply get the packaged library from our Maven-Repo:
+https://github.com/scenarioo/mvn-repo
+
+The deployed libraries to the maven repo are usually considered to be more stable than the one provided from CI server in the ZIP. We are working on clearly defined milestones for both the ZIP and the library in the Maven-Repo and will publish them here on this page.
 
 ### Configuration & Usage
 

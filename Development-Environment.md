@@ -2,13 +2,15 @@ This Page describes setup and important usage information about development envi
 
 # Setting up your own development environment
 
+Install these tools, if you don't have them yet on your machine:
+* git - http://git-scm.com/download (always commit with Unix style line endings)
+* node.js and npm - http://nodejs.org/download
 * Java-IDE, i.e. Eclipse, with Lombok Plugin
   * install lombok into eclipse: by running the lombok.jar that you'll find in our source code repository in directory scenarioo/vm-update-scripts
 * Web-IDE, i.e. WebStorm or your favourite text editor ;-)
-* node.js
-* git
-* gradle
 * ... what else?
+
+Note that you do not need to install gradle, as we use the [Gradle Wrapper](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)
 
 
 # Using our virtual machine

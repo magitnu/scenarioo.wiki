@@ -5,6 +5,9 @@ This Page describes setup and important usage information about development envi
 Install these tools, if you don't have them yet on your machine:
 * git - http://git-scm.com/download (always commit with Unix style line endings)
 * node.js and npm - http://nodejs.org/download
+  * yoman, grunt, bower, PhantomJS: `npm install -g yo grunt-cli bower phantomjs`
+* Ruby
+  * Compass: `gem install compass`
 * Java-IDE, i.e. Eclipse, with Lombok Plugin
   * install lombok into eclipse: by running the lombok.jar that you'll find in our source code repository in directory scenarioo/vm-update-scripts
 * Web-IDE, i.e. WebStorm or your favourite text editor ;-)
@@ -132,11 +135,11 @@ http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
 Go to the client directory ~/Code/scenarioo/scenarioo-client
 
 ### Download needed node.js modules
-Installs dependencies (mainly tools) as configured in package.json.
+Installs dependencies (mainly tools) as configured in `package.json`. They are placed in the folder `node_modules`.
 > npm install
 
 ### Download client dependencies
-Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json.
+Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
 > bower install
 
 Make sure you execute this line the first time you check out the code or after moving the client directory:

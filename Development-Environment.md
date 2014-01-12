@@ -4,15 +4,18 @@ This Page describes setup and important usage information about development envi
 
 Install these tools, if you don't have them yet on your machine:
 
-## Client Development
+**General**
 
 * **[git](http://git-scm.com/download)** (always commit with Unix style line endings)
+
+**Client Development**
+
 * **[node.js](http://nodejs.org/download)** (also contains _npm_, the _node package manager_)
   * **yoman, grunt, bower, PhantomJS**: `npm install -g yo grunt-cli bower phantomjs`
 * **Ruby** (will probably be removed with Issue #105)
   * **Compass**: `gem install compass`
 
-## Server Development
+**Server Development**
 
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".

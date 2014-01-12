@@ -3,13 +3,20 @@ This Page describes setup and important usage information about development envi
 # Setting up your own development environment
 
 Install these tools, if you don't have them yet on your machine:
-* git - http://git-scm.com/download (always commit with Unix style line endings)
-* node.js and npm - http://nodejs.org/download
-  * yoman, grunt, bower, PhantomJS: `npm install -g yo grunt-cli bower phantomjs`
-* Ruby
-  * Compass: `gem install compass`
-* Java-IDE, i.e. Eclipse, with Lombok Plugin
-  * install lombok into eclipse: by running the lombok.jar that you'll find in our source code repository in directory scenarioo/vm-update-scripts
+
+## Client Development
+
+* **[git](http://git-scm.com/download)** (always commit with Unix style line endings)
+* **[node.js](http://nodejs.org/download)** (also contains _npm_, the _node package manager_)
+  * **yoman, grunt, bower, PhantomJS**: `npm install -g yo grunt-cli bower phantomjs`
+* **Ruby** (will probably be removed with Issue #105)
+  * **Compass**: `gem install compass`
+
+## Server Development
+
+* **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
+  * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
+  * **lombok**: by running the lombok.jar that you'll find here: http://projectlombok.org/download.html
 * Web-IDE, i.e. WebStorm or your favourite text editor ;-)
 * ... what else?
 

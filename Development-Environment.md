@@ -1,29 +1,51 @@
-This Page describes setup and important usage information about development environment.
+This page describes the setup and important usage information about the development environment.
 
 # Setting up your own development environment
 
-Install these tools, if you don't have them yet on your machine:
+Some of the core developers use a virtual machine with all the required tools for Scenarioo development. As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
 **General**
 
-* **[git](http://git-scm.com/download)** (always commit with Unix style line endings)
+* As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
+* Our build uses Gradle, but you **do not need to install Gradle**, as we use the [Gradle Wrapper](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)
 
 **Client Development**
+
+For the client side of Scenarioo, you need to install these tools:
 
 * **[node.js](http://nodejs.org/download)** (also contains _npm_, the _node package manager_)
   * **yoman, grunt, bower, PhantomJS**: `npm install -g yo grunt-cli bower phantomjs`
 * **Ruby** (will probably be removed with Issue #105)
   * **Compass**: `gem install compass`
+* Web-IDE (we use [WebStorm](http://www.jetbrains.com/webstorm/)) or your favourite text editor
 
 **Server Development**
 
+For the server side, you need to install these tools:
+
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
-  * **lombok**: by running the lombok.jar that you'll find here: http://projectlombok.org/download.html
-* Web-IDE, i.e. WebStorm or your favourite text editor ;-)
-* ... what else?
+  * **lombok**: by running the lombok.jar (`java -jar lombok.jar`) that you'll find here: http://projectlombok.org/download.html
+* **Tomcat 7** (running on port 8080)
+  * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
+  * Add this line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:
+    `<Parameter name="configurationDirectory" value=">>>path to where your scenarioo config.xml should be stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
 
-Note that you do not need to install gradle, as we use the [Gradle Wrapper](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)
+** First startup of server and client **
+
+Now that you have all the tools for development installed, you probably want to get started running the server and the client.
+
+  * Run the _scenarioo-docu-generation-example_ Project in Eclipse as a JUnit test. This will generate some dummy documentation data.
+  * Start Apache Tomcat with the scenarioo server deployed.
+  * Run `grunt server` in the folder `scenarioo-client`, this should fire up a browser showing the Scenarioo UI.
+  * Go to the configuration page (linked in the top right corner). You should see some preconfigured values, which means the client was able to reach the server.
+  * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create the config.xml file in the folder that you specified in context.xml.
+  * Click the _Inport_ link in the top right corner and go to the _Builds_ tab on the _Home_ page of Scenarioo. You should see that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
+  * As soon as the state of the build is SUCCESS, reload the page. Now the Branch _example-branch_ and it's build are selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
+
+** Well done, now you're ready to code! **
+
+Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 
 
 # Using our virtual machine

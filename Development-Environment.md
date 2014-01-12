@@ -31,7 +31,7 @@ For the server side, you need to install these tools:
   * Add this line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:
     `<Parameter name="configurationDirectory" value=">>>path to where your scenarioo config.xml should be stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
 
-** First startup of server and client **
+**First startup of server and client**
 
 Now that you have all the tools for development installed, you probably want to get started running the server and the client.
 
@@ -43,7 +43,7 @@ Now that you have all the tools for development installed, you probably want to 
   * Click the _Inport_ link in the top right corner and go to the _Builds_ tab on the _Home_ page of Scenarioo. You should see that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
   * As soon as the state of the build is SUCCESS, reload the page. Now the Branch _example-branch_ and it's build are selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
 
-** Well done, now you're ready to code! **
+**Well done, now you're ready to code!**
 
 Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 

@@ -1,10 +1,12 @@
 Repository:
+
         <repository>
             <id>scenarioo</id>
             <url>https://github.com/scenarioo/mvn-repo/raw/master</url>
         </repository>
 
-Dependency
+Dependency:
+
         <dependency>
             <groupId>org.scenarioo</groupId>
             <artifactId>scenarioo-api</artifactId>

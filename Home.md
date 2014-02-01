@@ -37,7 +37,7 @@ We will provide latest stable builds milestones as soon as the project has produ
 ### Maven-Repo for Scenarioo-API
 
 To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) you can simply get the packaged library from our Maven-Repo:
-https://github.com/scenarioo/mvn-repo
+https://github.com/scenarioo/mvn-repo see also: [Maven Setup](wiki/Maven-Setup)
 
 The deployed libraries to the maven repo are usually considered to be more stable than the one provided from CI server in the ZIP. We are working on clearly defined milestones for both the ZIP and the library in the Maven-Repo and will publish them here on this page.
 
@@ -55,8 +55,9 @@ Developers should read the following information before starting:
 * [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
 * [Coding Guidelines](wiki/Coding-Guidelines)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
+* [Maven Setup](wiki/Maven-Setup)
 
 ### Technologies
 Scenarioo is based on following technologies:
 * [AngularJS](wiki/angularjs)
-* [RESTful Webservices with "JBoss resteasy"](wiki/REST-services-with-RESTeasy)
+* [RESTful Webservices with "JBoss resteasy"](REST-services-with-RESTeasy)

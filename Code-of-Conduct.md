@@ -16,7 +16,7 @@ All Scenarioo developers should carefully read this and follow this rules when w
 
 3. **Passing Unit Tests**: Do not push code to the repository before all unit tests are green: all Javascript and all Java Unit Tests!
 
-4. 2. **Commit comments:"
+4. **Commit comments:**
    * Place the number of the issue in your commit comments (like this: #nn) followed by the issue title and a short description what you exactly did. This helps to keep track and document what has been done for an issue. See following example for a proper commit comment for an example issue with number 88 and title "improve build import process":
   #88 improve build import process
   put some more details about your checkin on following lines ...

@@ -55,7 +55,6 @@ Developers should read the following information before starting:
 * [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
 * [Coding Guidelines](wiki/Coding-Guidelines)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
-* [Maven Setup](wiki/Maven-Setup)
 
 ### Technologies
 Scenarioo is based on following technologies:

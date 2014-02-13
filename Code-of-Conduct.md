@@ -19,7 +19,7 @@ All Scenarioo developers should carefully read this and follow this rules when w
 4. **Commit comments:**
    * Place the number of the issue in your commit comments (like this: #nn) followed by the issue title and a short description what you exactly did. This helps to keep track and document what has been done for an issue. See following example for a proper commit comment for an example issue with number 88 and title "improve build import process":
 
-` #88 improve build import process
+` #88 improve build import process \\ 
   put some more details about your checkin on following lines ...`
 
 5. **CI Build green:** Check that the continuous integration build passes successfully after you push your changes to the git repository (otherwise fix it!): https://forkch.dyndns.org/jenkins/job/scenarioo/

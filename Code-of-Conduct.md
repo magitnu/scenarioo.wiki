@@ -11,16 +11,18 @@ All Scenarioo developers should carefully read this and follow this rules when w
    * When working on a issue for longer please place a comment on the issue telling the others what exactly you are currently working on or what the progress is. This is important to keep your colleagues updated about what you are working on and to avoid redundancies in work between developers and even provide possibility for collaboration (helping each other).
    * Also place a short comment when you finished working on something for an issue or you are stuck etc., such that other know they could continue your work (in case the issue is not yet finished).
    * Close issues, when you think that an issue is finished. If possible let it review by a colleague (ask them to review by putting a comment on the issue and assign it, the reviewer will then close the issue after the review)
-2. **Commit comments:"
+
+2. **Coding Guidelines**: your code has to fulfill the Scenarioo Coding Guidelines before pushing to the repository: see [Coding-Guidelines](Coding-Guidelines)!
+
+3. **Passing Unit Tests**: Do not push code to the repository before all unit tests are green: all Javascript and all Java Unit Tests!
+
+4. 2. **Commit comments:"
    * Place the number of the issue in your commit comments (like this: #nn) followed by the issue title and a short description what you exactly did. This helps to keep track and document what has been done for an issue. See following example for a proper commit comment for an example issue with number 88 and title "improve build import process":
   #88 improve build import process
   put some more details about your checkin on following lines ...
 
-3. **Coding Guidelines**: your code has to fulfill the Scenarioo Coding Guidelines before pushing to the repository: see [Coding-Guidelines](Coding-Guidelines)!
+5. **CI Build green:** Check that the continuous integration build passes successfully after you push your changes to the git repository (otherwise fix it!): https://forkch.dyndns.org/jenkins/job/scenarioo/
 
-4. **Passing Unit Tests**: Do not push code to the repository before all unit tests are green: all Javascript and all Java Unit Tests!
-
-5. Check that the continuous integration build is green after your checkin (otherwise fix it!): https://forkch.dyndns.org/jenkins/job/scenarioo/
 
 
 

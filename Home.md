@@ -34,20 +34,48 @@ You can download the latest development build from this location:
 
 We will provide latest stable builds milestones as soon as the project has produced the first stable version. Currently only the API and the file format can be assumed to be more or less stable (except for some fields in the entities that are deprecated and will be removed in future versions).
 
-### Maven-Repo for Scenarioo-API
+### Installation and Setup of Scenarioo Webapplication
+
+1. Install a tomcat webserver or any other favourite Java webserver.
+2. Deploy the WAR file into it.
+3. Configure a configuration directory for Scenarioo on your webserver where Scenarioo can store its configuration as follows:  
+> TODO
+4. Startup scenarioo through your browser using following URL: http://{your-ip-address-and-port-or-host-url}/scenarioo (e.g. http://localhost:8080/scenarioo )
+
+### Using Java API for generating documentation content
+
+#### Maven-Repo for Java Scenarioo-API
 
 To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) you can simply get the packaged library from our Maven-Repo:
 https://github.com/scenarioo/mvn-repo see also: [Maven Setup](wiki/Maven-Setup)
 
 The deployed libraries to the maven repo are usually considered to be more stable than the one provided from CI server in the ZIP. We are working on clearly defined milestones for both the ZIP and the library in the Maven-Repo and will publish them here on this page.
 
-### Configuration & Usage
+#### Using Java Scenarioo API
 
 The JAR-file provides the API for Java to use in your Java UI tests to produce documentation content for the scenarioo webapplication: see [scenarioo-docu-generation-example](https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example) in the github repository for example on how to use it.
 
-The webapplication is contained in a WAR file that can be simply deployed to a Java web container (like tomcat). Use the webapplication frontend to configure the documentation directory where the webapplication will read your generated documentation content files from.
+### Using Javascript API for generating documentation content
 
-Additional information on how to configure and use scenarioo will be added soon here. Please contact us, if you have questions.
+Coming soon ...
+
+### Using C# API for generating documentation content
+
+Coming soon ...
+
+### Generating documentation files in scenarioo file format directly (for any other programming language)
+
+Scenarioo defines a simple structured directory and files format for storing Scenarioo documentations in.
+
+We will soon describe this format here, such that anybody could create those files without having to use one of our APIs and therefore could create documentations in any programming language.
+Unless it is decribe here, the only reference provided is the following example: TODO
+And the XML Schema: TODO
+
+Please contaxt us, if you plan to write such a file generator for any other langauge. In this case it would be great if you could contribute this generator as an API for your language to our community.
+
+### Additional Usage Informations
+
+Additional information on how to configure and use scenarioo will be added soon here. Please contact us, if you have questions or think that some explanations are missing here.
 
 ## Developer Information
 Developers should read the following information before starting:

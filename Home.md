@@ -38,8 +38,8 @@ We will provide latest stable builds milestones as soon as the project has produ
 
 1. Install a tomcat webserver or any other favourite Java webserver.
 2. Deploy the WAR file into it.
-3. Configure a configuration directory for Scenarioo on your webserver where Scenarioo can store its configuration as follows:  
-> TODO
+3. Configure a configuration directory for Scenarioo on your webserver where Scenarioo can store its configuration, by adding the following line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:  
+`<Parameter name="configurationDirectory" value=">>>path to where your scenarioo config.xml should be stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
 4. Startup scenarioo through your browser using following URL: http://{your-ip-address-and-port-or-host-url}/scenarioo (e.g. http://localhost:8080/scenarioo )
 
 ### Using Java API for generating documentation content

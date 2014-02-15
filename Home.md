@@ -57,7 +57,7 @@ The JAR-file provides the API for Java to use in your Java UI tests to produce d
 
 ### Using Javascript API for generating documentation content
 
-Coming soon ...
+See [scenarioo-js](wiki/scenarioo-js)
 
 ### Using C# API for generating documentation content
 

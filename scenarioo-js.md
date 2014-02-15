@@ -1,3 +1,4 @@
+**scenarioo-js ist still beta. Work is in progress.**
 
 ### Development Guide
 ```

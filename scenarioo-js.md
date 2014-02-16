@@ -25,13 +25,23 @@
 2. Run npm install
 
 3. Configure scenarioo-js
- You have to set some parameters in your protractor configuration.
+ Enable recording by adding the scenarioo jasmine reporter in your protractor config file
+
  ```javascript
-    params: {
-        // set this to false to disable scenarioo recording
-        recordUserScenarioDocu: true,
-        // this will be the output directory for the scenariodocu
-        scenariooTargetDirectory: './scenariodocu'
+ var scenarioo = require('scenarioo-js');
+
+ exports.config = {
+ .
+ .
+ .
+ ```
+
+and 
+
+ ```javascript
+    onPrepare: function () {
+        // pass in the target output directory
+        jasmine.getEnv().addReporter(new scenarioo.reporter('./scenariodocu'));
     },
  ```
 

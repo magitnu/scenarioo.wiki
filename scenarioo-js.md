@@ -4,33 +4,32 @@
 
 1. Add scenarioo-js as dev dependency to your package.json
 
-```javascript
-{
+ ```javascript
+ {
     "name": "mySuperWebapp",
     "version": "0.0.0",
     "dependencies": {},
     "devDependencies": {
         "grunt": "~0.4.1",
         "protractor": "~0.14.0",
-.
-.
-.
+ .
+ .
+ .
         "scenarioo-js": "~0.1.0"
     },
     "engines": {
         "node": ">=0.8.0"
     }
-}
-```
-
+ }
+ ```
 2. Run npm install
 
 3. In your protractor/jasmine specs
 
-```javascript
-var scenarioo = require('scenarioo-js');
+ ```javascript
+ var scenarioo = require('scenarioo-js');
 
-scenarioo.describeUseCase('MySuperUseCase', function () {
+ scenarioo.describeUseCase('MySuperUseCase', function () {
 
     scenarioo.describeScenario('User can do awesome stuff with my webapp', function () {
 
@@ -44,11 +43,9 @@ scenarioo.describeUseCase('MySuperUseCase', function () {
         // submit form
 
         scenarioo.docuWriter.saveStep('confirmation page in my webapp shown');
-
     });
-
-});
-```
+ });
+ ```
 
 ### Development Guide
 ```

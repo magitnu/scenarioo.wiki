@@ -1,14 +1,34 @@
 **scenarioo-js ist still beta. Work is in progress.**
 
-### Development Guide
-```
-run npm install within the scenarioo-js directory
-run grunt nodeunit to run the tests
+### Howto use scenarioo-js in your protractor e2e tests
+
+1. Add scenarioo-js as dev dependency to your package.json
+
+```javascript
+{
+    "name": "mySuperWebapp",
+    "version": "0.0.0",
+    "dependencies": {},
+    "devDependencies": {
+        "grunt": "~0.4.1",
+        "protractor": "~0.14.0",
+.
+.
+.
+        "scenarioo-js": "~0.1.0"
+    },
+    "engines": {
+        "node": ">=0.8.0"
+    }
+}
 ```
 
-### Use scenarioo-js in your protractor e2e tests
+2. Run npm install
+
+3. In your protractor/jasmine specs
+
 ```javascript
-var scenarioo = require('./../scenarioo/scenarioo.js');
+var scenarioo = require('scenarioo-js');
 
 scenarioo.describeUseCase('MySuperUseCase', function () {
 
@@ -29,3 +49,11 @@ scenarioo.describeUseCase('MySuperUseCase', function () {
 
 });
 ```
+
+### Development Guide
+```
+run npm install within the scenarioo-js directory
+run grunt nodeunit to run the tests
+```
+
+ 

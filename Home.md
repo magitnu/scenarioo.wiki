@@ -6,7 +6,7 @@ The Scenarioo project mainly provides the following major building parts to your
 
 1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations", which are automated documentations of your software produced out of your ui tests. This format is language independent and could even be used from any other language to produce functional documenations of any software as step by step descriptions of user scenarios of the usecases your software supports.
 
-2. **Scenarioo-API (currently for Java, also planned for other languages ...)**: A Java-API helping you to produce such documentations out of your Java-UI-tests. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other Java UI Testing technology). 
+2. **Scenarioo-API (currently for Java and JavaScript, also planned for more languages ...)**: A Java-API/JavaScript-API helping you to produce such documentations out of your UI-tests. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other Java UI Testing technology). 
 There are more such similar API libraries planned for other languages, please feel free to contact us to contribute an API for any other language to produce the same file format output (work in progress: java-script API, planned: C# for .NET API).
 
 3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format.

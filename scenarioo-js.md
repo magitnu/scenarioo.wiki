@@ -24,7 +24,18 @@
  ```
 2. Run npm install
 
-3. In your protractor/jasmine specs
+3. Configure scenarioo-js
+ You have to set some parameters in your protractor configuration.
+ ```javascript
+    params: {
+        // set this to false to disable scenarioo recording
+        recordUserScenarioDocu: true,
+        // this will be the output directory for the scenariodocu
+        scenariooTargetDirectory: './scenariodocu'
+    },
+ ```
+
+4. In your protractor/jasmine specs
 
  ```javascript
  var scenarioo = require('scenarioo-js');

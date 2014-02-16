@@ -1,6 +1,8 @@
 **scenarioo-js ist still beta. Work is in progress.**
 
-### Howto use scenarioo-js in your protractor e2e tests
+The scenarioo JavaScript API helps you to produce user scenario documentation out of your protractor e2e tests. Implemented as a Jasmine Reporter it integrates nicely into your existing GUI testing process.
+
+### How to use scenarioo-js in your protractor e2e tests
 
 1. Add scenarioo-js as dev dependency to your package.json
 

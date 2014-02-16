@@ -27,6 +27,7 @@ The scenarioo JavaScript API helps you to produce user scenario documentation ou
 2. Run npm install
 
 3. Configure scenarioo-js
+
  Enable recording by adding the scenarioo jasmine reporter in your protractor config file
 
  ```javascript

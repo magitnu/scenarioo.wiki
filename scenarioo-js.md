@@ -67,9 +67,21 @@
  ```
 
 ### Development Guide
-```
-run npm install within the scenarioo-js directory
-run grunt nodeunit to run the tests
-```
+
+1. Checkout the scenarioo-js code
+ ```
+ git clone https://github.com/scenarioo/scenarioo-js.git
+ ```
+
+2. run npm install
+ ```
+ cd /path/to/scenarioo-js
+ npm install
+ ```
+
+3. Run the tests
+ ```
+ grunt nodeunit
+ ```
 
  

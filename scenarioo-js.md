@@ -35,9 +35,7 @@
  .
  .
  ```
-
-and 
-
+ and 
  ```javascript
     onPrepare: function () {
         // pass in the target output directory

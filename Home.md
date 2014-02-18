@@ -83,6 +83,7 @@ Developers should read the following information before starting:
 * [End to End Testing](wiki/e2eTesting)
 * [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
 * [Coding Guidelines](wiki/Coding-Guidelines)
+* [Scenarioo File Structure](wiki/file-structure)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
 
 ### Technologies

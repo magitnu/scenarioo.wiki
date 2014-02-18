@@ -24,7 +24,6 @@ For the server side, you need to install these tools:
 * **JDK 7**
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
-  * **lombok**: by running the lombok.jar (`java -jar lombok.jar`) that you'll find here: http://projectlombok.org/download.html
 * **[Tomcat 7](http://tomcat.apache.org)** (running on port 8080)
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
   * Add this line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:
@@ -202,7 +201,6 @@ run unitwatch by: Tools / grunt test:unitwatch
 ```
 
 # Build WAR file for Server deployement
-The following command creates a war file under `~/Code/ngUSD/ngUSD-server/build/libs` which contains the server and the client code.
-> cd ~/Code/ngUSD/ngUSD-server
+The following command creates a war file which contains the server and the client code.
 
-> gradle war
+> gradlew war

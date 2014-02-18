@@ -21,6 +21,7 @@ For the client side of Scenarioo, you need to install these tools:
 
 For the server side, you need to install these tools:
 
+* **JDK 7**
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
   * **lombok**: by running the lombok.jar (`java -jar lombok.jar`) that you'll find here: http://projectlombok.org/download.html

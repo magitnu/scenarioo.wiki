@@ -15,8 +15,6 @@ For the client side of Scenarioo, you need to install these tools:
 
 * **[node.js](http://nodejs.org/download)** (also contains _npm_, the _node package manager_)
   * **yoman, grunt, bower, PhantomJS**: `npm install -g yo grunt-cli bower phantomjs`
-* **Ruby** (will probably be removed with Issue #105)
-  * **Compass**: `gem install compass`
 * Web-IDE (we use [WebStorm](http://www.jetbrains.com/webstorm/)) or your favourite text editor
 
 **Server Development**

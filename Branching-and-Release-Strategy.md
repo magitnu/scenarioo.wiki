@@ -1,4 +1,3 @@
-# Branching strategy
 For the development we following the branching model as advertised by Nvie on http://nvie.com/posts/a-successful-git-branching-model/.
 
 Please read and follow the procedure carefully and remember the following picture by heart:

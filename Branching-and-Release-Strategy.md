@@ -17,7 +17,7 @@ Git flow is a set of tools aimed to facilitate working with the above branching 
 **Setup**
 See https://github.com/nvie/gitflow
 
-When using 'git init' please accept all default branch names.
+When using 'git flow init' please accept all default branch names.
 
 Git flow cheat sheet
 http://danielkummer.github.io/git-flow-cheatsheet/

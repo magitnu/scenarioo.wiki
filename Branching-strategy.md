@@ -15,9 +15,6 @@ hotfix/[hotfix-name]: hotfix
 Git flow is a set of tools aimed to facilitate working with the above branching model. However in the beginning it might be best to learn the branching model with your bare hands in order to get a full understanding.
 
 **Setup**
-See https://github.com/nvie/gitflow
+See https://github.com/nvie/gitflow and http://danielkummer.github.io/git-flow-cheatsheet/ for a quick overview.
 
 When using 'git flow init' please accept all default branch names.
-
-Git flow cheat sheet
-http://danielkummer.github.io/git-flow-cheatsheet/

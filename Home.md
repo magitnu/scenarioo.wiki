@@ -82,6 +82,7 @@ Additional information on how to configure and use scenarioo will be added soon 
 ## Developer Information
 Developers should read the following information before starting:
 * [Development Environment - Setup and Usage](wiki/Development-Environment)
+* [Branching and Release strategy](wiki/Branching-and-Release-Strategy)
 * [End to End Testing](wiki/e2eTesting)
 * [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
 * [Coding Guidelines](wiki/Coding-Guidelines)

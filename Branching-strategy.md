@@ -5,11 +5,11 @@ Please read and follow the procedure carefully and remember the following pictur
 
 We follow the proposed naming conventions for the names of branches.
 
-* master: every commit on this branch is a release (production ready code)
-* develop: actual development version (main development branch, integration branch)
-* release/[release-version]: planned new release
-* feature/[feature-name]: new feature
-* hotfix/[hotfix-name]: hotfix
+* `master` every commit on this branch is a release (production ready code)
+* `develop` actual development version (main development branch, integration branch)
+* `release/[release-version]` planned new release
+* `feature/[feature-name]` new feature
+* `hotfix/[hotfix-name]` hotfix
 
 ## Using git flow
 

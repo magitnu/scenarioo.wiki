@@ -44,7 +44,7 @@ Open a 2nd console and run the tests (also generates scenarioo docu files)
 If you do not want to generate a scenarioo docu from the tests, run this:
 
    ```
-   test:e2e
+   grunt test:e2e
    ```
 
 Grunt runs karma (testacular) according to the config file: *protractor-e2e-scenarioo.conf.js* / *protractor-e2e.conf.js*

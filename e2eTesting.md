@@ -1,16 +1,14 @@
- 
-
 AngularJS is very test driven and provides nice e2e capabilities combined with a neat command-line integration (and thus CI enabled).
 
-To write your own e2e tests, check our example e2e scenarios in test/protractorE2E/scpecs. To learn more about the protractor api/dsl, read https://github.com/angular/protractor
+To write your own e2e tests, check our example e2e scenarios in scenarioo-client\test\protractorE2E\specs. To learn more about the protractor api/dsl, read https://github.com/angular/protractor
 
 ### Run all e2e tests ###
 
 Prerequisites:
 
- * have a running hatch server (running the demo app with imported dummy data)
+ * Have a running Scenarioo server (running with the data from scenarioo-docu-generation-example)
 
- * understand the 'grunt-way' to run the hatch app
+ * understand the 'grunt-way' to run the Scenarioo app
 
  * have protractor installed (done in quickstart, by **npm install**)
 
@@ -28,7 +26,7 @@ Steps:
 Open your console and change into the client directory.
 
   ```
-  cd hatch/client
+  cd scenarioo-client
   ```
 
 Use grunt to start your server
@@ -37,11 +35,17 @@ Use grunt to start your server
    grunt server
    ```
 
-Open a 2nd console and run the tests
+Open a 2nd console and run the tests (also generates scenarioo docu files)
 
    ```
-   grunt test:e2e
+   grunt test:scenariooe2e
    ```
 
-Grunt runs karma (testacular) according to the config file: *karma-e2e.conf.js*
+If you do not want to generate a scenarioo docu from the tests, run this:
+
+   ```
+   test:e2e
+   ```
+
+Grunt runs karma (testacular) according to the config file: *protractor-e2e-scenarioo.conf.js* / *protractor-e2e.conf.js*
 This should open a new browser window, run all tests and log test-information to the console.

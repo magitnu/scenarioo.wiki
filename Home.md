@@ -30,7 +30,7 @@ http://forkch.dyndns.org/scenarioo
 ### Downloads
 
 You can download the latest development build from this location:
-[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo/lastSuccessfulBuild/artifact/*zip*/archive.zip)
+[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
 We will provide latest stable builds milestones as soon as the project has produced the first stable version. Currently only the API and the file format can be assumed to be more or less stable (except for some fields in the entities that are deprecated and will be removed in future versions).
 

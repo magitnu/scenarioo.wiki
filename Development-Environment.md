@@ -61,42 +61,25 @@ Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` re
 As a repository we use GIT on github.
 
 Our repository is located here:
-https://github.com/forkch/ngUSD
+https://github.com/scenarioo/scenarioo
 
 The eclipse installation has EGit as plugin installed for checkouts and commits directly from the IDE.
 But this is not recommended to use since we had a lot of problems with using it.
 
 Better is the integration of GIT in the WebStorms development IDE, it is recommended to use this, also for commiting changes outside of the client.
 
-Sometimes we probably will also have to use command line GIT tooling.
+However the best way to get used to work with git is to use the command line.
+
+Please refer to [branching strategy](Branching-strategy) about how we use branches and create releases.
 
 ## Important GIT commands
-We will document important GIT commands that we need here.
-
-### Checkout latest changes from repository
-
-  > git pull
-
-### Commit your changes to the repository
-
-1. adding/removing files to the index:
-
-  > git add <dateiname>
-  > git add *
-  > git rm <dateiname>
-
-2. commiting your changes
-
-  > git commit -m "some description of your commit"
-
-3. pushing all your commits to the remote repository
- 
-  > git push origin master 
+Please refer to the very good (and free) book at http://git-scm.com/book to get started with git. 
 
 ## Graphical GIT-Tools
 After execution of the appropriate VM-Updatescript there are three graphical git tools installed
   * gitk : Very rich functionality
-  * gitg : Simple git interface
+  * git gui : gui to stage, stash, commit and push your changes 
+  * gitg : Simple git interface (very nice git history tree)
   * giggle : more of a git viewer to review changes in the files graphically
 
 # Howto develop and start the REST server
@@ -155,5 +138,4 @@ The following command creates a war file which contains the server and the clien
 > gradlew war
 
 # Develop using the scenarioo virtual machine
-[Scenarioo-development-virtual-machine](Scenarioo-development-virtual-machine)
-https://github.com/scenarioo/scenarioo/wiki/Scenarioo-development-virtual-machine
+[see here](Scenarioo-development-virtual-machine)

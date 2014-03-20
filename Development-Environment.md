@@ -45,6 +45,17 @@ Now that you have all the tools for development installed, you probably want to 
 
 Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 
+# Creating a new API release
+Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` relative to your scenarioo directory
+
+1. From your scenarioo directory `cd ../mvn-repo` 
+2. Run `git pull` to fetch all changes in the maven repository
+3. `cd ../scenarioo`
+4. Increase version number in `build.gradle`
+5. run `gradle clean build publish`
+6. `cd ../mvn-repo`
+7. Commit and push new files and directories to repository
+
 
 # Using our virtual machine
 ##  VM Installation

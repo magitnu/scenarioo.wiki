@@ -1,5 +1,3 @@
-
-# Using our virtual machine
 ##  VM Installation
 
 We develop in an Ubuntu VM.

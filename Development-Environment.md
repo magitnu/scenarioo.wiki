@@ -75,8 +75,9 @@ Please refer to [branching strategy](Branching-strategy) about how we use branch
 ## Important GIT commands
 Please refer to the very good (and free) book at http://git-scm.com/book to get started with git. 
 
-## Git settings for bash
-
+## Useful Git settings for bash
+see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh
+(make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
 
 
 ## Graphical GIT-Tools

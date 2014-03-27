@@ -75,6 +75,10 @@ Please refer to [branching strategy](Branching-strategy) about how we use branch
 ## Important GIT commands
 Please refer to the very good (and free) book at http://git-scm.com/book to get started with git. 
 
+## Git settings for bash
+
+
+
 ## Graphical GIT-Tools
 After execution of the appropriate VM-Updatescript there are three graphical git tools installed
   * gitk : Very rich functionality

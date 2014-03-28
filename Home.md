@@ -36,7 +36,7 @@ http://forkch.dyndns.org/scenarioo
 #### Latest Development Build
 
 For stabilization testing and experimenting:
-[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo-development/lastSuccessfulBuild/artifact/*zip*/archive.zip)
+[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
 
 ### Installation and Setup of Scenarioo Webapplication

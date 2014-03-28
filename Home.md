@@ -21,10 +21,10 @@ https://github.com/scenarioo/scenarioo/issues
 ## Demo
 
 Just check out the current stable features of the Scenarioo Webapplication on our test server under:
-https://forkch.dyndns.org/scenarioo/
+https://forkch.dyndns.org/scenarioo
 
 Or if you're interested in the bleeding edge, yet possibly unstable, version of the Scenarioo Webapplication check out 
-https://forkch.dydns.org/scenarioo-develop/
+https://forkch.dyndns.org/scenarioo-develop
 
 # Getting started - most important links
 

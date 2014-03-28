@@ -47,7 +47,7 @@ For stabilization testing and experimenting:
 3. Configure a configuration directory for Scenarioo on your webserver where Scenarioo can store its configuration, by adding the following line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:  
 `<Parameter name="configurationDirectory" value=">>>path to a directory where your scenarioo config.xml will be or is stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
 By setting the parameter 'configurationFilename' in the same way you can override optionally the default configuration filename (config.xml) if needed:
-`<Parameter name="configurationFilename" value=">>>the overriding config file name (instead of config.xml)<<<" override="true" description="Location of scenarioo config.xml file"/>`
+`<Parameter name="configurationFilename" value=">>>the overriding config file name (instead of config.xml)<<<" override="true" description="Special config file name (instead of config.xml)"/>`
 The context.xml file is usually located in the `conf` folder of your tomcat installation. The scenarioo webapp will automatically create a default config.xml file there for the scenarioo webapplication, if not present on startup.
 4. Startup scenarioo through your browser using following URL: http://{your-ip-address-and-port-or-host-url}/scenarioo (e.g. http://localhost:8080/scenarioo )
 5. Configure your scenarioo webapplication (especially the directory where you want to generate the documentation content into) on the "Configuration" page in the scenarioo webapplication.

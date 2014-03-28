@@ -31,12 +31,13 @@ http://forkch.dyndns.org/scenarioo
 
 #### Latest Stable Release
 
-[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/*zip*/archive.zip)
+The latest master build can be assumed as stable:
+[Latest Master Build - ZIP with WAR and JAR](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
 #### Latest Development Build
 
 For stabilization testing and experimenting:
-[Download Scenarioo JAR and WAR as ZIP](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/*zip*/archive.zip)
+[Latest Development Build - ZIP with WAR and JAR](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
 
 ### Installation and Setup of Scenarioo Webapplication

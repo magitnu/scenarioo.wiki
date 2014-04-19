@@ -79,6 +79,7 @@ Therefore every developers MUST set the following manually:
 There are additional content assist templates for Eclipse that are helpful.
 
 These can be imported as follows:
+
 1. Go to Window / Preferences / Java / Editor / Templates / Import ...
 2. Select all the files inside the folder 'editor-contentassist-templates' you want to import (only select those you do not have yet, otherwise you will get duplicates)
 
@@ -111,9 +112,8 @@ Unfortunately these settings can not be shared through files, you have to change
 
 ## 2.5 Commiting your changed or new preference files
 	
-1. Before commiting your changed eclipse settings please compare your changes carefully:
-     did you realy only change those parts of the preferences files that you wanted to change?
-
+1. Before commiting your changed eclipse settings please compare your changes carefully: 
+  * did you realy only change those parts of the preferences files that you wanted to change?
 2. After commiting and pushing the new preferences to the repository:
-Please inform all developers about the changes and ask them to reimport the changed settings into their eclipse. 
-Send an email for this purpose to scenario-devs mailing list.
+  * Please inform all developers about the changes and ask them to reimport the changed settings into their eclipse: Send an email for this purpose to scenario-devs mailing list.
+

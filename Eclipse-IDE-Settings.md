@@ -16,7 +16,6 @@ The file preferences.xml contains following settings that should be similar for 
 Simply import the preferences.epf file into your eclipse:
 
 1. File / Import ... / Preferences
-
 2. Choose the preferences.epf file and choose to import everything.
 
 Do not change any of these settings in the eclipse preferences dialog that should be similar for all developers!
@@ -28,10 +27,10 @@ The templates are different for different scenarioo projects because of the diff
 	
 Therefore you have to apply these settings project by project, as follows:
 
- 1. Go to each project and choose Properties / Java Code Style / Code Templates
- 2. Choose [x] Enable project specific settings
- 3. Choose Import ...
- 4. Choose the appropriate file for your project:
+1. Go to each project and choose Properties / Java Code Style / Code Templates
+2. Choose [x] Enable project specific settings
+3. Choose Import ...
+4. Choose the appropriate file for your project:
  
  * codetemplates-api.xml		for scenarioo-api and any other library project
   * codetemplates-server.xml	for scenarioo-server and any other strictly GNU licensed code

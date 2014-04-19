@@ -7,7 +7,7 @@ All developers have to follow the following instructions to use the same eclipse
 
 # 1. Apply Preferences
 
-## 1.1 Main Preferrences:
+## 1.1 Main Preferences:
 
 The file preferences.xml contains following settings that should be similar for all developers for scenarioo:
 * Global java code style preferences: format/imports/etc.
@@ -30,7 +30,7 @@ Therefore you have to apply these settings project by project, as follows:
 1. Go to each project and choose Properties / Java Code Style / Code Templates
 2. Choose [x] Enable project specific settings
 3. Choose Import ...
-4. Choose the appropriate file for your project: 
+4. Choose the appropriate file for your project:
   * codetemplates-api.xml	for scenarioo-api and any other library project
   * codetemplates-server.xml	for scenarioo-server and any other strictly GNU licensed code
   * codetemplates-examples.xml	for scenraioo example projects that can be freely reused
@@ -42,10 +42,10 @@ Therefore every developers MUST set the following manually:
 
 1. Choose Window / Preferences / Java / Editor / Save Actions 
 2. Choose following settings:
-	[x] Perform selected actions on save
-	[x] Format source code: (x) format all lines
-	[x] Organize imports
-	[x] Additional actions
+  * [x] Perform selected actions on save
+  * [x] Format source code: (x) format all lines
+  * [x] Organize imports
+  * [x] Additional actions
 3. Select "Configure" and configure following settings:
 	Code Organizing:
 	[x] Remove trailing whitespace: (x) all lines

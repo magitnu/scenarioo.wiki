@@ -30,9 +30,8 @@ Therefore you have to apply these settings project by project, as follows:
 1. Go to each project and choose Properties / Java Code Style / Code Templates
 2. Choose [x] Enable project specific settings
 3. Choose Import ...
-4. Choose the appropriate file for your project:
- 
- * codetemplates-api.xml		for scenarioo-api and any other library project
+4. Choose the appropriate file for your project: 
+  * codetemplates-api.xml	for scenarioo-api and any other library project
   * codetemplates-server.xml	for scenarioo-server and any other strictly GNU licensed code
   * codetemplates-examples.xml	for scenraioo example projects that can be freely reused
 

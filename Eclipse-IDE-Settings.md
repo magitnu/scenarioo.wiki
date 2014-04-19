@@ -47,32 +47,32 @@ Therefore every developers MUST set the following manually:
   * [x] Organize imports
   * [x] Additional actions
 3. Select "Configure" and configure following settings:
-	Code Organizing:
-	[x] Remove trailing whitespace: (x) all lines
-	[x] Correct indentation
-	[ ] Sort members (DO NOT select this!)
-	Code Style:
-	[x] Use blocks in if/while/gfor/do: (x) always
-	[ ] Use parentheses in expressions: not selected!
-	[x] Use modifier 'final' where possible: [x] private fields [x] Parameter [ ] local variables
-	Member Accesses:
-	[ ] Use 'this' qualifier for field access (NOT CHECKED!)
-	[ ] Use 'this' qualifier for method access (NOT CHECKED!)
-	[x] Use declaring class as qualifier
-	[ ] Qualify field accesses
-	[ ] Qualify method accesses
-	[x] Change all accesses through subtypes
-	[x] Change all accesses through instances
-	Missing Code:
-	[x] Add missing annotations:
-	[x] @Override: [x] Implementations of interface methods
-	[x] @Deprecated
-	Unnecessary Code:
-	[x] Remove unused imports
-	[ ] Remove unsued private members (you may check this if you like)
-	[ ] Remove unsued local variables (you may check this if you like)
-	[x] Remove unnecessary casts
-	[x] Remove unnecessary $NON-NLS$ tags
+  * Code Organizing:
+    * [x] Remove trailing whitespace: (x) all lines
+    * [x] Correct indentation
+    * [ ] Sort members (DO NOT select this!)
+  * Code Style:
+    * [x] Use blocks in if/while/gfor/do: (x) always
+    * [ ] Use parentheses in expressions: not selected!
+    * [x] Use modifier 'final' where possible: [x] private fields [x] Parameter [ ] local variables
+  * Member Accesses:
+    * [ ] Use 'this' qualifier for field access (NOT CHECKED!)
+    * [ ] Use 'this' qualifier for method access (NOT CHECKED!)
+    * [x] Use declaring class as qualifier
+    * [ ] Qualify field accesses
+    * [ ] Qualify method accesses
+    * [x] Change all accesses through subtypes
+    * [x] Change all accesses through instances
+  * Missing Code:
+    * [x] Add missing annotations:
+    * [x] @Override: [x] Implementations of interface methods
+    * [x] @Deprecated
+  * Unnecessary Code:
+    * [x] Remove unused imports
+    * [ ] Remove unsued private members (you may check this if you like)
+    * [ ] Remove unsued local variables (you may check this if you like)
+    * [x] Remove unnecessary casts
+    * [x] Remove unnecessary $NON-NLS$ tags
 
 ## 1.4 Editor Contentassist Templates
 

@@ -24,9 +24,8 @@ For the server side, you need to install these tools:
 * **JDK 7**
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
-  * All developers should use same formatting and other java settings in eclipse:
-      * consider the files in this directory: TODO
-      * follow this explanation on how to apply correct settings to your eclipse: TODO
+  * All developers should use same formatting and other java settings in eclipse, as follows:
+     * consider the files in the following directory and follow the configuration process in the readme.txt file in this directory: https://github.com/scenarioo/scenarioo/tree/develop/ide-settings/eclipse
 * **[Tomcat 7](http://tomcat.apache.org)** (running on port 8080)
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
   * Add this line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:

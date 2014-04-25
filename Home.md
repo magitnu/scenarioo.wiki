@@ -74,7 +74,7 @@ See [scenarioo-js](wiki/scenarioo-js)
 
 ### Using C# API for generating documentation content
 
-Coming soon ...
+See [scenarioo-cs](wiki/scenarioo-cs)
 
 ### Generating documentation files in scenarioo file format directly (for any other programming language)
 

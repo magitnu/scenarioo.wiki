@@ -42,7 +42,7 @@ Therefore every developers MUST set the following manually:
 
 1. Choose Window / Preferences / Java / Editor / Save Actions 
 2. Choose following settings:
-  * [x] Perform selected actions on save
+  * [x] Perform the selected actions on save
   * [x] Format source code: (x) format all lines
   * [x] Organize imports
   * [x] Additional actions

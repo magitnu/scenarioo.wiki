@@ -21,24 +21,22 @@ See https://github.com/nvie/gitflow and http://danielkummer.github.io/git-flow-c
 
 When using 'git flow init' please accept all default branch names.
 
-** Cheatsheet for working with feature branches, git and git flow **
+## Cheatsheet for working with feature branches, git and git flow
 
 1. Creating new feature branch
 
-    git flow feature publish MYFEATURE 
-
-(MYFEATURE = xxx-some-text-decribing-your-feature, where xxx is the issue number)
+    `git flow feature publish MYFEATURE` 
+   (MYFEATURE = xxx-some-text-decribing-your-feature, where xxx is the issue number)
 
 2. Publish your feature branch (if you want to share with others)
 
-    git flow feature publish MYFEATURE 
-
-and then use usual "git pull" and "git push" (to share changes on that feature branch).
+`git flow feature publish MYFEATURE `
+    and then use usual "git pull" and "git push" (to share changes on that feature branch).
 
 3. Keeping your feature branch integrated with development branch (get latest):
 
-    git merge origin/develop
+    `git merge origin/develop`
 
 4. Merge back your feature branch and close it:
 
-    git flow feature finish MYFEATURE 
+    `git flow feature finish MYFEATURE `

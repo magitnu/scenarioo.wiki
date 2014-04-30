@@ -25,7 +25,7 @@ When using 'git flow init' please accept all default branch names.
 
 1. Creating new feature branch
 
-  `git flow feature publish MYFEATURE` (MYFEATURE = xxx-some-text-decribing-your-feature, where xxx is the issue number)
+  `git flow feature start MYFEATURE` (MYFEATURE = xxx-some-text-decribing-your-feature, where xxx is the issue number)
 
 2. Publish your feature branch (if you want to share with others)
 

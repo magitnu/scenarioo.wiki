@@ -9,7 +9,7 @@ All developers have to follow the following instructions to use the same eclipse
 
 ## 1.1 Main Preferences:
 
-The file preferences.xml contains following settings that should be similar for all developers for scenarioo:
+The file preferences.epf contains following settings that should be similar for all developers for scenarioo:
 * Global java code style preferences: format/imports/etc.
 * Global java compiler preferences: compiler/warnings/errors/etc.
 	

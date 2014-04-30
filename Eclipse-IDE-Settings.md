@@ -18,7 +18,7 @@ Simply import the preferences.epf file into your eclipse:
 1. File / Import ... / Preferences
 2. Choose the preferences.epf file and choose to import everything.
 
-Do not change any of these settings in the eclipse preferences dialog that should be similar for all developers!
+From now on, do not change any of these settings in the Eclipse preferences dialog. All developers should use the same settings.
 
 ## 1.2 Codetemplates Preferences
 

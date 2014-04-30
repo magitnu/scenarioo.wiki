@@ -1,5 +1,5 @@
 # JavaScript
-* .js code has to conform to versioned .jshintrc (configure your environment accordingly)
+* .js code has to conform to versioned .jshintrc (configure your environment accordingly, see here for Webstorm: https://github.com/scenarioo/scenarioo/wiki/use-jshintrc-in-webstorm)
 * The prefix for angular-components (directives, controllers, filters, etc.) is `sc`.
   * Examples: `scFilterArray`, `scBreadcrumb`
 
@@ -8,7 +8,9 @@
   * Examples: `sc-tree`, `sc-node-label`
 
 # Java
-* Getters and setters come directly after the constructor
+* Formatting and code style must conform to the Eclipse settings defined here: https://github.com/scenarioo/scenarioo/wiki/Eclipse-IDE-Settings
+* Further guidelines:
+  * Getters and setters come directly after the constructor
 
 
 

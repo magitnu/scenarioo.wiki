@@ -15,7 +15,7 @@ The file preferences.epf contains following settings that should be similar for 
 	
 Simply import the preferences.epf file into your eclipse:
 
-1. File / Import ... / Preferences
+1. File / Import / General / Preferences
 2. Choose the preferences.epf file and choose to import everything.
 
 From now on, do not change any of these settings in the Eclipse preferences dialog. All developers should use the same settings.

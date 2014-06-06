@@ -103,6 +103,7 @@ Developers should read the following information before starting:
 * [Coding Guidelines](wiki/Coding-Guidelines)
 * [Scenarioo File Structure](wiki/file-structure)
 * [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
+* [Logo](wiki/Logo)
 
 ### Technologies
 Scenarioo is based on following technologies:

@@ -37,17 +37,17 @@ Use `scenarioo-latest.war` from the linked pages.
 #### Latest Stable Release
 
 The latest master build can be assumed as stable:
-[Latest Master Build - ZIP with WAR and JAR](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
+[Latest Master Build](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
 
 #### Release Candidate for 1.0.0 
 
-[Latest 1.0.0-RC Build - ZIP with WAR and JAR]
+[Latest 1.0.0-RC Build]
 (https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
 
 #### Latest Development Build
 
 For stabilization testing and experimenting:
-[Latest Development Build - ZIP with WAR and JAR](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
+[Latest Development Build](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
 
 
 ### Installation and Setup of Scenarioo Webapplication

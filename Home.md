@@ -41,7 +41,7 @@ The latest master build can be assumed as stable:
 
 #### Release Candidate for 1.0.0 
 
-[Latest 1.0.0-RC Build]
+Will be released June 27, 2014: [Latest 1.0.0-RC Build]
 (https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
 
 #### Latest Development Build

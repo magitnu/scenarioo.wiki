@@ -37,6 +37,11 @@ https://forkch.dyndns.org/scenarioo-develop
 The latest master build can be assumed as stable:
 [Latest Master Build - ZIP with WAR and JAR](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/*zip*/archive.zip)
 
+#### Release Candidate for 1.0.0 
+
+[Latest 1.0.0-RC Build - ZIP with WAR and JAR]
+(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
+
 #### Latest Development Build
 
 For stabilization testing and experimenting:

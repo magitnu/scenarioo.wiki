@@ -1,10 +1,13 @@
 # What is Scenarioo?
 
-For a management summary, please see http://www.scenarioo.org
+A development tool to produce and publish a "Living Documentation" of an application out of UI tests.
+Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo :smile:
 
-The Scenarioo project mainly provides the following major building parts to help you build your own "Living Documentation" using UI tests:
+For a more detailed introduction, please consider our web page under http://www.scenarioo.org
 
-1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations", which are automated documentations of your software produced out of your UI tests. The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
+The Scenarioo project mainly provides the following major building parts for your "Living Documentation" of your application:
+
+1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations". The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
 
 2. **Scenarioo-APIs for different languages (Java, C#, Javascript)**:
 Each API is a library that you can use in your UI tests to generate user scenario documentations in the defined scenarioo format. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other UI Testing technology). 
@@ -28,30 +31,9 @@ https://forkch.dyndns.org/scenarioo-rc
 
 (currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
 
-There are different demo links for different versions of scenarioo, see below.
+There are different demo links for different versions of scenarioo, see under [Links & Versions].
 
-
-ownload webapplication as WAR:                                                                                                                                                                                                                                                           | Download Webapplication 0.1                                                | Download Webapplication Release Candidate 1.0 | Download Webapplication Development                                                                                           |
-| You can get the most latest build artifacts for this verison from this download link. It only contains the WAR for the webapplciation. For downloading and using the scenarioo APIs see separate links below, in the sections about the different scenarioo APIs for different languages. |                                                                            |                                               |                                                                                                                               |
-|                                                                                                                                                                                                                                                                                           |                                                                            |                                               |                                                                                                                               |
-| CI Build:                                                                                                                                                                                                                                                                                 | CI Build Version 0.1                                                       | CI Build Release Candidate 1.0                | CI Build Development                                                                                                          |
-| Use the CI build to see whether the latest build was successful (all tests passed?) and the release can be considered as useful.                                                                                                                                                          |                                                                            |                                               |                                                                                                                               |
-
-
-### Demo - Current Stable
-Just check out the current stable features of the Scenarioo Webapplication on our test server under:
-https://forkch.dyndns.org/scenarioo
-
-### Demo - Release Candidate for Release 1.0
-
-https://forkch.dyndns.org/scenarioo-rc
-
-### Demo - Development for Release 1.1
-
-If you are interested in the bleeding edge, yet possibly unstable, version of the Scenarioo Webapplication containing all features planned to be released in the next version of scenarioo:
-https://forkch.dyndns.org/scenarioo-develop
-
-# Getting started - most important links
+# Getting started
 
 ## User Information
 

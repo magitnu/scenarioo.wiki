@@ -31,7 +31,7 @@ https://forkch.dyndns.org/scenarioo-rc
 
 (currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
 
-There are different demo links for different versions of scenarioo, see under [Links & Versions].
+There are different demo links for different versions of scenarioo, see under [Links & Versions](wiki/Scenarioo-Downloads-&-Links).
 
 # Getting started
 

@@ -5,11 +5,13 @@ The scenarioo Javat API is a simple Java libary that helps you to produce correc
 To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) we recommend to simply get the packaged library from our Maven-Repo:
 https://github.com/scenarioo/mvn-repo 
 
-See also: [Maven Setup](wiki/Maven-Setup)
-
 We always recommend to use the latest version of the API with same major version as the web application of scenarioo you have installed in your project.
 
+The following example shows the correct gradle dependency for using scenarioo in your Java project:
+TODO
+
 You can also find the latest releae of the Java API as JAR here for download:
+TODO
 
 ## Example Sources
 

@@ -2,28 +2,62 @@
 
 For a management summary, please see http://www.scenarioo.org
 
-The Scenarioo project mainly provides the following major building parts to your puzzle for automated documentation using UI tests:
+The Scenarioo project mainly provides the following major building parts to help you build your own "Living Documentation" using UI tests:
 
-1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations", which are automated documentations of your software produced out of your ui tests. This format is language independent and could even be used from any other language to produce functional documenations of any software as step by step descriptions of user scenarios of the usecases your software supports.
+1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations", which are automated documentations of your software produced out of your UI tests. The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
 
-2. **Scenarioo-API (currently for Java and JavaScript, also planned for more languages ...)**: A Java-API/JavaScript-API helping you to produce such documentations out of your UI-tests. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other Java UI Testing technology). 
-There are more such similar API libraries planned for other languages, please feel free to contact us to contribute an API for any other language to produce the same file format output (work in progress: java-script API, planned: C# for .NET API).
+2. **Scenarioo-APIs for different languages (Java, C#, Javascript)**:
+Each API is a library that you can use in your UI tests to generate user scenario documentations in the defined scenarioo format. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other UI Testing technology). 
+Currently there are versions for Java, Javascript and C#, but only the Java version is considered to be the most stable feature complete master implementation.
+There are more such similar API libraries planned for other languages, please feel free to contact us to contribute an API for any other language to produce the same file format output.
 
-3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format.
+3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format. The webapplication is very helpful to share the documentation with all the stakeholders of your project.
 
-Maybe we will also provide some UI technology dependent (more powerful) APIs later that will help you to structure your UI tests right from the beginning (especially something for webtests using selenium could be very interesting and helpful, and we might start such a subproject).
+Maybe we will also provide some UI technology dependent (more powerful) APIs later that will help you to structure your UI tests right from the beginning (especially something for webtests using selenium could be very interesting and helpful, and we might start such a sub project).
 
-But hey, the journey from automated testing to automated documentation using Scenarioo has just started and we are full of plenty ideas.
+But hey, the journey from automated testing to automated documentation using Scenarioo has just started and we have many ideas to be realized ...
 
 Just have a look at our backlog:
 https://github.com/scenarioo/scenarioo/issues
 
-## Demo
+# Demonstration
 
+Currently the following demonstration is recommended to see all implemented and stable features of Scenarioo:
+https://forkch.dyndns.org/scenarioo-rc
+(currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
+
+# Different versions: Demos, Downloads and CI builds
+
+The following table contains links to different versions of scenarioo.
+For each version there is a continuous integration build, that always builds the latest version of scenarioo, a deployed demonstration for each latest build and a download link where the latest built version can be downloaded.
+
+|                                                                                                                                                                                                                                                                                           | **Latest stable release**:                                                     | **Release-Candidate: **              | **Development Release: **                                                                                                         |
+|                                                                                                                                                                                                                                                                                           | **Version 0.1**                                                                | **Version 1.0**                                   | Latest and greatest development for Version 1.1                                                                               |
+|                                                                                                                                                                                                                                                                                           |                                                                            |                                               |                                                                                                                               |
+|                                                                                                                                                                                                                                                                                           | This is the latest release that is considered as stabilized and released.  | **planned to be released 27.6.2014**              | If you like to live dangerous and want to use the latest bleeding edge release of current development state for next version. |
+|                                                                                                                                                                                                                                                                                           |                                                                            |                                               |                                                                                                                               |
+|                                                                                                                                                                                                                                                                                           | Use this if you want to life save, also includes latest released bugfixes. | considered stable                             |                                                                                                                               |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| Demo:                                                                                                                                                                                                                                                                                     | Demo 0.1                                                                   | Demo Release Candidate 1.0                    | Demo Development                                                                                                              |
+| Demonstration of a scenarioo documentation example.                                                                                                                                                                                                                                       |                                                                            |                                               |                                                                                                                               |
+| Download webapplication as WAR:                                                                                                                                                                                                                                                           | Download Webapplication 0.1                                                | Download Webapplication Release Candidate 1.0 | Download Webapplication Development                                                                                           |
+| You can get the most latest build artifacts for this verison from this download link. It only contains the WAR for the webapplciation. For downloading and using the scenarioo APIs see separate links below, in the sections about the different scenarioo APIs for different languages. |                                                                            |                                               |                                                                                                                               |
+|                                                                                                                                                                                                                                                                                           |                                                                            |                                               |                                                                                                                               |
+| CI Build:                                                                                                                                                                                                                                                                                 | CI Build Version 0.1                                                       | CI Build Release Candidate 1.0                | CI Build Development                                                                                                          |
+| Use the CI build to see whether the latest build was successful (all tests passed?) and the release can be considered as useful.                                                                                                                                                          |                                                                            |                                               |                                                                                                                               |
+
+
+### Demo - Current Stable
 Just check out the current stable features of the Scenarioo Webapplication on our test server under:
 https://forkch.dyndns.org/scenarioo
 
-Or if you're interested in the bleeding edge, yet possibly unstable, version of the Scenarioo Webapplication check out 
+### Demo - Release Candidate for Release 1.0
+
+https://forkch.dyndns.org/scenarioo-rc
+
+### Demo - Development for Release 1.1
+
+If you are interested in the bleeding edge, yet possibly unstable, version of the Scenarioo Webapplication containing all features planned to be released in the next version of scenarioo:
 https://forkch.dyndns.org/scenarioo-develop
 
 # Getting started - most important links

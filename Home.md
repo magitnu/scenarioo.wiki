@@ -1,7 +1,7 @@
 # What is Scenarioo?
 
 A development tool to produce and publish a "Living Documentation" of an application out of UI tests.
-Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo :smile:
+Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo .
 
 For a more detailed introduction, please consider our web page under http://www.scenarioo.org
 

@@ -65,14 +65,7 @@ For other versions, please see under [Downloads & Links](wiki/Scenarioo-Download
 
 ### Using Java API for generating documentation content
 
-#### Maven-Repo for Java Scenarioo-API
-
-To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) you can simply get the packaged library from our Maven-Repo:
-https://github.com/scenarioo/mvn-repo see also: [Maven Setup](wiki/Maven-Setup)
-
-#### Using Java Scenarioo API
-
-The JAR-file provides the API for Java to use in your Java UI tests to produce documentation content for the scenarioo webapplication: see [scenarioo-docu-generation-example](https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example) in the github repository for example on how to use it.
+See [scenarioo-java](wiki/scenarioo-java)
 
 ### Using Javascript API for generating documentation content
 

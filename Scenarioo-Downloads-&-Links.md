@@ -1,5 +1,3 @@
-# Downloads & Links
-
 The following table contains links to different versions of scenarioo.
 For each version there is a continuous integration build, that always builds the latest version of scenarioo, a deployed demonstration for each latest build and a download link where the latest built version can be downloaded.
 

@@ -1,11 +1,11 @@
-The scenarioo Javat API is a simple Java libary that helps you to produce correct scenarioo documentations in your file system, out of your UI tests, such that the scenarioo webapplication can read those documentations and present them to your stakeholders and let them browse it.
+The scenarioo Javat API is a Java libary that helps you to produce correct scenarioo documentations in your file system, out of your UI tests, such that the scenarioo webapplication can read those documentations and present them to your stakeholders and let them browse it.
 
 ## Getting the Java library as a JAR
 
-To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) we recommend to simply get the packaged library from our Maven-Repo:
+To use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) we recommend to get the packaged library from our Maven-Repo:
 https://github.com/scenarioo/mvn-repo 
 
-We always recommend to use the latest version of the API with same major version as the web application of scenarioo you have installed in your project.
+We recommend to always use the latest version of the API with same major version as the web application of scenarioo you have installed in your project.
 
 The following example shows the correct gradle dependency for using scenarioo in your Java project:
 TODO
@@ -23,10 +23,9 @@ Following sections will describe most important aspects of this example.
 
 ## Integrate Scenarioo in JUnit tests
 
-... TODO ...
+Have a look at the class [TODO](??) which demonstrates a simple example of a UI test class with several UI testing scenarios. 
 
-Have a look at the class () which demonstrates a simple example of a UI test class with several UI testing scenarios. 
-
-and from there browse through the other example classes to learn how to use the Scenarioo API in Java.
-
-
+And from there browse through the other example classes to learn how to use the Scenarioo API in Java.
+... 
+TODO
+...

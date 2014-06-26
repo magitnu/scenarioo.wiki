@@ -77,20 +77,18 @@ See [scenarioo-cs](wiki/scenarioo-cs)
 
 ### Generating documentation files in scenarioo file format directly (for any other programming language)
 
-Scenarioo defines a simple structured directory and files format for storing Scenarioo documentations in.
+Scenarioo defines a structured directory and files format for storing Scenarioo documentations in.
 
 We will soon describe this format here, such that anybody could create those files without having to use one of our APIs and therefore could create documentations in any programming language.
-Unless it is decribe here, the only reference provided is the following example: TODO
-And the XML Schema: TODO
+
+Unless it is decribe here, the only reference provided is the following example: 
+1. the example documentation file structure (as produced by the Java-API example): https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample
+2. the belonging XML schema: https://github.com/scenarioo/scenarioo-java/blob/develop/src/main/resources/scenarioo-schemas/scenarioo-api.xsd
 
 Please contaxt us, if you plan to write such a file generator for any other langauge. In this case it would be great if you could contribute this generator as an API for your language to our community.
 
-### Additional Usage Informations
-
-Additional information on how to configure and use scenarioo will be added soon here. Please contact us, if you have questions or think that some explanations are missing here.
-
 ## Developer Information
-Developers should read the following information before starting:
+**IMPORTANT Informations for developers that want to contribute to Scenarioo**: please make sure to carefully read and follow the following guides and guidelines:
 * [Development Environment - Setup and Usage](wiki/Development-Environment)
 * [Branching strategy](wiki/Branching-strategy)
 * [End to End Testing](wiki/e2eTesting)

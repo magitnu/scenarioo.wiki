@@ -31,20 +31,21 @@ https://forkch.dyndns.org/scenarioo-rc
 
 (currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
 
-There are different demo links for different versions of scenarioo, see under [Links & Versions](wiki/Scenarioo-Downloads-&-Links).
+There are different demo links for different versions of scenarioo, see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 # Getting started
 
 ## User Information
 
-### Downloads
+### Scenarioo Webapplication Download
 
-Use `scenarioo-latest.war` from the linked pages.
+You can find the webapplication release for download as `scenarioo-latest.war` for all our current versions of scenarioo on our build system.
 
-#### Latest Stable Release
+This is the location where you find the current release candidate for download:
+[Latest 1.0.0-RC Build]
+(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)  (Will be released June 27, 2014)
 
-The latest master build can be assumed as stable:
-[Latest Master Build](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
+For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 #### Release Candidate for 1.0.0 
 

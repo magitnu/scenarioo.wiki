@@ -6,8 +6,8 @@ For each version there is a continuous integration build, that always builds the
 | Version       | Version 0.1 | Version 1.0 | Version develop |
 | Use it when ...  | you want to be stable & safe | you want to use the newest features and/or to test the next release candidate | you are a developer or like to live dangerous |
 | Planned release date | is released | 27.06.2014 | not yet planned |
-| **Demo**: Browse a demonstration of an example documentation for each version | [Demo 0.1](https://forkch.dyndns.org/scenarioo) | [Demo 1.0](https://forkch.dyndns.org/scenarioo-rc) | [Demo Develop](https://forkch.dyndns.org/scenarioo-develop) |
-| **Download Webapplication**: Download the scenarioo webapplication as a WAR, see other sections below for installation and configuration instructions. | tbd | tbd | tbd |
+| **Demo**: Browse a demonstration of an example documentation for each version | [Demo 0.1](https://forkch.dyndns.org/scenarioo) | [Demo 1.0](https://forkch.dyndns.org/scenarioo-rc) | [Demo develop](https://forkch.dyndns.org/scenarioo-develop) |
+| **Download Webapplication**: Download the scenarioo webapplication as a WAR, see other sections below for installation and configuration instructions. | [Download WAR 0.1](http://forkch.dyndns.org/jenkins/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs) | [Download WAR 1.0](https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs) | [Download WAR develop](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs) |
 | **Download Java API**: Library to use in Java for generating scenarioo content (other languages, see different links below) | todo | todo | todo |
 | **Branch with sources on github** | todo | todo | todo |
 | **Milestone issues** | todo | todo | todo |

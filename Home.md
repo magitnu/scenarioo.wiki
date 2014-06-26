@@ -34,6 +34,15 @@ The following table contains links to different versions of scenarioo.
 For each version there is a continuous integration build, that always builds the latest version of scenarioo, a deployed demonstration for each latest build and a download link where the latest built version can be downloaded.
 
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
+
+
 |                                                                                                                                                                                                                                                                                           | Latest stable release:                                                     | Release-Candidate next Release:               | Development Release:                                                                                                          |
 |                                                                                                                                                                                                                                                                                           | Version 0.1                                                                | Version 1.0                                   | Latest and greatest development for Version 1.1                                                                               |
 |                                                                                                                                                                                                                                                                                           |                                                                            |                                               |                                                                                                                               |

@@ -1,4 +1,6 @@
-The following table contains links to different versions of scenarioo.
+# Scenarioo Webapplication
+
+The following table contains links to different versions of the scenarioo webapplication.
 For each version there is a continuous integration build, that always builds the latest version of scenarioo, a deployed demonstration for each latest build and a download link where the latest built version can be downloaded.
 
 |               | Stable Release | Release Candidate | Development Release |
@@ -12,3 +14,10 @@ For each version there is a continuous integration build, that always builds the
 | **Branch with sources on github** | [master](https://github.com/scenarioo/scenarioo/tree/master) | [release/1.0.0](https://github.com/scenarioo/scenarioo/commits/release/1.0.0) | [develop](https://github.com/scenarioo/scenarioo/tree/develop)|
 | **Milestone issues** | missing | [issues-for-1.0](https://github.com/scenarioo/scenarioo/issues?milestone=15&page=1&state=open), [known-issues-1.0](https://github.com/scenarioo/scenarioo/issues?milestone=15&page=1&state=open) | [object-repository-V1.0](https://github.com/scenarioo/scenarioo/issues?milestone=13&page=1&state=open), [stable-URLs](https://github.com/scenarioo/scenarioo/issues?milestone=14&page=1&state=open) |
 
+# Scenarioo Java API
+
+Binary releases for the Java API for Download can be found here:
+https://github.com/scenarioo/scenarioo-java/releases
+
+Or simply use our Maven Repo:
+TODO

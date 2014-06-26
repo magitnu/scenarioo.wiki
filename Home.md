@@ -47,17 +47,6 @@ This is the location where you find the current release candidate for download:
 
 For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
-#### Release Candidate for 1.0.0 
-
-Will be released June 27, 2014: [Latest 1.0.0-RC Build]
-(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
-
-#### Latest Development Build
-
-For stabilization testing and experimenting:
-[Latest Development Build](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
-
-
 ### Installation and Setup of Scenarioo Webapplication
 
 1. Install a tomcat webserver or any other favourite Java webserver.
@@ -80,8 +69,6 @@ For stabilization testing and experimenting:
 
 To simply use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) you can simply get the packaged library from our Maven-Repo:
 https://github.com/scenarioo/mvn-repo see also: [Maven Setup](wiki/Maven-Setup)
-
-The deployed libraries to the maven repo are usually considered to be more stable than the one provided from CI server in the ZIP. We are working on clearly defined milestones for both the ZIP and the library in the Maven-Repo and will publish them here on this page.
 
 #### Using Java Scenarioo API
 

@@ -20,4 +20,4 @@ Binary releases for the Java API for Download can be found here:
 https://github.com/scenarioo/scenarioo-java/releases
 
 Or simply use our Maven Repo:
-TODO
+https://github.com/scenarioo/mvn-repo 

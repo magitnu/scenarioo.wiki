@@ -24,7 +24,7 @@ The following example shows the correct gradle dependency for using scenarioo in
          compile 'commons-codec:commons-codec:1.2'
          compile 'log4j:log4j:1.2.17'
          testCompile 'junit:junit:4.11'
-   }
+      }
 
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle
 

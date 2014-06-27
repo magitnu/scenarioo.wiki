@@ -9,21 +9,21 @@ We recommend to always use the latest version of the API with same major version
 
 The following example shows the correct gradle dependency for using scenarioo in your Java project:
  
-   repositories {
+      repositories {
 
-      maven {
-          url "https://raw.github.com/scenarioo/mvn-repo/master"
-        }
-      mavenCentral()
-   }
+         maven {
+            url "https://raw.github.com/scenarioo/mvn-repo/master"
+           }
+         mavenCentral()
+      }
 
-   dependencies {
-      compile 'org.scenarioo:scenarioo-java:0.1.30'
-      compile 'org.apache.commons:commons-lang3:3.0.1'
-      compile 'commons-io:commons-io:1.3.2'
-      compile 'commons-codec:commons-codec:1.2'
-      compile 'log4j:log4j:1.2.17'
-      testCompile 'junit:junit:4.11'
+      dependencies {
+         compile 'org.scenarioo:scenarioo-java:0.1.30'
+         compile 'org.apache.commons:commons-lang3:3.0.1'
+         compile 'commons-io:commons-io:1.3.2'
+         compile 'commons-codec:commons-codec:1.2'
+         compile 'log4j:log4j:1.2.17'
+         testCompile 'junit:junit:4.11'
    }
 
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle

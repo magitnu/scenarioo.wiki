@@ -16,7 +16,7 @@ The following example shows the correct gradle dependency for using scenarioo in
       }
 
       dependencies {
-         compile 'org.scenarioo:scenarioo-java:0.1.30'
+         compile 'org.scenarioo:scenarioo-java:1.0.0'
       }
 
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle

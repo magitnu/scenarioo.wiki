@@ -60,6 +60,9 @@ Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` re
     new scenarioo-java version x.y.z
 8. Bump version in `build.gradle` to next patch release and add `SNAPSHOT` tag (used to mark that this API release is not a final version when published to the maven repository)
 
+**Development release**
+If your API is only for the current development branch, push a snapshot release to the maven repository.
+
 # GIT Usage
 
 As a repository we use GIT on github.

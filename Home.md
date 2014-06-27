@@ -1,7 +1,7 @@
 # What is Scenarioo?
 
 A development tool to produce and publish a "Living Documentation" of an application out of UI tests.
-Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo .
+Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo.
 
 For a more detailed introduction, please consider our web page under http://www.scenarioo.org
 
@@ -25,13 +25,13 @@ https://github.com/scenarioo/scenarioo/issues
 
 # Demonstration
 
-We recommend the following demonstration of a scenarioo documentation to see all stable features of Scenarioo:
+We recommend the following demonstration of a scenarioo documentation to see all features of current Scenarioo version 1.0:
 
-https://forkch.dyndns.org/scenarioo-rc
+https://forkch.dyndns.org/scenarioo
 
 (currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
 
-There are different demo links for different versions of scenarioo, see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
+There are different demo links for next release candidates of scenarioo, see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 # Getting started
 
@@ -39,11 +39,9 @@ There are different demo links for different versions of scenarioo, see under [D
 
 ### Scenarioo Webapplication Download
 
-You can find the webapplication release for download as `scenarioo-latest.war` for all our current versions of scenarioo on our build system.
-
-This is the location where you find the current release candidate for download:
-[Latest 1.0.0-RC Build]
-(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-release-1_0_0/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)  (Will be released June 27, 2014)
+Download of latest stable build of Release 1.0 as JAR can be found here:
+[Latest 1.0]
+(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
 
 For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 

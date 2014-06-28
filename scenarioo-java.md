@@ -22,7 +22,7 @@ The following example shows the correct gradle dependency for using scenarioo in
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle
 
 You can also find the latest release of the Java API as a JAR file here for download:
-https://github.com/scenarioo/scenarioo-java/releases
+https://github.com/scenarioo/mvn-repo/tree/master/org/scenarioo/scenarioo-java
 
 ## Example Sources
 

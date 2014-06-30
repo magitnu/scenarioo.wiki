@@ -27,8 +27,7 @@ For the server side, you need to install these tools:
   * All developers have to use same formatting and other java settings in eclipse, as explained here: https://github.com/scenarioo/scenarioo/wiki/Eclipse-IDE-Settings
 * **[Tomcat 7](http://tomcat.apache.org)** (running on port 8080)
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
-  * Add this line to context.xml (set an appropriate value), otherwise you will get the `no valid system configuration directory` exception on server startup:
-    `<Parameter name="configurationDirectory" value=">>>path to where your scenarioo config.xml should be stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
+ 
 
 **First startup of server and client**
 

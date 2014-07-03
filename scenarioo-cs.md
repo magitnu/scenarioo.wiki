@@ -11,4 +11,4 @@ The C# API is quite similar to the Java API. It contains all functionality to st
 
 The test class ScenarioDocuWriterAndReaderTest provides some helpful information's about the HOW documentation can be created.
 
-{@code test public test blabla}
+{code test public test blabla}

@@ -11,24 +11,4 @@ The C# API is quite similar to the Java API. It contains all functionality to st
 
 The test class ScenarioDocuWriterAndReaderTest provides some helpful information's about the HOW documentation can be created.
 
-public void WriteAndReadBranchDescription()
-        {
-
-            // GIVEN: a typical Branch
-            var branch = new Branch
-                             {
-                                 Name = BranchName,
-                                 Description = "just a simple development Branch, might as well be the trunk."
-                             };
-
-
-            // WHEN: the Branch was saved. The files are not created directly but asynchronously. Flush will wait until all Tasks are finished.
-            this._writer.SaveBranchDescription(branch);
-            this._writer.Flush();            
-
-            // THEN: the Branch can be loaded successfully and correctly
-            var branchFromFile = this._reader.LoadBranch(BranchName);
-            Assert.AreEqual(BranchName, branchFromFile.Name);
-            Assert.AreEqual(branch.Description, branchFromFile.Description);
-
-        }
+{@code test public test blabla}

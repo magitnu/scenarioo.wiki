@@ -7,9 +7,4 @@ https://github.com/scenarioo/scenarioo-cs
 
 ### How to use scenarioo-cs
 
-coming soon ...
-
-TODO chmaute: 
-please add description for scenarioo-cs usage in C# here (Selenium independent!).
-
-Thank you.
+The C# API is quite similar to the Java API. It contains all functionality to store documentation from UI tests in order to enable the scenarioo server to import them. Some kind of logic, especially for reading documentation, is not implemented as soon as we did not need them. Getting familiar with scenarioo in your C# projects, you need to check-out the code from GitHub and build the solution. The resulting assembly (Scenarioo.dll) enables you to produce documentation.

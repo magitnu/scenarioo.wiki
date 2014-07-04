@@ -17,7 +17,7 @@ Development for future release: http://demo.scenarioo.org/scenarioo-develop
 * Set the correct branch next to "Branches to build"
 * In the post-build task where the "deploy-demo" task is called, set "BRANCH=<my-branch-name>".
 
-It's important that you use exactly the same <my-branch-name> values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch.
+It's important that you use exactly the same <my-branch-name> values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch. Only use alphanumeric characters and the dash in <my-branch-name>. Otherwise you may run into problems.
 
 ### Maintenance of the build server
 

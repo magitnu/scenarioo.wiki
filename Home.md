@@ -87,7 +87,7 @@ Unless it is decribe here, the only reference provided is the following example:
 
 Please contaxt us, if you plan to write such a file generator for any other langauge. In this case it would be great if you could contribute this generator as an API for your language to our community.
 
-## Developer Information
-**IMPORTANT Informations for developers that want to contribute to Scenarioo**: please make sure to carefully read and follow the following guides and guidelines:
+## Contribute to Scenarioo
+**IMPORTANT Information for developers that want to contribute to Scenarioo**: Please make sure to carefully read and follow the guidelines you will find on this page::
 
-[Information for Scenarioo Developers](wiki/Developer-Information)
+[Information for Scenarioo Contributors](wiki/Contributor-Information)

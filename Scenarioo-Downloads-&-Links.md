@@ -14,7 +14,7 @@ For each version there is a continuous integration build, that always builds the
 | **Demo**: Browse a demonstration of an example documentation for each version | [Demo 1.0.0](http://demo.scenarioo.org/scenarioo-master) | n/a |
 | **Download Webapplication**: Download the scenarioo webapplication as a WAR, see other sections below for installation and configuration instructions. | [Download WAR 1.0](http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs) | n/a | [Download WAR develop](http://forkch.dyndns.org/jenkins/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs) |
 | **CI Build**: Check the CI build to see whether the latest build for this version is stable and all tests run successful. | [CI Build 1.0](http://ci.scenarioo.org/job/scenarioo-master) | n/a | [CI Build develop](http://ci.scenarioo.org/job/scenarioo-develop) |
-| **Branch with sources on github** | [master](https://github.com/scenarioo/scenarioo/tree/master) | [release/1.0.0](https://github.com/scenarioo/scenarioo/commits/release/1.1.0) | [develop](https://github.com/scenarioo/scenarioo/tree/develop)|
+| **Branch with sources on github** | [master](https://github.com/scenarioo/scenarioo/tree/master) | n/a | [develop](https://github.com/scenarioo/scenarioo/tree/develop)|
 | **Milestone issues** | [known-issues-1.0](https://github.com/scenarioo/scenarioo/issues?milestone=15&page=1&state=open) | missing | [object-repository-V1.0](https://github.com/scenarioo/scenarioo/issues?milestone=13&page=1&state=open), [stable-URLs](https://github.com/scenarioo/scenarioo/issues?milestone=14&page=1&state=open) |
 
 # Scenarioo Java API

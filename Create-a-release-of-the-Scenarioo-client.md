@@ -25,4 +25,6 @@ We use git flow (see [branching strategy](Branching-strategy)). Therefore the pr
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").
 * Publish the release notes.
 * Link the final release on the wiki page.
+  * https://github.com/scenarioo/scenarioo/wiki
+  * https://github.com/scenarioo/scenarioo/wiki/Scenarioo-Downloads-&-Links
 * Link the release on the website.

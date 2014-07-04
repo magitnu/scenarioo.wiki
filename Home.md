@@ -25,11 +25,9 @@ https://github.com/scenarioo/scenarioo/issues
 
 # Demonstration
 
-We recommend the following demonstration of a scenarioo documentation to see all features of current Scenarioo version 1.0:
+We recommend the following demonstration of a scenarioo documentation to see all features of current Scenarioo version 1.0.x:
 
-https://forkch.dyndns.org/scenarioo
-
-(currently you have to accept a security exception, because we have no proper https certificates on our demo server, we apologize!)
+http://demo.scenarioo.org/scenarioo-master
 
 There are different demo links for next release candidates of scenarioo, see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
@@ -40,8 +38,8 @@ There are different demo links for next release candidates of scenarioo, see und
 ### Scenarioo Webapplication Download
 
 Download of latest stable build of Release 1.0 as JAR can be found here:
-[Latest 1.0]
-(https://forkch.dyndns.org/jenkins/view/scenarioo/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs)
+[Latest 1.0.x]
+(http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
 
 For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 

@@ -4,7 +4,7 @@
 
 Jenkins: https://forkch.dyndns.org/jenkins/view/scenarioo/
 
-Release 1.0.0 demo: https://forkch.dyndns.org/scenarioo/#/?branch=example-branch&build=last%20success&tab=usecases
+Release 1.0.0 demo: https://forkch.dyndns.org/scenarioo/#/?branch=example-branch&build=last%20successful&tab=usecases
 
 # New build server 
 

@@ -1,14 +1,14 @@
-## Jenkins
+### Jenkins
 
 http://ci.scenarioo.org or http://build.scenarioo.org (both forward to http://54.88.202.24:8081)
 
-## Demos
+### Demos
 
 Latest release: http://demo.scenarioo.org/scenarioo-master
 
 Development for future release: http://demo.scenarioo.org/scenarioo-develop
 
-## Add a new branch to be built and deployed
+### Add a new branch to be built and deployed
 
 * Click "New Item" in the Jenkins menu
 * Set the name of the new build job to "scenarioo-<my-branch-name>"
@@ -19,7 +19,6 @@ Development for future release: http://demo.scenarioo.org/scenarioo-develop
 
 It's important that you use exactly the same <my-branch-name> values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch.
 
-## Maintenance of the build server
+### Maintenance of the build server
 
 The server is maintained by adiherzog. Contact him, if you need a Jenkins account.
-

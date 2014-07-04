@@ -14,6 +14,7 @@ We use git flow (see [branching strategy](Branching-strategy)). Therefore the pr
 ### Finalize release
 * Finalize the release, e.g. using `git flow release finish 1.0.1`. Add the correct tag when git flow asks you for the tag (we only use version numbers for tags, without a leading "v"). Git flow will merge the branch into `master` and `develop`. Therefore you have to push these two branches.
 * Push the tag to the master branch using `git push --tags`.
+* Delete the release branch. E.g. here: https://github.com/scenarioo/scenarioo/branches.
 
 ### Finish release notes and create links
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").

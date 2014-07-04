@@ -23,4 +23,6 @@ Hotfix for 1.0.x: demo.scenarioo.org/scenarioo-hotfix
 
 ## Maintenance of the build server
 
-Maintenance is currently done by
+Log in using ssh. For this, you need our keypair.
+
+`ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24`

@@ -89,16 +89,5 @@ Please contaxt us, if you plan to write such a file generator for any other lang
 
 ## Developer Information
 **IMPORTANT Informations for developers that want to contribute to Scenarioo**: please make sure to carefully read and follow the following guides and guidelines:
-* [Development Environment - Setup and Usage](wiki/Development-Environment)
-* [Build and demo server](wiki/Build-Server)
-* [Branching strategy](wiki/Branching-strategy)
-* [End to End Testing](wiki/e2eTesting)
-* [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
-* [Coding Guidelines](wiki/Coding-Guidelines)
-* [Scenarioo File Structure](wiki/file-structure)
-* [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
 
-### Technologies
-Scenarioo is based on following technologies:
-* [AngularJS](wiki/angularjs)
-* [RESTful Webservices with "JBoss resteasy"](REST-services-with-RESTeasy)
+* [Information for Scenarioo Developers](wiki/Developer-Information)

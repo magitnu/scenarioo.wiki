@@ -1,0 +1,22 @@
+We use git flow (see [branching strategy](Branching-strategy)). Therefore the procedure is:
+
+### Prepare release notes
+
+* Create the release notes using GitHubs infrastructure: https://github.com/scenarioo/scenarioo/releases. Make sure you safe them as a draft and do not publish them yet.
+
+### Create release branch and make last fixes
+
+* Create a release branch, e.g. execute `git flow release start 1.0.1` while you have checked out the `develop` branch.
+* Test it thoroughly.
+* Fix the bugs you find and commit them to the release branch.
+* Push the release branch and make sure it builds on our [build server](Build-Server).
+
+### Finalize release
+* Finalize the release, e.g. using `git flow release finish 1.0.1`. Add the correct tag when git flow asks you for the tag (we only use version numbers for tags, without a leading "v"). Git flow will merge the branch into `master` and `develop`. Therefore you have to push these two branches.
+* Push the tag to the master branch using `git push --tags`.
+
+### Finish release notes and create links
+* Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").
+* Publish the release notes.
+* Link the final release on the wiki page.
+* Link the release on the website.

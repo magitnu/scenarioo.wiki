@@ -14,6 +14,11 @@
 * [Scenarioo File Structure](file-structure)
 * [Documentation Model and Architecture](Documentation Model and Architecture)
 
+### Releases
+
+* [Release new API version](release-of-api)
+* [Release of client](release-of-client)
+
 ### Technologies
 Scenarioo is based on following technologies:
 * [AngularJS](angularjs)

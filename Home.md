@@ -90,4 +90,4 @@ Please contaxt us, if you plan to write such a file generator for any other lang
 ## Developer Information
 **IMPORTANT Informations for developers that want to contribute to Scenarioo**: please make sure to carefully read and follow the following guides and guidelines:
 
-* [Information for Scenarioo Developers](wiki/Developer-Information)
+[Information for Scenarioo Developers](wiki/Developer-Information)

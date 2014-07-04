@@ -1,20 +1,20 @@
 **If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page.**
 
 ### Setup
-* [Development environment - setup and usage](wiki/Development-Environment)
-* [Build and demo server](wiki/Build-Server)
-* [Branching strategy](wiki/Branching-strategy)
+* [Development environment - setup and usage](Development-Environment)
+* [Build and demo server](Build-Server)
+* [Branching strategy](Branching-strategy)
 
 ### Coding
-* [End to End Testing](wiki/e2eTesting)
-* [Code of Conduct: Rules & Guidelines](wiki/code-of-conduct)
-* [Coding Guidelines](wiki/Coding-Guidelines)
+* [End to End Testing](e2eTesting)
+* [Code of Conduct: Rules & Guidelines](code-of-conduct)
+* [Coding Guidelines](Coding-Guidelines)
 
 ### Architecture
-* [Scenarioo File Structure](wiki/file-structure)
-* [Documentation Model and Architecture](wiki/Documentation Model and Architecture)
+* [Scenarioo File Structure](file-structure)
+* [Documentation Model and Architecture](Documentation Model and Architecture)
 
 ### Technologies
 Scenarioo is based on following technologies:
-* [AngularJS](wiki/angularjs)
+* [AngularJS](angularjs)
 * [RESTful Webservices with "JBoss resteasy"](REST-services-with-RESTeasy)

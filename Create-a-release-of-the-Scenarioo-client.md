@@ -16,6 +16,11 @@ We use git flow (see [branching strategy](Branching-strategy)). Therefore the pr
 * Push the tag to the master branch using `git push --tags`.
 * Delete the release branch. E.g. here: https://github.com/scenarioo/scenarioo/branches.
 
+### Build master branch
+
+* Make sure the master branch builds on the build server. As the build uses the git tag as a version number,
+ it's important to distribute a build artifact that was build after the tag was pushed!
+
 ### Finish release notes and create links
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").
 * Publish the release notes.

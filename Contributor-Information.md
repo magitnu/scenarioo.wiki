@@ -16,7 +16,7 @@
 ### Branching and Releases
 * [Branching strategy](Branching-strategy)
 * [Release new API version](Creating-a-new-API-release)
-* [Release of client](release-of-client)
+* [Release of client](Create-a-release-of-the-Scenarioo-client)
 
 ### Technologies
 Scenarioo is based on following technologies:

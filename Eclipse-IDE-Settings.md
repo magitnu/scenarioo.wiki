@@ -20,6 +20,16 @@ Simply import the preferences.epf file into your eclipse:
 
 From now on, do not change any of these settings in the Eclipse preferences dialog. All developers should use the same settings.
 
+
+**IMPORTANT:**
+**Please make sure and test whether your formatting settings in Eclipse are correctly applied, before you start to change existing classes.**
+This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
+**Therefore please test your eclipse preferences as following:**
+Choose a Java File in Eclipse and make a small change to it. When saving this file the file should get formatted (auto save action), but since you did not change much, it should not reformat much (only the place where you made your small change).
+In case you realise, that eclispe is reformatting code, that you did not change, please do not continue to change sources, first make sure that you somehow get your eclipse correctly configured.
+Maybe also get in touch with other developers to clarify if everybody else is using the right settings.
+Thanks!
+
 ## 1.2 Codetemplates Preferences
 
 The codetemplates contain templates for new class files, methods etc. 

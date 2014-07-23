@@ -22,3 +22,7 @@ It's important that you use exactly the same <my-branch-name> values for both oc
 ### Maintenance of the build server
 
 The server is maintained by adiherzog. Contact him, if you need a Jenkins account.
+
+### Setup of build server
+
+There are a number of aliases defined in the .bash_aliases file of the ubuntu user. They all start with `sc-` and lead to the Tomcat, Jenkins and the Scenarioo data directories.

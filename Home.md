@@ -41,6 +41,8 @@ Download of latest stable build of Release 1.0 as JAR can be found here:
 [Latest 1.0.x]
 (http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
 
+Scenarioo requires Java 6 or higher.
+
 For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 ### Installation and Setup of Scenarioo Webapplication

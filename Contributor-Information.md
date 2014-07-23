@@ -14,7 +14,7 @@
 * [Documentation Model and Architecture](Documentation Model and Architecture)
 
 ### Branching and Releases
-* [Versioning](Versioning]
+* [Versioning](Versioning)
 * [Branching strategy](Branching-strategy)
 * [Release new API version](Creating-a-new-API-release)
 * [Release of client](Create-a-release-of-the-Scenarioo-client)

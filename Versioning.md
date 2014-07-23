@@ -1,4 +1,4 @@
-We use version numbers as described in the [http://semver.org](semantic versioning) article.
+We use version numbers as described in the [semantic versioning](http://semver.org/) article.
 
 Format: `x.y.z`
 

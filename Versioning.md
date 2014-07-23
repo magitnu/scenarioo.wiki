@@ -6,4 +6,4 @@ x = Major version, might have breaking API changes
 
 y = Minor version, backwards compatible inside the same major version
 
-z = Bugfix version, just for fixes, backwards compatible inside major version
+z = Patch version, just for fixes, backwards compatible inside major version

@@ -5,9 +5,9 @@
 * [Build and demo server](Build-Server)
 
 ### Coding
-* [End to End Testing](e2eTesting)
 * [Code of Conduct: Rules & Guidelines](code-of-conduct)
 * [Coding Guidelines](Coding-Guidelines)
+* [End to End Testing](e2eTesting)
 
 ### Architecture
 * [Scenarioo File Structure](file-structure)

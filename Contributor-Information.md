@@ -8,6 +8,7 @@
 * [Code of Conduct: Rules & Guidelines](code-of-conduct)
 * [Coding Guidelines](Coding-Guidelines)
 * [End to End Testing](e2eTesting)
+* [Commit rules](Commit rules)
 
 ### Architecture
 * [Scenarioo File Structure](file-structure)

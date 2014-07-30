@@ -13,7 +13,7 @@
 * Further guidelines:
   * Getters and setters come directly after the constructor
 
-# C#
+# 'C#'
 * Formatting and code style must be conform with settings defined here:
 https://github.com/scenarioo/scenarioo-cs/blob/master/scenarioo-cs.sln.DotSettings
 

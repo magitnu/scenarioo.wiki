@@ -21,7 +21,7 @@ It's important that you use exactly the same <my-branch-name> values for both oc
 
 ### Maintenance of the build server
 
-The server is maintained by adiherzog. Contact him, if you need a Jenkins account.
+The server is maintained by adiherzog and forkch. Contact them if you need a Jenkins account.
 
 ### Setup of build server
 

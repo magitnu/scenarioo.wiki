@@ -10,8 +10,14 @@
 
 # Java
 * Formatting and code style must conform to the Eclipse settings defined here: https://github.com/scenarioo/scenarioo/wiki/Eclipse-IDE-Settings
-* Further guidelines:
-  * Getters and setters come directly after the constructor
+* Follow the clean code reccommendations from the "Clean Code" book
+* Order in a Java class:
+  1. Fields
+  2. Constructors
+  3. Factory methods
+  4. Getters / setters for properties
+  5. Other methods
+  6. hashCode / equals / toString
 
 # C&#35;
 * Formatting and code style must be conform with settings defined here:

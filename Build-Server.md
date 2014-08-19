@@ -29,6 +29,7 @@ There are a number of aliases defined in the .bash_aliases file of the ubuntu us
 
 ### Tomcat
 **Periodic restart of tomcat**
+
 Tomcat is regularly restarted at 6 o'clock in the morning via a cronjob.
 
 Since tomcat sometimes hangs/crashes a smoketest jenkins job is setup which checks all 5 minutes the general availability of the demo site (develop and master). Another cronjob checks every 15 minutes if this smoketest failed and restarts tomcat accordingly.

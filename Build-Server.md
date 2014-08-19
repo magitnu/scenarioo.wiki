@@ -23,6 +23,11 @@ It's important that you use exactly the same <my-branch-name> values for both oc
 
 The server is maintained by adiherzog and forkch. Contact them if you need a Jenkins account.
 
+### Periodic restart of tomcat
+Tomcat is regularly restarted at 6 o'clock in the morning via a cronjob.
+
+Since tomcat sometimes hangs/crashes a smoketest jenkins job is setup which checks all 5 minutes the general availability of the demo site (develop and master). Another cronjob checks every 15 minutes if this smoketest failed and restarts tomcat accordingly.
+
 ### Setup of build server
 
 There are a number of aliases defined in the .bash_aliases file of the ubuntu user. They all start with `sc-` and lead to the Tomcat, Jenkins and the Scenarioo data directories.

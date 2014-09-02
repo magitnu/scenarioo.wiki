@@ -103,7 +103,7 @@ The XML fragment below should be added at the end of the configuration (extract 
 	</customObjectDetailColumns>
 </customObjectTabs>
 ```
-That configuration part enables the web client to show the tree structure in a separated tab. Basically, you also be able to configure as much tab's as you want - or you define different object-type's in one tab(e.g. "businessOperation")
+That configuration part enables the web client to show the tree structure in a separated tab. Basically, you also be able to configure as much tab's as you want - or you define different object-type's in one tab (e.g. "businessOperation").
 
 ## Contribute to Scenarioo
 

@@ -87,7 +87,27 @@ Unless it is decribe here, the only reference provided is the following example:
 
 Please contaxt us, if you plan to write such a file generator for any other langauge. In this case it would be great if you could contribute this generator as an API for your language to our community.
 
+# Configuration
+
+### How to enable the object-tree in scenarioo web client
+
+The XML fragment below should be added at the end of the configuration (extract from demo configuration, see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config.xml). Once you have an object type you would like to show in the object-tree, make sure that the object-type is listed in the `<objectTypesToDisplay>` tag. 
+```
+<customObjectTabs>
+	<id>calls</id>
+	<tabTitle>Calls</tabTitle>
+	<objectTypesToDisplay>service</objectTypesToDisplay>
+	<customObjectDetailColumns>
+		<columnTitle>Description</columnTitle>
+		<propertyKey>description</propertyKey>
+	</customObjectDetailColumns>
+</customObjectTabs>
+```
+That configuration part enables the web client to show the tree structure in a separated tab. Basically, you also be able to configure as much tab's as you want - or you define different object-type's in one tab(e.g. "businessOperation")
+
 ## Contribute to Scenarioo
+
+
 
 **If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:**
 

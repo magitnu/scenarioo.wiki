@@ -87,27 +87,42 @@ Unless it is decribe here, the only reference provided is the following example:
 
 Please contaxt us, if you plan to write such a file generator for any other langauge. In this case it would be great if you could contribute this generator as an API for your language to our community.
 
-# Configuration
+## Configuration
 
-### How to enable the object-tree in scenarioo web client
+Most of the features that are configurable in Scenarioo can be configured directly through the Configuration pages inside the Scenarioo webapplication. Just use the link "Manage" in the upper right corner.
 
-The XML fragment below should be added at the end of the configuration (extract from demo configuration, see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config.xml). Once you have an object type you would like to show in the object-tree, make sure that the object-type is listed in the `<objectTypesToDisplay>` tag. 
+This section describes some very special configurations that are not yet possible through the Scenarioo configuration pages directly.
+
+### Custom Object Tabs
+
+By adding custom object tabs to your scenarioo home page, you can enable browsing all objects of some type(s) (almost the same way as use cases can be browsed on the entry page). 
+
+This feature currently has to be enabled by adding some XML fragment to your Scenarioo configuration file.
+
+The following XML fragment added to your configuration file, will make all your objects in your scenarioo documentation of the listed <objectTypesToDisplay> browsable in one searchable object tree inside a new tab called "Calls" on the home page of Scenarioo. This example lists all objects of type "service", "businessOperation" and "uiAction" in one tree, just as you can see it in the Demo of Scenarioo. Also the details properties "description" and "realName" are displayed in the resulting tree table.
+
 ```
-<customObjectTabs>
-	<id>calls</id>
-	<tabTitle>Calls</tabTitle>
-	<objectTypesToDisplay>service</objectTypesToDisplay>
-	<customObjectDetailColumns>
-		<columnTitle>Description</columnTitle>
-		<propertyKey>description</propertyKey>
-	</customObjectDetailColumns>
-</customObjectTabs>
+    <customObjectTabs>
+        <id>calls</id>
+        <tabTitle>Calls</tabTitle>
+        <objectTypesToDisplay>service</objectTypesToDisplay>
+        <objectTypesToDisplay>businessOperation</objectTypesToDisplay>
+        <objectTypesToDisplay>uiAction</objectTypesToDisplay>
+        <customObjectDetailColumns>
+            <columnTitle>Description</columnTitle>
+            <propertyKey>description</propertyKey>
+        </customObjectDetailColumns>
+        <customObjectDetailColumns>
+            <columnTitle>Real Name for Service</columnTitle>
+            <propertyKey>realName</propertyKey>
+        </customObjectDetailColumns>
+    </customObjectTabs>
 ```
-That configuration part enables the web client to show the tree structure in a separated tab. Basically, you also be able to configure as much tab's as you want - or you define different object-type's in one tab (e.g. "businessOperation").
+This example is an extract from the demo configuration, for full example configuration file see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config.xml)
 
-## Contribute to Scenarioo
+You can also define more than one such tab, and a tab can also only list objects of one type (just as a list, no tree then).
 
-
+# Contribute to Scenarioo
 
 **If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:**
 

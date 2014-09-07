@@ -118,7 +118,7 @@ The following XML fragment added to your configuration file, will make all your 
         </customObjectDetailColumns>
     </customObjectTabs>
 ```
-This example is an extract from the demo configuration, for full example configuration file see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config.xml)
+This example is an extract from the demo configuration, for full example configuration file see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config-for-demo/config.xml)
 
 You can also define more than one such tab, and a tab can also only list objects of one type (just as a list, no tree then).
 

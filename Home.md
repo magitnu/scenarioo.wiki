@@ -99,7 +99,7 @@ By adding custom object tabs to your scenarioo home page, you can enable browsin
 
 This feature currently has to be enabled by adding some XML fragment to your Scenarioo configuration file.
 
-The following XML fragment added to your configuration file, will make all your objects in your scenarioo documentation of the listed <objectTypesToDisplay> browsable in one searchable object tree inside a new tab called "Calls" on the home page of Scenarioo. This example lists all objects of type "service", "businessOperation" and "uiAction" in one tree, just as you can see it in the Demo of Scenarioo. Also the details properties "description" and "realName" are displayed in the resulting tree table.
+The following XML fragment added to your configuration file, will make all your objects in your scenarioo documentation of the types listed as `<objectTypesToDisplay>` browsable in one searchable object tree inside a new tab called "Calls" on the home page of Scenarioo. This example lists all objects of type "service", "businessOperation" and "uiAction" in one tree, just as you can see it in the Demo of Scenarioo. Also the details properties "description" and "realName" are displayed in the resulting tree table as columns.
 
 ```
     <customObjectTabs>

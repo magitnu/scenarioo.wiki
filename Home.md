@@ -121,7 +121,9 @@ The following XML fragment added to your configuration file, will make all your 
 This example is an extract from the demo configuration, for full example configuration file see [config.xml](https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-server/src/main/resources/config-for-demo/config.xml)
 
 **IMPORTANT Remarks**: 
+
 1. Changing the configuration file manually always needs a server restart such that the changes take effect.
+
 2. Defining a new tab in the configuration, needs reimport of your builds to generate the data for the configured tabs. Just go to the "Manage" page and click on the refresh icons behind each build in the tab "Builds" to trigger a reimport.
 
 You can also define more than one such tab, and a tab can also only list objects of one type (just as a list, no tree then).

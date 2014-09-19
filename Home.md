@@ -37,7 +37,7 @@ There are different demo links for next release candidates of scenarioo, see und
 
 ### Scenarioo Webapplication Download
 
-Download of latest stable build of Release as JAR can be found here:
+The latest stable Scenarioo client JAR file can be downloaded here:
 [Latest stable release]
 (http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
 

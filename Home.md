@@ -25,7 +25,7 @@ https://github.com/scenarioo/scenarioo/issues
 
 # Demonstration
 
-We recommend the following demonstration of a scenarioo documentation to see all features of current Scenarioo version 1.0.x:
+We recommend the following demonstration of a scenarioo documentation to see all features of latest released Scenarioo version.
 
 http://demo.scenarioo.org/scenarioo-master
 
@@ -37,8 +37,8 @@ There are different demo links for next release candidates of scenarioo, see und
 
 ### Scenarioo Webapplication Download
 
-Download of latest stable build of Release 1.0 as JAR can be found here:
-[Latest 1.0.x]
+Download of latest stable build of Release as JAR can be found here:
+[Latest stable release]
 (http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
 
 Scenarioo requires Java 6 or higher.

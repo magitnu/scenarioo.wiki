@@ -6,6 +6,10 @@ The scenarioo JavaScript API helps you to produce user scenario documentation ou
 
 1. Add scenarioo-js as dev dependency to your package.json
 
+```
+npm install --save-dev scenarioo-js jasmine-reporters
+``` 
+
  ```javascript
  {
     "name": "mySuperWebapp",
@@ -17,7 +21,8 @@ The scenarioo JavaScript API helps you to produce user scenario documentation ou
  .
  .
  .
-        "scenarioo-js": "~0.1.0"
+        "scenarioo-js": "~0.1.6"
+        "jasmine-reporters": "^1.0.1"
     },
     "engines": {
         "node": ">=0.8.0"
@@ -41,6 +46,8 @@ The scenarioo JavaScript API helps you to produce user scenario documentation ou
  and 
  ```javascript
     onPrepare: function () {
+        require('jasmine-reporters');
+        var scenarioo = require('scenarioo-js');
         // pass in the target output directory
         jasmine.getEnv().addReporter(new scenarioo.reporter('./scenariodocu'));
     },

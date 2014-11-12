@@ -149,3 +149,9 @@ In case you are using the default version 2.0 configuration and you do not want 
 **If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:**
 
 [Information for Scenarioo Contributors](wiki/Contributor-Information)
+
+# How to Write a Scenarioo API for your favourite language
+
+The Java API is a core part of Scenarioo. Furthermore we maintain a C# and a JavaScript Protractor API. If you want to contribute to one of the APIs or want to start a new API in a different language, you will find all the required information on the following page.
+
+[Information for API writers](wiki/API-Developer-Information)

@@ -1,1 +1,1 @@
-Labels are a list of Strings that adhere to the following regular Expression: . an be set on UseCase, Scenario, Page (within Step)
+Labels are a list of Strings that adhere to the following regular Expression: `^[ a-zA-Z0-9_-]+$` . an be set on UseCase, Scenario, Page (within Step)

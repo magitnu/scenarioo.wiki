@@ -1,11 +1,16 @@
-# What is Scenarioo?
+# What can Scenarioo do for me?
 
-A development tool to produce and publish a "Living Documentation" of an application out of UI tests.
-Scenario lets you generate and browse a so called "User Scenario Documentation", which documents all user scenarios of your application as a series of screenshots, just like a storyboard or a photo book, where you can jump through your user scenarios from step to step, almost like a cangoroo.
+Scenarioo is a tool that helps you create an up-to-date software documentation leveraging existing UI tests. This can be an essential part of a "living documentation system" as described by Gojko Adzic in his book "Specification by Example".
 
-For a more detailed introduction, please consider our web page under http://www.scenarioo.org
+With Scenarioo you can document your frontend application from a business and user perspective. Each UI test scenario is documented as a flow of screens. For a better overview, these scenarios are grouped into use cases. This gives a good high level picture of what an application is capable of and what typical scenarios we had in mind when implementing it.
 
-The Scenarioo project mainly provides the following major building parts for your "Living Documentation" of your application:
+The Scenarioo web application lets you browse the documentation easily and lets you jump from screen to screen, almost like a cangaroo (therefore our logo).
+
+For a more detailed introduction, visit our web page under http://www.scenarioo.org
+
+# What does Scenarioo consist of?
+
+These are the parts of which Scenarioo is made of.
 
 1. **User Scenario Documentation File Format**: A defined file format for "User Scenario Documentations". The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
 
@@ -16,16 +21,9 @@ There are more such similar API libraries planned for other languages, please fe
 
 3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format. The webapplication is very helpful to share the documentation with all the stakeholders of your project.
 
-Maybe we will also provide some UI technology dependent (more powerful) APIs later that will help you to structure your UI tests right from the beginning (especially something for webtests using selenium could be very interesting and helpful, and we might start such a sub project).
+# See Scenarioo in Action
 
-But hey, the journey from automated testing to automated documentation using Scenarioo has just started and we have many ideas to be realized ...
-
-Just have a look at our backlog:
-https://github.com/scenarioo/scenarioo/issues
-
-# Demonstration
-
-We recommend the following demonstration of a scenarioo documentation to see all features of latest released Scenarioo version.
+Have a look at our demo:
 
 http://demo.scenarioo.org/scenarioo-master
 

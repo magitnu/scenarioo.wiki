@@ -6,7 +6,7 @@ There are already APIs for a few languages, currently Java, C# and Java Script w
 
 ## File structure
 
-See [File Structure](file-structure)
+See [file structure](File Structure).
 
 ## File contents
 

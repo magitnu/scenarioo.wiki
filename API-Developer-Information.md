@@ -95,3 +95,4 @@ Here are some concepts that are used in various objects of the API file format.
 
 * [Labels](Labels)
 * [Details](Details)
+* [Safe Identifiers](Safe Identifiers)

@@ -1,6 +1,6 @@
 Details are a generic data structure used for adding metadata in various places.
 
-Each details field is actually a String -> Any map. For adding some simple information, you could e.g. just use it like a String -> String map:
+Each details field is a String -> [String | ObjectDescription | ObjectList | ObjectReference | ObjectTreeNode] map. For adding some simple information, you could e.g. just use it like a String -> String map:
 
     <details>
         <entry>

@@ -4,6 +4,7 @@ The following fields are used as identifiers:
 * build name
 * use case name
 * scenario name
+* page name
 * object type
 * object name
 

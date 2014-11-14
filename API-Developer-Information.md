@@ -56,6 +56,21 @@ The documentation is structured into use cases. These use cases should whenever 
   * status: Whether the use case was successfully tested.
 * Recommended fields:
   * description: This should give a short description of the use case from a business perspective. All the use case descriptions together should give a good high level overview of the functionality your software offers.
+  * labels: Add some info that is interesting on the use case level. E.g. you could label all use cases with "admin" that can only be performed with the admin role.
+
+### Scenario Folder and scenario.xml
+
+A scenario documents a certain path that is possible to perform a use case. For the "log in" use case this could be "successful log in", "failed because of wrong password", "use forgot password link", etc.
+
+* A use case folder has a sub folder for each scenario
+* In each scenario folder there needs to be a `scenario.xml` file (complex type `scenario` in XML schema)
+* The folder name is the URL encoded version of the `name` value in the `scenario.xml` file
+* Mandatory fields:
+  * name: Scenario name, e.g. "successful log in"
+  * status: Whether the scenario was successful. A scenario usually corresponds to one test case. Therefore this just says whether the test case was green.
+* Recommended fields:
+  * description: Here you can add further information about what's special in a scenario and add further documentation about the logic used in the scenario. E.g. "A successful login is only possible if the account is already activated.".
+  * labels: Make navigation of scenarios easier, e.g. by labeling scenarios as "happy path" or "rare path".
 
 # Concepts
 

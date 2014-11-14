@@ -2,7 +2,7 @@ Labels are a list of strings that adhere to the following regular Expression:
 
 **^[ a-zA-Z0-9_-]+$** 
 
-They can be set on UseCase, Scenario and Page (within Step).
+They can be set on a Use Case, Scenario, Step (inside StepDescription) and a Page.
 
     ...
     <step>

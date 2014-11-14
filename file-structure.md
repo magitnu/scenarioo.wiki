@@ -1,3 +1,5 @@
+Scenarioo documentation data is stored in a certain structure of folders and files. The image below illustrates this.
+
 The figure below illustrates a documentation structure. It is represented by a hierarchical file and directory arrangement. Names and content can differ and depends on your naming in your documentation.
 
 There can be several branch and build directories - it is determined by your source and version control. Each of them contains XML file with more details about it like version no., name, date, etc.

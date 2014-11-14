@@ -39,7 +39,7 @@ If you are interested how you can use Scenarioo in your own project, have a look
 
 # Contribute to Scenarioo
 
-**If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:**
+If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:
 
 [Information for Scenarioo Contributors](wiki/Contributor-Information)
 

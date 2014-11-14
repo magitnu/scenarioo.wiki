@@ -78,8 +78,17 @@ A scenario is made up of steps. Your API can either automatically produce steps 
 
 * A scenario folder contains the `steps` and the `screenshots` subfolder
 * For each step, there is an image in the screenshot folder and an XML file in the steps folder (complex type `step` in XML schema)
+* Screenshots can be any web image format (preferably png or jpeg, whichever better fits your application)
+* The step XML files are just numbered like 000.xml, 001.xml, etc.
+* Mandatory fields: none
+* Recommended fields:
+  * page (complex type): The page is there to group several steps of the same page. Therefore something like the jsp name or an html filename including the AngularJs route could be a good page name.
+  * html (complex type): Source code of the page that was displayed in the moment the step was created. Leave it empty if your app is not HTML based.
+  * metadata.details (complex type): Add any interesting stuff in this generic data structure. E.g. it can be used for adding information about backend calls that were made to build the page.
 
+## Common Concepts
 
-# Concepts
+Here are some concepts that are used in various objects of the API file format.
 
-[Labels](Labels)
+* [Labels](Labels)
+* [Details](Details)

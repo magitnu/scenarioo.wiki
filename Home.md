@@ -23,11 +23,9 @@ There are more such similar API libraries planned for other languages, please fe
 
 # See Scenarioo in Action
 
-Have a look at our demo:
+Have a look at our demo: http://demo.scenarioo.org/scenarioo-master
 
-http://demo.scenarioo.org/scenarioo-master
-
-There are different demo links for next release candidates of scenarioo, see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
+There are also demo links for next release candidates of Scenarioo, see [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 # Use Scenarioo in your project
 

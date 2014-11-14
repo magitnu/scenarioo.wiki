@@ -72,6 +72,14 @@ A scenario documents a certain path that is possible to perform a use case. For 
   * description: Here you can add further information about what's special in a scenario and add further documentation about the logic used in the scenario. E.g. "A successful login is only possible if the account is already activated.".
   * labels: Make navigation of scenarios easier, e.g. by labeling scenarios as "happy path" or "rare path".
 
+### Steps
+
+A scenario is made up of steps. Your API can either automatically produce steps on certain events or it can leave it up to the user to decide when a step should be created.
+
+* A scenario folder contains the `steps` and the `screenshots` subfolder
+* For each step, there is an image in the screenshot folder and an XML file in the steps folder (complex type `step` in XML schema)
+
+
 # Concepts
 
 [Labels](Labels)

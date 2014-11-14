@@ -2,7 +2,7 @@
 
 The APIs are used to store documentation information that can then be displayed by the Scenarioo web application. Therefore an API has to store information in the the format that Scenarioo can understand.
 
-There are already APIs for a few languages, currently Java, C# and Java Script with Protractor. If you use any other language / framework, you need to create an API for it.
+There are already APIs for a few languages, currently Java, C# and Java Script with Protractor. If you use any other language / framework, you need to create an API for it. Please contact us, if you plan to write such a new API any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
 
 ## File structure
 
@@ -13,6 +13,8 @@ Scenarioo documentation data is stored in a certain structure of folders and fil
 ## File contents
 
 The structure of the files is defined by the Java API. From the Java API we also create an [XML Schema](https://github.com/scenarioo/scenarioo-java/blob/develop/src/main/resources/scenarioo-schemas/scenarioo-api.xsd) that you can use as a reference. Unfortunately, this XML Schema does not have a proper namespace yet. Have a look at the following sections for more information about the XML files.
+
+There's also an [example documentation](https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample) build that you can use as a reference (produced by the Java API): 
 
 **Important note:** Whenever we talk about URL encoding here, we use the `+` sign to encode a space character instead of `%20`.
 
@@ -42,7 +44,6 @@ You probably want to run a regular build for generating the documentation data. 
 * The folder name is the URL encoded version of the `name` value in the `build.xml` file
 * Mandatory fields:
   * name: Use something that reflects the order of your builds, e.g. the date or a sequence number.
-  * revision: Revision in the version control system you are using.
   * date: Start date / time of the build
   * status: Whether the build was a `success` or `failed`. It's not recommended to use any other values than those two.
 

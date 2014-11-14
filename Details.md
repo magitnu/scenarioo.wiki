@@ -24,8 +24,8 @@ There's one special trick: If an object in the details data structure has the tw
                         <type>serviceCall</type>
                         <details>
                             <entry>
-<key>time needed</key>
-<value xsi:type="xs:int">379</value>
+                                <key>time needed</key>
+                                <value xsi:type="xs:int">379</value>
                             </entry>
                         </details>
                     </items>
@@ -34,8 +34,8 @@ There's one special trick: If an object in the details data structure has the tw
                         <type>serviceCall</type>
                         <details>
                             <entry>
-<key>time needed</key>
-<value xsi:type="xs:int">210</value>
+                                <key>time needed</key>
+                                <value xsi:type="xs:int">210</value>
                             </entry>
                         </details>
                     </items>

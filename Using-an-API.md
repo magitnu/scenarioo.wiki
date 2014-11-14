@@ -4,7 +4,7 @@ If you are using one of the following languages / frameworks, then you are lucky
 
 
 * [Java API for Java 6 and newer](scenarioo-java)
-* [Java Script with Protractor](scenarioo-js)
+* [Java Script with WebDriverJS](scenarioo-js)
 * [C# API](scenarioo-cs)
 
 # Other Languages / Frameworks

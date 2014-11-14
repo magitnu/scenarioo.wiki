@@ -25,7 +25,7 @@ This is the folder where all the Scenarioo documentation for one application res
 
 Scenarioo allows to document several branches of your applications. You can use this to document coexisting branches and also to document different versions of your software. It most projects where we use Scenarioo so far, we document each version of our software as a separate branch. Usually this corresponds to a branch in our version control system.
 
-* The documentation root has a subfolder for each branch
+* The documentation root has a sub folder for each branch
 * In each branch folder, there needs to be a `branch.xml` file (complex type `branch` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `branch.xml` 
 * Mandatory fields:
@@ -35,7 +35,7 @@ Scenarioo allows to document several branches of your applications. You can use 
 
 You probably want to run a regular build for generating the documentation data. For this purpose, each branch is structured in a number of builds.
 
-* A branch folder has a subfolder for each build
+* A branch folder has a sub folder for each build
 * In each build folder, there needs to be a `build.xml` file (complex type `build` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `build.xml` file
 * Mandatory fields:
@@ -43,6 +43,19 @@ You probably want to run a regular build for generating the documentation data. 
   * revision: Revision in the version control system you are using.
   * date: Start date / time of the build
   * status: Whether the build was a `success` or `failed`. It's not recommended to use any other values than those two.
+
+### Use Case Folder and usecase.xml
+
+The documentation is structured into use cases. These use cases should whenever possible reflect the business view. Typical examples are "log in", "send in-app message", "order pizza" or "change profile settings".
+
+* A build folder has a sub folder for each use case
+* In each use case folder, there needs to be a `usecase.xml` file (complex type `useCase` in XML schema)
+* The folder name is the URL encoded version of the `name` value in the `usecase.xml` file
+* Mandatory fields:
+  * name: Use case name, e.g. "log in" or "change profile settings". Keep this short and use the description field for more information.
+  * status: Whether the use case was successfully tested.
+* Recommended fields:
+  * description: This should give a short description of the use case from a business perspective. All the use case descriptions together should give a good high level overview of the functionality your software offers.
 
 # Concepts
 

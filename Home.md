@@ -144,6 +144,12 @@ The default configuration since scenarioo version 2.0 already comes with two suc
 ```
 In case you are using the default version 2.0 configuration and you do not want to see "Labels" and "Pages" in your documentation, you can remove those tabs by removing this configuration part from your config.xml file and restart the server.
 
+# Use Scenarioo in your project
+
+If you are interested how you can use Scenarioo in your own project, have a look here:
+
+[How to use Scenarioo](How to use Scenarioo)
+
 # Contribute to Scenarioo
 
 **If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page:**

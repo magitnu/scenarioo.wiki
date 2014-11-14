@@ -12,11 +12,11 @@ For a more detailed introduction, visit our web page under http://www.scenarioo.
 
 These are the parts of which Scenarioo is made of.
 
-1. **Scenarioo file format and folder structure**: A defined file format for "User Scenario Documentations". The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
+1. **Scenarioo file format and folder structure**: A format for storing the generated documentation. The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
 
-2. **Scenarioo-APIs for different languages (Java, C#, Javascript)**:
+2. **Scenarioo-APIs for different languages (Java, C#, JavaScript)**:
 Each API is a library that you can use in your UI tests to generate user scenario documentations in the defined scenarioo format. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other UI Testing technology). 
-Currently there are versions for Java, Javascript and C#, but only the Java version is considered to be the most stable feature complete master implementation.
+Currently there are versions for Java, JavaScript and C#, but only the Java version is considered to be the most stable feature complete master implementation.
 There are more such similar API libraries planned for other languages, please feel free to contact us to contribute an API for any other language to produce the same file format output.
 
 3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format. The webapplication is very helpful to share the documentation with all the stakeholders of your project.

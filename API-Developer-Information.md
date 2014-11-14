@@ -6,7 +6,9 @@ There are already APIs for a few languages, currently Java, C# and Java Script w
 
 ## File structure
 
-See [file structure](File Structure).
+Scenarioo documentation data is stored in a certain structure of folders and files. The image below illustrates this.
+
+[![](https://cloud.githubusercontent.com/assets/5416988/3470916/a2e181bc-02be-11e4-99af-aaa42c222128.jpg)](https://cloud.githubusercontent.com/assets/5416988/3470838/f6fab378-02bd-11e4-8405-06d4d89c90a3.jpg)
 
 ## File contents
 

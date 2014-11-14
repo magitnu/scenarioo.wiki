@@ -1,6 +1,8 @@
-# Task of an API
+## Why do I need an API?
 
 The APIs are used to store documentation information that can then be displayed by the Scenarioo web application. Therefore an API has to store information in the the format that Scenarioo can understand.
+
+There are already APIs for a few languages, currently Java, C# and Java Script with Protractor. If you use any other language / framework, you need to create an API for it.
 
 ## File structure
 
@@ -14,20 +16,33 @@ The structure of the files is defined by the Java API. From the Java API we also
 
 ### Documentation Root
 
+This is the folder where all the Scenarioo documentation for one application resides. It's great if your API somehow allows to set the documentation root only once so that it does not have to be supplied each time a new use case, scenario or step is stored.
+
 * Configured in property `testDocumentationDirPath` of `config.xml` 
 * Can also be set via `Manage` -> `General` -> `Documentation Data Directory Path` in the Scenarioo UI
 
-This is the folder where all the Scenarioo documentation for one application resides. It's great if your API somehow allows to set the documentation root only once so that it does not have to be supplied each time a new use case, scenario or step is stored.
-
 ### Branch Folder and branch.xml
 
-* Each branch has one subfolder in the documentation root
-* Complex type `branch` in XML schema
+Scenarioo allows to document several branches of your applications. You can use this to document coexisting branches and also to document different versions of your software. It most projects where we use Scenarioo so far, we document each version of our software as a separate branch. Usually this corresponds to a branch in our version control system.
+
+* The documentation root has a subfolder for each branch
+* In each branch folder, there needs to be a `branch.xml` file (complex type `branch` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `branch.xml` 
 * Mandatory fields:
   * name: Use something that identifies your branch or your software version, e.g. "Release 2014-10-25", "Version 3.1", "trunk" or "123-some-super-new-feature".
 
-Scenarioo allows to document several branches of your applications. You can use this to document coexisting branches and also to document different versions of your software. It most projects where we use Scenarioo so far, we document each version of our software as a separate branch. Usually this corresponds to a branch in our version control system.
+### Build Folder and build.xml
+
+You probably want to run a regular build for generating the documentation data. For this purpose, each branch is structured in a number of builds.
+
+* A branch folder has a subfolder for each build
+* In each build folder, there needs to be a `build.xml` file (complex type `build` in XML schema)
+* The folder name is the URL encoded version of the `name` value in the `build.xml` file
+* Mandatory fields:
+  * name: Use something that reflects the order of your builds, e.g. the date or a sequence number.
+  * revision: Revision in the version control system you are using.
+  * date: Start date / time of the build
+  * status: Whether the build was a `success` or `failed`. It's not recommended to use any other values than those two.
 
 # Concepts
 

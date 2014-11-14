@@ -2,7 +2,7 @@
 
 The APIs are used to store documentation information that can then be displayed by the Scenarioo web application. Therefore an API has to store information in the the format that Scenarioo can understand.
 
-There are already APIs for a few languages, currently Java, C# and Java Script with Protractor. If you use any other language / framework, you need to create an API for it. Please contact us, if you plan to write such a new API any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
+There are already APIs for a few languages, currently Java, C# and Java Script with WebDriverJS. If you use any other language / framework, you need to create an API for it. Please contact us, if you plan to write such a new API any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
 
 ## File structure
 

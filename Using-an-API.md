@@ -3,9 +3,9 @@
 If you are using one of the following languages / frameworks, then you are lucky. You can just start writing documentation for Scenarioo using one of these APIs:
 
 
-* [Java API for Java 6 and newer](../scenarioo-java)
-* [Java Script with Protractor](../scenarioo-js)
-* [C# API](../scenarioo-cs)
+* [Java API for Java 6 and newer](/scenarioo-java)
+* [Java Script with Protractor](../wiki/scenarioo-js)
+* [C# API](scenarioo-cs)
 
 # Other Languages / Frameworks
 

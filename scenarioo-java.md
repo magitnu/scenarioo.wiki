@@ -1,4 +1,4 @@
-The scenarioo Javat API is a Java libary that helps you to produce correct scenarioo documentations in your file system, out of your UI tests, such that the scenarioo web application can read those documentations and present them to your stakeholders and let them browse it.
+The Scenarioo Java API is a Java library that helps you produce correct Scenarioo documentations in your file system, out of your UI tests, such that the Scenarioo web application can read those documentations and present them to your stakeholders and let them browse it.
 
 ## Getting the Java library as a JAR
 
@@ -16,7 +16,7 @@ The following example shows the correct gradle dependency for using scenarioo in
       }
 
       dependencies {
-         compile 'org.scenarioo:scenarioo-java:1.0.0'
+         compile 'org.scenarioo:scenarioo-java:2.0.1'
       }
 
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle

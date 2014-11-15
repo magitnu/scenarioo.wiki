@@ -11,7 +11,7 @@
 * [Commit rules](Commit rules)
 
 ### Architecture
-* [Core Concepts](Core-Concepts).
+* [Core Concepts](Core-Concepts)
 
 ### Branching and Releases
 * [Versioning](Versioning)

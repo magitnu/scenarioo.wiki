@@ -1,7 +1,7 @@
 For the development we following the branching model as advertised by Nvie on http://nvie.com/posts/a-successful-git-branching-model/.
 
 Please read and follow the procedure carefully and remember the following picture by heart:
-![](http://nvie.com/img/2009/12/Screen-shot-2009-12-24-at-11.32.03.png)
+![](http://nvie.com/img/git-model@2x.png)
 
 We follow the proposed naming conventions for the names of branches.
 

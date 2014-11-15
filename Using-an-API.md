@@ -1,7 +1,8 @@
 # Existing APIs
 
-If you are using one of the following languages / frameworks, then you are lucky. You can just start writing documentation for Scenarioo using one of these APIs:
+Before you start using an API, it's a good idea to look at the [core concepts of Scenarioo](Core-Concepts).
 
+If you are using one of the following languages / frameworks, then you are lucky. You can just start writing documentation for Scenarioo using one of these APIs:
 
 * [Java API for Java 6 and newer](scenarioo-java)
 * [Java Script with WebDriverJS](scenarioo-js)

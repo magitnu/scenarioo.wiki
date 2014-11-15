@@ -11,8 +11,7 @@
 * [Commit rules](Commit rules)
 
 ### Architecture
-* [Scenarioo File Structure](file-structure)
-* [Documentation Model and Architecture](Documentation Model and Architecture)
+* [Core Concepts](Core-Concepts).
 
 ### Branching and Releases
 * [Versioning](Versioning)

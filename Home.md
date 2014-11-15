@@ -12,14 +12,12 @@ For a more detailed introduction, visit our web page under http://www.scenarioo.
 
 These are the parts of which Scenarioo is made of.
 
-1. **Scenarioo file format and folder structure**: A format for storing the generated documentation. The format is defined as a directory in the filesystem with several sub-directories to contain all screenshots (as PNG or JPEGs) of all application's tested user scenarios, together with additional informations about the steps, scenarios, usecases etc. as XML files in a defined format.
+1. **Scenarioo file format and folder structure**: A format for storing the generated user scenario documentation. As a user of Scenarioo you don't need to know much about this structure, because you probably just want to use one of the existing APIs. If you want to know more about the format, have a look at the [Information for API writers](wiki/API-Developer-Information).
 
-2. **Scenarioo-APIs for different languages (Java, C#, JavaScript)**:
-Each API is a library that you can use in your UI tests to generate user scenario documentations in the defined scenarioo format. The API is independent of any UI testing technology (could be used in your Selenium tests as well as in Robotium or SWTBot or any other UI Testing technology). 
-Currently there are versions for Java, JavaScript and C#, but only the Java version is considered to be the most stable feature complete master implementation.
-There are more such similar API libraries planned for other languages, please feel free to contact us to contribute an API for any other language to produce the same file format output.
+2. **Scenarioo APIs for different languages (currently Java, C#, JavaScript with WebdriverJS and Jasmine)**:
+To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo APIs are here to help you with this task. They know how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [Using an API](Using an API) to find out more.
 
-3. **A web application for browsing such generated User Scenario Documentations**: This is the major part of Scenarioo that helps you comfortably browsing your generated User Scenario Documentations that you generated using the API or just the defined file format. The webapplication is very helpful to share the documentation with all the stakeholders of your project.
+3. **Scenarioo web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at [Scenarioo Web Application Setup](Scenarioo Web Application Setup).
 
 # See Scenarioo in Action
 

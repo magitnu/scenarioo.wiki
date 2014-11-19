@@ -4,20 +4,32 @@ This page describes the setup and important usage information about the developm
 
 Some of the core developers use a virtual machine with all the required tools for Scenarioo development. As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
-**General**
+## General
 
 * As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
 * Our build uses Gradle, but you **do not need to install Gradle**, as we use the [Gradle Wrapper](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)
 
-**Client Development**
+## Client Development
 
 For the client side of Scenarioo, you need to install these tools:
 
-* **[node.js](http://nodejs.org/download)** (also contains _npm_, the _node package manager_)
-  * **yoman, grunt, bower, PhantomJS**: `npm install -g yo grunt-cli bower phantomjs`
+### Node.js
+
+Official Download: http://nodejs.org/download (Windows, Mac, Linux Source)
+
+On Ubuntu, you can install node.js like this (from [http://askubuntu.com/a/83290](http://askubuntu.com/a/83290)):
+
+```
+sudo add-apt-repository ppa:chris-lea/node.js
+sudo apt-get update
+sudo apt-get install nodejs
+```
+
+## yoman, grunt, bower, PhantomJS:
+`npm install -g yo grunt-cli bower phantomjs`
 * Web-IDE (we use [WebStorm](http://www.jetbrains.com/webstorm/)) or your favourite text editor
 
-**Server Development**
+## Server Development
 
 For the server side, you need to install these tools:
 
@@ -29,7 +41,7 @@ For the server side, you need to install these tools:
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
  
 
-**First startup of server and client**
+## First startup of server and client
 
 Now that you have all the tools for development installed, you probably want to get started running the server and the client.
 

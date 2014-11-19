@@ -17,15 +17,7 @@ For the client side of Scenarioo, you need to install these tools:
 
 Official Download: http://nodejs.org/download (Windows, Mac, Linux Source)
 
-On Ubuntu, you can install node.js like this (from [http://askubuntu.com/a/83290](http://askubuntu.com/a/83290)):
-
-```
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get install nodejs
-mkdir ~/.npm_global
-sudo npm config set prefix ~/.npm_global -g
-```
+For Ubuntu see [How to install node.js on Ubuntu](NodeJs Ubuntu).
 
 Install yoman, grunt, bower, PhantomJS globally:
 `npm install -g yo grunt-cli bower phantomjs`

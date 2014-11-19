@@ -23,11 +23,17 @@ On Ubuntu, you can install node.js like this (from [http://askubuntu.com/a/83290
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs
+mkdir ~/npm_global
+sudo npm config set prefix ~/npm_global -g
 ```
 
-## yoman, grunt, bower, PhantomJS:
+Install yoman, grunt, bower, PhantomJS globally:
 `npm install -g yo grunt-cli bower phantomjs`
-* Web-IDE (we use [WebStorm](http://www.jetbrains.com/webstorm/)) or your favourite text editor
+
+### IDE for web development
+
+You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.jshintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
+
 
 ## Server Development
 

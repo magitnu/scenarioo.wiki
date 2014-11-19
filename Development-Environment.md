@@ -23,8 +23,8 @@ On Ubuntu, you can install node.js like this (from [http://askubuntu.com/a/83290
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs
-mkdir ~/npm_global
-sudo npm config set prefix ~/npm_global -g
+mkdir ~/.npm_global
+sudo npm config set prefix ~/.npm_global -g
 ```
 
 Install yoman, grunt, bower, PhantomJS globally:

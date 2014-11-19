@@ -11,4 +11,3 @@ The following fields are used as identifiers:
 This means, that they can also be part of a URL. And because of that, the following characters are not allowed in identifiers:
 * /
 * \
-* ? (currently still allowed, but will be disallowed in the future, see [#346](../issues/346))

@@ -31,8 +31,16 @@ Next, install the local modules needed by the Scenarioo client. For this, you ha
 npm install
 ```
 
-If this worked so far without ugly error messages, it looks all fine. Now you are ready to run the grunt build. Quickly test whether this works by running the unit tests as follows:
+If this worked so far without ugly error messages, it looks all fine. Install the bower dependencies now:
+
+```
+bower install
+```
+
+Now you are ready to run the grunt build. Quickly test whether this works by running the unit tests as follows:
 
 ```
 grunt test:unit
 ```
+
+Also have a look at the [client build section](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#howto-use-yeoman-grunt-bower-karma-for-angular-js-client) of the Develpment Environment page.

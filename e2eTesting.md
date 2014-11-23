@@ -22,7 +22,10 @@ Prerequisites:
   ```
   ./node_modules/protractor/bin/webdriver-manager update --chrome
   ```
-
+  On Windows:
+  ```
+  node ./node_modules/protractor/bin/webdriver-manager update
+  ```
  * Copy the file 'protractor-e2e.conf.js.sample' to 'protractor-e2e.conf.js' and adjust the 'seleniumServerJar' and 'chromeDriver' paths.
 
 

@@ -88,3 +88,18 @@ If you want to use the same tools that the Scenarioo core developers use, instal
   * Import the project using `File` -> `Import...` -> `Gradle` -> `Gradle Project`. Browse to the location where you checked out the Scenarioo repository. Click `Build Model`. Then select all projects except `scenarioo-client` and import them.
 * WebStorm 9
 * Firefox and Google Chrome
+
+# Start it up
+
+## Create some test data
+
+* Run the `scenarioo-docu-generation-example` project as a JUnit test. This generates some documentation data that we use for testing the Scenarioo web app.
+
+* Then start up the `scenarioo-server` in Tomcat.
+
+* Run the client by executing `grunt server` in the `scenarioo-server` folder. Now you should see the Scenarioo web application in your default browser.
+
+* Go to Manage -> General Settings and configure the "Documentation Data Directory Path" to where .../scenarioo-docu-generation-example/build/scenarioDocuExample is located. Save the change.
+
+* Go to the Builds tab and click "Import & Update builds". Now you should see a few builds. When you refresh the page, the should all be imported. You can now select the branch and build in the navigation bar. If you see a list of use cases, you are ready to start development.
+

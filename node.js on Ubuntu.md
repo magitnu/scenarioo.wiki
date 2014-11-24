@@ -31,7 +31,7 @@ If you did not clone the Scenarioo repo yet, do so now:
 git clone https://github.com/scenarioo/scenarioo.git scenarioo
 ```
 
-Next, install the local modules needed by the Scenarioo client. For this, you have to navigate to the `scenarioo-client` folder that you checked out. Then execute:
+Next, install the local modules needed by the Scenarioo client. For this, you have to navigate to the `scenarioo/scenarioo-client` folder that you checked out. Then execute:
 
 ```
 npm install

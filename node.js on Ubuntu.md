@@ -25,6 +25,12 @@ Now you are ready to install the few global node modules that we need for Scenar
 npm install -g yo grunt-cli bower phantomjs
 ```
 
+If you did not clone the Scenarioo repo yet, do so now:
+
+```
+git clone https://github.com/scenarioo/scenarioo.git scenarioo
+```
+
 Next, install the local modules needed by the Scenarioo client. For this, you have to navigate to the `scenarioo-client` folder that you checked out. Then execute:
 
 ```

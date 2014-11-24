@@ -69,11 +69,9 @@ sudo apt-get install openjdk-6-jdk
 
 # Tomcat
 
-```
-sudo apt-get install tomcat7
-```
+Just download and unzip. Don't use `apt-get` for this.
 
-Also add Tomcat as a server in Eclipse. You will probably find it under `/usr/share/tomcat7`. In case of any trouble, have a look [here](http://gridlab.dimes.unical.it/lackovic/eclipse-tomcat-ubuntu-jersey/).
+Then add it in the Eclipse Servers section.
 
 # IDEs and Browsers
 

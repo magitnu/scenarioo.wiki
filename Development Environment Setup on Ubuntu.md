@@ -45,6 +45,8 @@ Next, install the local modules needed by the Scenarioo client. For this, you ha
 npm install
 ```
 
+# Build with Bower and Grunt
+
 If this worked so far without ugly error messages, it looks all fine. Install the bower dependencies now:
 
 ```
@@ -58,3 +60,16 @@ grunt test:unit
 ```
 
 Also have a look at the [client build section](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#howto-use-yeoman-grunt-bower-karma-for-angular-js-client) of the Develpment Environment page.
+
+# Java Development Kit
+
+```
+sudo apt-get install openjdk-6-jdk
+```
+
+# IDEs
+
+If you want to use the same tools that the Scenarioo core developers use, install these:
+
+* Eclipse Luna
+* WebStorm 9

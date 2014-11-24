@@ -33,6 +33,8 @@ Now you are ready to install the few global node modules that we need for Scenar
 npm install -g yo grunt-cli bower phantomjs
 ```
 
+# Clone the Scenarioo repository
+
 If you did not clone the Scenarioo repo yet, do so now:
 
 ```

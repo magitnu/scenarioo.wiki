@@ -73,12 +73,18 @@ Just download and unzip. Don't use `apt-get` for this.
 
 Then add it in the Eclipse Servers section.
 
+For running Scenarioo you need to speicify the folder where Scenarioo should store its config.xml file. Add the following line to Tomcats context.xml file and set the value you want.
+
+```
+<Parameter name="scenariooConfigurationDirectory" value=">>>path to a directory where your scenarioo config.xml will be or is stored<<<" override="true" description="Location of scenarioo config.xml file"/>
+```
+
 # IDEs and Browsers
 
 If you want to use the same tools that the Scenarioo core developers use, install these:
 
 * Eclipse Luna
-  * Add the Gradle plubing (http://dist.springsource.com/release/TOOLS/gradle, only select Gradle IDE).
+  * Add the Gradle plugin (http://dist.springsource.com/release/TOOLS/gradle, only select Gradle IDE).
   * Import the project using `File` -> `Import...` -> `Gradle` -> `Gradle Project`. Browse to the location where you checked out the Scenarioo repository. Click `Build Model`. Then select all projects except `scenarioo-client` and import them.
 * WebStorm 9
 * Firefox and Google Chrome

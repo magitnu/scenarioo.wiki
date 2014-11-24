@@ -91,8 +91,6 @@ If you want to use the same tools that the Scenarioo core developers use, instal
 
 # Start it up
 
-## Create some test data
-
 * Run the `scenarioo-docu-generation-example` project as a JUnit test. This generates some documentation data that we use for testing the Scenarioo web app.
 
 * Then start up the `scenarioo-server` in Tomcat.

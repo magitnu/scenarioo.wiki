@@ -1,3 +1,11 @@
+# Git
+
+```
+sudo npm install git
+```
+
+# NPM
+
 Install node.js from Chris Leas PPA repository (see also [http://askubuntu.com/a/83290](http://askubuntu.com/a/83290)):
 
 ```

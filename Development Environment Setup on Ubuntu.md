@@ -73,7 +73,7 @@ sudo apt-get install openjdk-6-jdk
 sudo apt-get install tomcat7
 ```
 
-Also add Tomcat as a server in Eclipse.
+Also add Tomcat as a server in Eclipse. You will probably find it under `/usr/share/tomcat7`.
 
 # IDEs and Browsers
 

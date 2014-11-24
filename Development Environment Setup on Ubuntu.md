@@ -67,9 +67,20 @@ Also have a look at the [client build section](https://github.com/scenarioo/scen
 sudo apt-get install openjdk-6-jdk
 ```
 
-# IDEs
+# Tomcat
+
+```
+sudo apt-get install tomcat7
+```
+
+Also add Tomcat as a server in Eclipse.
+
+# IDEs and Browsers
 
 If you want to use the same tools that the Scenarioo core developers use, install these:
 
 * Eclipse Luna
+  * Add the Gradle plubing (http://dist.springsource.com/release/TOOLS/gradle, only select Gradle IDE).
+  * Import the project using `File` -> `Import...` -> `Gradle` -> `Gradle Project`. Browse to the location where you checked out the Scenarioo repository. Click `Build Model`. Then select all projects except `scenarioo-client` and import them.
 * WebStorm 9
+* Firefox and Google Chrome

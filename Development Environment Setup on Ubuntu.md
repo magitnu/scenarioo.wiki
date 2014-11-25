@@ -63,11 +63,17 @@ grunt test:unit
 
 Also have a look at the [client build section](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#howto-use-yeoman-grunt-bower-karma-for-angular-js-client) of the Develpment Environment page.
 
-# Java Development Kit
+# Java Development Kit for Java 6
+
+Install Java 6 JDK and make sure it is the default Java version on your system. If you want to use WebStorm 9, the official Sun / Oracle Java version is required. Otherwise you can also use OpenJDK. We can recommend the following way to do it ([as described here](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html)):
 
 ```
-sudo apt-get install openjdk-6-jdk
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java6-installer
 ```
+
+Execute `java -version` to make sure the version is 1.6.xx.
 
 # Tomcat
 

@@ -58,14 +58,14 @@ Therefore every developers MUST set the following manually (**bold settings are 
 1. Choose Window / Preferences / Java / Editor / Save Actions 
 2. Choose following settings:
   * [x] Perform the selected actions on save
-  * **[x] Format source code: (x) Format edited lines**
+  * [x] **Format source code: (x) Format edited lines**
   * [x] Organize imports
   * [x] Additional actions
 3. Select "Configure" and configure following settings:
   * Code Organizing :
-    * **[x] Remove trailing whitespace: (x) Ignore empty lines **
-    * **[ ] Correct indentation   (IMPORTANT: DO NEVER select this!!!) **
-    * **[ ] Sort members (DO NEVER select this!)**
+    * [x] **Remove trailing whitespace: (x) Ignore empty lines **
+    * [ ] **Correct indentation   (IMPORTANT: DO NEVER select this!!!) **
+    * [ ] **Sort members (DO NEVER select this!)**
   * Code Style:
     * [x] Use blocks in if/while/gfor/do: (x) always
     * [ ] Use parentheses in expressions: not selected!

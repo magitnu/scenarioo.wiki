@@ -27,11 +27,11 @@ Simply import the preferences.epf file into your eclipse:
     * click "Apply"
     * click "OK"
     * **IMPORTANT: MAKE SURE TO TEST WHETHER YOUR FORMAT SETTINGS ARE CORRECTLY APPLIED BEFORE CONTINUING AS FOLLOWS:** This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
-       * Choose a unchanged Java File from scenarioo-server in Eclipse and make a small change to it (choose one that is allready formated correctly, e.g. TODO @bruderol propose an appropriate file here for testing this). 
-       * Save it and select Ctrl+Alt+F to format this file
-       * Since you did not change much, it should not reformat much (only the place where you made your small change).
-       * Make a diff to see which changes have been done to the file, there should be no unexpected changes to the file, except for your small change.
-       * If there are additional formating changes to the file, DO NOT CONTINUE TO CHANGE ANY FILES with this wrong formatting changes and immediately contact a lead developer to clarify correct formatting settings. Thanks!
+       * Choose a unchanged Java File from scenarioo-server in Eclipse and open it (choose one that is allready formated correctly, e.g. use the class ObjectReferenceTreeBuilder for testing this). 
+       * Select Ctrl+Shift+F to format the whole file
+       * Since you did not change anything in the file, it should not reformat anything
+       * Make a diff to see which changes have been done to the file, there should be no changes at all.
+       * If there are formating changes to the file, DO NOT CONTINUE TO CHANGE ANY FILES with this wrong formatting settings and immediately contact a lead developer to clarify correct formatting settings. Thanks!
 
 From now on, do not change any of these settings in the Eclipse preferences dialog. All developers should use the same settings.
 
@@ -88,6 +88,13 @@ Therefore every developers MUST set the following manually (**bold settings are 
     * [ ] Remove unsued local variables (you may check this if you like)
     * [x] Remove unnecessary casts
     * [x] Remove unnecessary $NON-NLS$ tags
+4. verify that your settings are correct, by doing the following:
+   * Open class "DummyIdeFormattingSettingTestClass"
+   * In the first method enter some code that should be formatted
+   * Choose Ctrl+S to save your changes
+   * the part of the code that you entered should become properly formatted
+   * the rest of the code should not be reformatted (also no removed trailing whitespaces or empty lines!)
+   * contact a lead developer to find out what is wrong, in case this is not the case (do not continue with bad formatting settings like these)
 
 ## 1.4 Editor Contentassist Templates
 

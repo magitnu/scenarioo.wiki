@@ -17,18 +17,17 @@ Simply import the preferences.epf file into your eclipse:
 
 1. File / Import / General / Preferences
 2. Choose the preferences.epf file and choose to import everything.
+3. Because of a bug in eclipse the formatting settings do not get applied correctly, therefore you have to do the following:
+    * go to Window/Preferences
+    * choose 
+    * **IMPORTANT: MAKE SURE TO TEST WHETHER YOUR FORMAT SETTINGS ARE CORRECTLY APPLIED BEFORE CONTINUING AS FOLLOWS:** This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
+       * Choose a unchanged Java File from scenarioo-server in Eclipse and make a small change to it (choose one that is allready formated correctly, e.g. TODO @bruderol propose an appropriate file here for testing this). 
+       * Save it and select Ctrl+Alt+F to format this file
+       * Since you did not change much, it should not reformat much (only the place where you made your small change).
+       * Make a diff to see which changes have been done to the file, there should be no unexpected changes to the file, except for your small change.
+       * If there are additional formating changes to the file, DO NOT CONTINUE TO CHANGE ANY FILES with this wrong formatting changes and immediately contact a lead developer to clarify correct formatting settings. Thanks!
 
 From now on, do not change any of these settings in the Eclipse preferences dialog. All developers should use the same settings.
-
-
-**IMPORTANT:**
-**Please make sure and test whether your formatting settings in Eclipse are correctly applied, before you start to change existing classes.**
-This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
-**Therefore please test your eclipse preferences as following:**
-Choose a Java File in Eclipse and make a small change to it. When saving this file the file should get formatted (auto save action), but since you did not change much, it should not reformat much (only the place where you made your small change).
-In case you realise, that eclispe is reformatting code, that you did not change, please do not continue to change sources, first make sure that you somehow get your eclipse correctly configured.
-Maybe also get in touch with other developers to clarify if everybody else is using the right settings.
-Thanks!
 
 ## 1.2 Codetemplates Preferences
 

@@ -19,7 +19,11 @@ Simply import the preferences.epf file into your eclipse:
 2. Choose the preferences.epf file and choose to import everything.
 3. Because of a bug in eclipse the formatting settings do not get applied correctly, therefore you have to do the following:
     * go to Window/Preferences
-    * choose 
+    * choose Java/Code Style/Formatter
+    * verify active profile: should be "scenarioo"
+    * select "edit...", do not change anything and select "OK"
+    * click "Apply"
+    * click "OK"
     * **IMPORTANT: MAKE SURE TO TEST WHETHER YOUR FORMAT SETTINGS ARE CORRECTLY APPLIED BEFORE CONTINUING AS FOLLOWS:** This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
        * Choose a unchanged Java File from scenarioo-server in Eclipse and make a small change to it (choose one that is allready formated correctly, e.g. TODO @bruderol propose an appropriate file here for testing this). 
        * Save it and select Ctrl+Alt+F to format this file

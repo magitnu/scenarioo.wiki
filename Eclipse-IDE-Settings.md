@@ -1,7 +1,9 @@
-This page explains how to configure your Eclipse IDE properly, such that all developers share the same formatting and compiler settings.
+This page explains how to configure your Eclipse IDE properly, such that all developers share the same formatting and compiler settings and can work without producing problems or conflicts.
 
 You can find all needed eclipse setting files stored in following location:
 https://github.com/scenarioo/scenarioo/tree/develop/ide-settings/eclipse
+
+**IMPORTANT: EVERY DEVELOPER MUST TAKE CARE TO SETUP THIS SETTINGS CORRECTLY EACH TIME YOU SETUP A NEW ECLIPSE WORKSPACE, EXACTLY AS EXPLAINED HERE!!**
 
 All developers have to follow the following instructions to use the same eclipse formatting and compiler settings:
 
@@ -51,19 +53,19 @@ Therefore you have to apply these settings project by project, as follows:
 ## 1.3 Auto Save Action
 
 Unfortunately the Auto Save settings can not easily be shared through files. 
-Therefore every developers MUST set the following manually:
+Therefore every developers MUST set the following manually (**bold settings are critical, different settings may cause merge conflicts!**):
 
 1. Choose Window / Preferences / Java / Editor / Save Actions 
 2. Choose following settings:
   * [x] Perform the selected actions on save
-  * [x] Format source code: (x) format all lines
+  * **[x] Format source code: (x) Format edited lines**
   * [x] Organize imports
   * [x] Additional actions
 3. Select "Configure" and configure following settings:
-  * Code Organizing:
-    * [x] Remove trailing whitespace: (x) all lines
-    * [x] Correct indentation
-    * [ ] Sort members (DO NOT select this!)
+  * Code Organizing :
+    * **[x] Remove trailing whitespace: (x) Ignore empty lines **
+    * **[ ] Correct indentation   (IMPORTANT: DO NEVER select this!!!) **
+    * **[ ] Sort members (DO NEVER select this!)**
   * Code Style:
     * [x] Use blocks in if/while/gfor/do: (x) always
     * [ ] Use parentheses in expressions: not selected!

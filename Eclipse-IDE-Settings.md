@@ -63,7 +63,7 @@ Therefore every developers MUST set the following manually (**bold settings are 
   * [x] Additional actions
 3. Select "Configure" and configure following settings:
   * Code Organizing :
-    * [x] **Remove trailing whitespace: (x) Ignore empty lines **
+    * [x] **Remove trailing whitespace:** (x) **Ignore empty lines **
     * [ ] **Correct indentation   (IMPORTANT: DO NEVER select this!!!) **
     * [ ] **Sort members (DO NEVER select this!)**
   * Code Style:

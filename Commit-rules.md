@@ -2,8 +2,8 @@ Before you push your commits you always have to perform the following steps:
 
 1. Integrate with others changes: 
 
-     * 'git pull'
-     * If working on a feature branch or on a fork: also integrate with the base branch (from which you branched off and want to merge back later) by merging it to your branch, using 'git merge <base-branch-to-merge-from>'
+     * `git pull`
+     * If working on a feature branch or on a fork: also integrate with the base branch (from which you branched off and want to merge back later) by merging it to your branch, using `git merge <base-branch-to-merge-from>`
 
 3. Make sure all the following tests are green:
 

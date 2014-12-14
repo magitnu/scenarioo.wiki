@@ -111,34 +111,41 @@ These can be imported as follows:
 # 2. Export Preferences
 In case you have changes to the eclipse settings that have to be shared with other developers ...
 
-## 2.1 Export Main Preferences
+## 2.1 Export Code Style Preferences
 
 1. File / Export ... / Preferences
-2. Choose "Jva Code Style Preferences" and "Java Compiler Preferences" only
-3. Choose the preferences.epf file to store into
+2. Choose "Java Code Style Preferences" only
+3. Export to file preferences_codestyle.epf
 4. Finish
 
-## 2.2 Export Codetemplate Preferences
+## 2.2 Export Compiler Preferences
+
+1. File / Export ... / Preferences
+2. Choose "Java Compiler Preferences" only
+3. Export to file preferences_compiler.epf
+4. Finish
+
+
+## 2.3 Export Codetemplate Preferences
 
 1. Go to the project where you changed the codetemplates. 
 2. Choose Properties / Java Code Style / Code Templates / Export All ...
 3. Choose the file where to export the codetemplates for current project or project type.
 
-## 2.3 Export Auto Save Preferences
+## 2.4 Export Auto Save Preferences
 
-Unfortunately these settings can not be shared through files, you have to change the manual setup description and inform all developers about these changes.
+Unfortunately these settings can not be shared through files, you have to change the manual setup description (see above) and inform all developers about these changes.
 
-## 2.4 Export Editor Contentassist Templates
+## 2.5 Export Editor Contentassist Templates
 
 1. Go to Window / Preferences / Java / Editor / Templates 
 2. Choose only the new or changed templates that you want to export and select Export ...
 3. Make a new file inside folder 'editor-contentassist-templates' for your templates to share.
 4. inform the developers later about the new file (as soon as commited and published, see 2.5)!
 
-## 2.5 Commiting your changed or new preference files
+## 2.6 Commiting your changed or new preference files
 	
 1. Before commiting your changed eclipse settings please compare your changes carefully: 
   * did you realy only change those parts of the preferences files that you wanted to change?
 2. After commiting and pushing the new preferences to the repository:
-  * Please inform all developers about the changes and ask them to reimport the changed settings into their eclipse: Send an email for this purpose to scenario-devs mailing list.
-
+  * Please inform all developers about the changes and ask them to reimport the changed settings into their eclipse: Send an email for this purpose to scenarioo-devs mailing list.

@@ -1,10 +1,13 @@
-Before you push changes to the `master` or the `develop` branch, you have to always run the following tests:
+Before you push your commits you always have to perform the following steps:
+1. Integrate with others changes: 
+     * 'git pull'
+     * If working on a feature branch or on a fork: also integrate with the base branch (from which you branched off and want to merge back later) by merging it to your branch, using 'git merge <base-branch-to-merge-from>'
+3. Make sure all the following tests are green:
+   * Java unit tests
+   * JavaScript unit tests (`grunt test:unit`)
+   * JsHint checks (included in `grunt test:unit`, but only executed once at the beginning when using `grunt test:unitwatch`)
+   * Protractor end to end tests (see [e2e Testing](e2eTesting))
 
-* Java unit tests
-* JavaScript unit tests (`grunt test:unit`)
-* JsHint checks (included in `grunt test:unit`, but only executed once at the beginning when using `grunt test:unitwatch`)
-* Protractor end to end tests (see [e2e Testing](e2eTesting))
+It is also highly recommended to run this tests regularly and keep them green. Letting tests fails for longer time is not good and will lead to integration problems later.
 
-If you are working on a private feature branch, we don't really care about whether your tests run or not. But as soon as you are collaborating with somebody else on your feature branch or if you setup a CI build for your branch, all the tests have to pass.
-
-It is highly recommended to also ensure that on your feature branches all those tests are kept green, and that you regularly merge with others changes on develop or master branch to make sure your feature branch integrates with other's changes (continuous integration principle to prevent merging and integration hell in the end).
+As an exception to this rules, it is only allowed to push your commits with failing tests in case you are working on a special feature branch, where nobody else is disturbed by your temporarily breaking changes. But still for finishing your feature, you will later have to get all tests successful again, and since this might become tricky, when not keeping tests green regularly, we do not recommend this.

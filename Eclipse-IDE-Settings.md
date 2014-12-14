@@ -11,22 +11,25 @@ All developers have to follow the following instructions to use the same eclipse
 
 ## 1.1 Main Preferences
 
-The file preferences.epf contains following settings that should be similar for all developers for scenarioo:
+The file preferences_codestyle.epf and preferences_compiler.epf contains following settings that should be similar for all developers for scenarioo: 
 * Global java code style preferences: format/imports/etc.
 * Global java compiler preferences: compiler/warnings/errors/etc.
+
+We had to separate these preferences into two files because there seems to be a bug in eclipse with import process when having both preferences in same file.
 	
-Simply import the preferences.epf file into your eclipse:
+Import those settings into your eclipse, by performing the following steps:
 
 1. File / Import / General / Preferences
-2. Choose the preferences.epf file and choose to import everything.
-3. Because of a bug in eclipse the formatting settings do not get applied correctly, therefore you have to do the following:
+2. Choose the preferences_compiler.epf file and choose to import everything.
+3. Repeat the same for preferences_codestyle.epf
+4. Because of a bug in eclipse the formatting settings do not get applied automatically, therefore you have to do the following after the import:
     * go to Window/Preferences
     * choose Java/Code Style/Formatter
     * verify active profile: should be "scenarioo"
     * select "edit...", do not change anything and select "OK"
     * click "Apply"
     * click "OK"
-    * **IMPORTANT: MAKE SURE TO TEST WHETHER YOUR FORMAT SETTINGS ARE CORRECTLY APPLIED BEFORE CONTINUING AS FOLLOWS:** This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
+5. **IMPORTANT: MAKE SURE TO TEST WHETHER YOUR FORMAT SETTINGS ARE CORRECTLY APPLIED BEFORE CONTINUING AS FOLLOWS:** This is important because otherwise you or other developer might have merging troubles because of too much unwanted changes because of unwnated reformattings of existing code.
        * Choose a unchanged Java File from scenarioo-server in Eclipse and open it (choose one that is allready formated correctly, e.g. use the class ObjectReferenceTreeBuilder for testing this). 
        * Select Ctrl+Shift+F to format the whole file
        * Since you did not change anything in the file, it should not reformat anything

@@ -1,6 +1,6 @@
-**If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page. 
+**If you want to contribute to Scenarioo please carefully read and follow the guidelines you find on this page.** 
 
-Please make sure to follow all this instructions, setup your environment accordingly and follow all our rules to avoid later problems ... **
+**Please make sure to follow all this instructions, setup your environment accordingly and follow all our rules to avoid later problems ... **
 
 ### Setup
 * [Development environment - setup and usage](Development-Environment)

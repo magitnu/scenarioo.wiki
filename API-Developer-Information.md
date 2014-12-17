@@ -45,7 +45,8 @@ You probably want to run a regular build for generating the documentation data. 
 * Mandatory fields:
   * name: Use something that reflects the order of your builds, e.g. the date or a sequence number.
   * date: Start date / time of the build
-  * status: Whether the build was a `success` or `failed`. It's not recommended to use any other values than those two.
+* Important optional fields:
+  * status: Whether the build was a `success` or `failed`. If the status is left empty, scenarioo will calculate it from the states of contained use cases and their scenarios. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values.
 
 ### Use Case Folder and usecase.xml
 
@@ -56,10 +57,11 @@ The documentation is structured into use cases. These use cases should whenever 
 * The folder name is the URL encoded version of the `name` value in the `usecase.xml` file
 * Mandatory fields:
   * name: Use case name, e.g. "log in" or "change profile settings". Keep this short and use the description field for more information.
-  * status: Whether the use case was successfully tested.
 * Recommended fields:
+  * status: Whether the use case was "success" or "failed". If not set explicitly scenarioo will calculate it later from all contained scenarios (it will assume "success" if all scenarios were a "success")
   * description: This should give a short description of the use case from a business perspective. All the use case descriptions together should give a good high level overview of the functionality your software offers.
   * labels: Add some info that is interesting on the use case level. E.g. you could label all use cases with "admin" that can only be performed with the admin role.
+
 
 ### Scenario Folder and scenario.xml
 
@@ -70,7 +72,7 @@ A scenario documents a certain path that is possible to perform a use case. For 
 * The folder name is the URL encoded version of the `name` value in the `scenario.xml` file
 * Mandatory fields:
   * name: Scenario name, e.g. "successful log in"
-  * status: Whether the scenario was successful. A scenario usually corresponds to one test case. Therefore this just says whether the test case was green.
+  * status: Whether the scenario was successful. A scenario usually corresponds to one test case. Therefore this just says whether the test case was green. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values.
 * Recommended fields:
   * description: Here you can add further information about what's special in a scenario and add further documentation about the logic used in the scenario. E.g. "A successful login is only possible if the account is already activated.".
   * labels: Make navigation of scenarios easier, e.g. by labeling scenarios as "happy path" or "rare path".

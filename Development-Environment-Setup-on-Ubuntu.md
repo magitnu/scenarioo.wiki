@@ -103,7 +103,7 @@ If you want to use the same tools that the Scenarioo core developers use, instal
 
 * Then start up the `scenarioo-server` in Tomcat.
 
-* Run the client by executing `grunt server` in the `scenarioo-server` folder. Now you should see the Scenarioo web application in your default browser.
+* Run the client by executing `grunt server` in the `scenarioo-client` folder. Now you should see the Scenarioo web application in your default browser.
 
 * Go to Manage -> General Settings and configure the "Documentation Data Directory Path" to where .../scenarioo-docu-generation-example/build/scenarioDocuExample is located. Save the change.
 

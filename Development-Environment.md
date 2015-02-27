@@ -26,6 +26,7 @@ Install yoman, grunt, bower, PhantomJS globally:
 
 You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.jshintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
 
+See [WebStorm-IDE-Settings] for some hints how you best configure WebStorm for working on Scenarioo.
 
 ## Server Development
 

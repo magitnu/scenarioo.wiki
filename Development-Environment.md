@@ -4,6 +4,8 @@ This page describes the setup and important usage information about the developm
 
 Some of the core developers use a virtual machine with all the required tools for Scenarioo development. As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
+> For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
+
 ## General
 
 * As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
@@ -17,8 +19,6 @@ For the client side of Scenarioo, you need to install these tools:
 
 Official Download: http://nodejs.org/download (Windows, Mac, Linux Source)
 
-For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
-
 Install yoman, grunt, bower, PhantomJS globally:
 `npm install -g yo grunt-cli bower phantomjs`
 
@@ -26,7 +26,7 @@ Install yoman, grunt, bower, PhantomJS globally:
 
 You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.jshintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
 
-See [WebStorm IDE Settings](WebStorm-IDE-Settings) for some hints how you best configure WebStorm for working on Scenarioo.
+> See also [WebStorm IDE Settings](WebStorm-IDE-Settings).
 
 ## Server Development
 
@@ -39,6 +39,7 @@ For the server side, you need to install these tools:
 * **[Tomcat 7](http://tomcat.apache.org)** (running on port 8080)
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
  
+> See [Eclipse IDE Settings](Eclipse-IDE-Settings)
 
 ## First startup of server and client
 
@@ -64,10 +65,7 @@ As a repository we use GIT on github.
 Our repository is located here:
 https://github.com/scenarioo/scenarioo
 
-The eclipse installation has EGit as plugin installed for checkouts and commits directly from the IDE.
-But this is not recommended to use since we had a lot of problems with using it.
-
-Better is the integration of GIT in the WebStorms development IDE, it is recommended to use this, also for commiting changes outside of the client.
+> We do not recommend the Eclipse git integration EGit but instead use the git support of WebStorm, which is very good.
 
 However the best way to get used to work with git is to use the command line.
 

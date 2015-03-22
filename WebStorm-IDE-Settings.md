@@ -4,6 +4,8 @@ This makes sure you see the same JSHint warnings already in WebStorm that you wo
 
 File -> Settings
 
+Languages & Frameworks -> JavaScript -> Code Quality Tools -> JSHint
+
 ![Configure WebStorm to use JSHint](https://cloud.githubusercontent.com/assets/3780183/6417574/813e9386-beae-11e4-8e22-2d917df01da1.png)
 
 # Disable EditorConfig

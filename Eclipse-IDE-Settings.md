@@ -52,6 +52,7 @@ Therefore you have to apply these settings project by project, as follows:
   * codetemplates-api.xml	for scenarioo-api and any other library project
   * codetemplates-server.xml	for scenarioo-server and any other strictly GNU licensed code
   * codetemplates-examples.xml	for scenraioo example projects that can be freely reused
+5. Choose [x] Automatically add comments for new methods and types
 
 ## 1.3 Auto Save Action
 

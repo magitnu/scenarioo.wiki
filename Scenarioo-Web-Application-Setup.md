@@ -1,12 +1,11 @@
 # Download
 
-The latest stable Scenarioo client JAR file can be downloaded here:
-[Latest stable release]
-(http://ci.scenarioo.org/job/scenarioo-master/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/scenarioo-latest.war)
+The latest stable Scenarioo web application WAR file can be downloaded from the release section:
+[Scenarioo Webapplication Releases](https://github.com/scenarioo/scenarioo/releases)
 
 Scenarioo requires Java 6 or higher.
 
-For other versions, please see under [Downloads & Links](Scenarioo-Downloads-&-Links).
+For latest not yet stable development releases, please see under [Downloads & Links](Scenarioo-Downloads-&-Links).
 
 # Installation and Setup of Scenarioo Webapplication
 

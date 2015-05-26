@@ -5,8 +5,6 @@ The latest stable Scenarioo web application WAR file can be downloaded from the 
 
 Scenarioo requires Java 6 or higher.
 
-For latest not yet stable development releases, please see under [Downloads & Links](Scenarioo-Downloads-&-Links).
-
 # Installation and Setup of Scenarioo Webapplication
 
 1. Install a tomcat webserver or any other favourite Java webserver.

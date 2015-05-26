@@ -12,12 +12,6 @@ Use this continuous demo deployment for testing new features before we release i
 
 * **[CI Build Server for all branches](http://ci.scenarioo.org)**: for special feature branches or forks, you also find continuous delivery packages in the build artifacts on the jenkins build server. And for each branch and fork there should also be an according continuous demo deployment running on an URL with following-pattern for testing: http://54.88.202.24:8080/scenarioo-{put-your-branch-or-fork-name-here}
 
-
-
-For specific releases of different feature branches or forks, please check different build jobs on our CI build server for latest build results: [CI Build Server](http://ci.scenarioo.org) 
-
-
-
 # Scenarioo Java API
 
 **Download binary releases for the Java API:**

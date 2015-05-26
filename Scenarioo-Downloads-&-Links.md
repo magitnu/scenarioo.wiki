@@ -3,9 +3,9 @@
 **Most latest official Releases for download**:  
 https://github.com/scenarioo/scenarioo/releases
 
-**Demo**
-A demonstration of the latest release is available here:  
-http://demo.scenarioo.org
+**Demo**  
+A demonstration of the latest release is available here:    
+http://demo.scenarioo.org  
 **NOTICE**: currently this demo is running on a special port that is blocked by some firewalls, we apologize and will change this soon.
 
 **Unstable development releases**: 

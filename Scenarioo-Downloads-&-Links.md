@@ -10,7 +10,7 @@
 * **[Demonstration of Latest Development Release](http://54.88.202.24:8080/scenarioo-develop)**: 
 Use this continuous demo deployment for testing new features before we release it.
 
-* **[CI Build Server for all branches](http://ci.scenarioo.org): for special feature branches or forks, you also find continuous delivery packages in the build artifacts on the jenkins build server. And for each branch and fork there should also be an according continuous demo deployment running on an URL with following-pattern for testing: http://54.88.202.24:8080/scenarioo-{put-your-branch-or-fork-name-here}
+* **[CI Build Server for all branches](http://ci.scenarioo.org)**: for special feature branches or forks, you also find continuous delivery packages in the build artifacts on the jenkins build server. And for each branch and fork there should also be an according continuous demo deployment running on an URL with following-pattern for testing: http://54.88.202.24:8080/scenarioo-{put-your-branch-or-fork-name-here}
 
 
 

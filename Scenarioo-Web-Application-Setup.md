@@ -6,7 +6,7 @@ The latest stable Scenarioo client JAR file can be downloaded here:
 
 Scenarioo requires Java 6 or higher.
 
-For other versions, please see under [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
+For other versions, please see under [Downloads & Links](Scenarioo-Downloads-&-Links).
 
 # Installation and Setup of Scenarioo Webapplication
 

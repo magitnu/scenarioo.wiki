@@ -14,9 +14,14 @@ To either build or run the Scenarioo Docker Image it is necessary to install Doc
 4. Open a bash and move to the directory, which contains the files (cd ./?/?)
 5. Now run the following command:  
 `sudo docker build -t scenarioo/webapp:2.0.1 .`  
-build is the docker command and the -t options allows to tag/name the created image. For more options view the docs.
+build is the docker command and the -t options allows to tag/name the created image (repository/artifact:tag). For more options view the docs.
 6. Use `sudo docker images` to verify the existens of the created image
-7. You now ready to run (see "Run Scenarioo") or push (see "Push to Dockerhub") your image.
+7. You now ready to run (see "Run Scenarioo") or push (see "Push image to Dockerhub") your image.
 
+## Push image to Dockerhub
+1. Open a bash an check that the docker image is listed on the working machine: `sudo docker images`
+2. Run `sudo docker login` for authentication. You will be asked for the username (scenarioo) and the password.
+3. Run the command: `sudo docker push scenarioo/webapp:2.0.1`
+4. Check [Dockerhub](https://hub.docker.com) to verify the image.
 
-https://docs.docker.com/installation/
+Check the docs for furthermore actions like deleting, tagging, etc.

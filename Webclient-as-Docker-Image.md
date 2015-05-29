@@ -12,27 +12,3 @@ _--name_ - defines a name for the container (= running image)
 _-p_ - maps a port of your host OS to the container internal port.  
 _-v_ - defines where the Sceanrioo-Docu-Directory is located (watch out: if you use $(pwd) you have to run the command in a specific directory)  
 2. Access [http://localhost:8080/scenarioo/](http://localhost:8080/scenarioo/) to verify the running webclient.
-
-## Build Scenarioo Image
-Creating a Docker image means to create a ready-to-run-artifact. This contains setting up the infrastructure, install the scenarioo-war and configure the webapp. This process can be made manually or can be registered as a task on your CI.
-
-1. You find the necessary Dockerfile under [scenarioo/docker](scenarioo/docker).
-2. Locate the scenarioo.war you want to deploy
-3. Asure that the Dockerfile and the scenarioo.war are located in the same directory. The names of the file have to be exactly as described.
-4. Open a bash and move to the directory, which contains the files (`cd ./?/?`)
-5. Now run the following command:  
-`sudo docker build -t scenarioo/webapp:2.0.1 .`  
-build is the docker command and the -t options allows to tag/name the created image (repository/artifact:tag). For more options view the docs.
-6. Use `sudo docker images` to verify the existens of the created image
-7. Now your are ready to run (see "Run Scenarioo") or push (see "Push image to Dockerhub") your image.
-
-## Push image to Dockerhub
-To make an image public available it is necessary to push it to the Dockerhub. As soon an images is public available on Dockerhub it can be run from everywhere without even pulling it in advance. Just run it as described (see "Run Scenarioo").  
-  
-1. Open a bash an check that the docker image is listed on the working machine:  
-`sudo docker images`
-2. Run `sudo docker login` for authentication. You will be asked for the username (scenarioo) and the password.
-3. Run the command: `sudo docker push scenarioo/webapp:2.0.1`
-4. Check [Dockerhub](https://hub.docker.com) to verify the image.
-
-Check the docs for furthermore actions like deleting, tagging and other commands on images.

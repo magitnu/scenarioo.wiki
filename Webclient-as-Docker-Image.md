@@ -16,7 +16,7 @@ _-v_ - defines where the Sceanrioo-Docu-Directory is located (watch out: if you 
 ## Build Scenarioo Image
 Creating a Docker image means to create a ready-to-run-artifact. This contains setting up the infrastructure, install the scenarioo-war and configure the webapp. This process can be made manually or can be registered as a task on your CI.
 
-1. You find the necessary Dockerfile under scenarioo/docker.
+1. You find the necessary Dockerfile under /scenarioo/docker.
 2. Locate the scenarioo.war you want to deploy
 3. Asure that the Dockerfile and the scenarioo.war are located in the same directory. The names of the file have to be exactly as described.
 4. Open a bash and move to the directory, which contains the files (`cd ./?/?`)

@@ -35,4 +35,4 @@ To make an image public available it is necessary to push it to the Dockerhub. A
 3. Run the command: `sudo docker push scenarioo/webapp:2.0.1`
 4. Check [Dockerhub](https://hub.docker.com) to verify the image.
 
-Check the docs for furthermore actions like deleting, tagging, etc.
+Check the docs for furthermore actions like deleting, tagging and other commands on images.

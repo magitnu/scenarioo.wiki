@@ -15,6 +15,8 @@ To either build or run the Scenarioo Docker Image it is necessary to install Doc
 5. Now run the following command:  
 `sudo docker build -t scenarioo/webapp:2.0.1 .`  
 build is the docker command and the -t options allows to tag/name the created image. For more options view the docs.
+6. Use `sudo docker images` to verify the existens of the created image
+7. You now ready to run (see "Run Scenarioo") or push (see "Push to Dockerhub") your image.
 
 
 https://docs.docker.com/installation/

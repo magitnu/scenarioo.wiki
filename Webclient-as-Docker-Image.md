@@ -6,6 +6,7 @@ To either build or run the Scenarioo docker image it is necessary to install Doc
 
 ## Run Scenarioo
 You want to set up the scenarioo infrastructure and run the Scenarioo webapp? It's a one-liner:
+
 1. Run
 2. Access [http://localhost:8080/scenarioo/](http://localhost:8080/scenarioo/) to verify the running webclient.
 

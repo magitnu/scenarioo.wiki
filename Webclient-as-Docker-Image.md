@@ -12,8 +12,8 @@ To either build or run the Scenarioo Docker Image it is necessary to install Doc
 2. Locate the scenarioo.war you want to deploy
 3. Asure that the Dockerfile and the scenarioo.war are located in the same directory. The names of the file have to be exactly as described.
 4. Open a bash and move to the directory, which contains the files (cd ./?/?)
-5. Now run the following command:
-`sudo docker build -t scenarioo/webapp:2.0.1 .`
+5. Now run the following command:  
+`sudo docker build -t scenarioo/webapp:2.0.1 .`  
 build is the docker command and the -t options allows to tag/name the created image. For more options view the docs.
 
 

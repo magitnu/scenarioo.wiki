@@ -5,7 +5,7 @@ Scenarioo provides a Docker Image to run the Scenarioo Webclient on your local m
 To either build or run the Scenarioo docker image it is necessary to install Docker. Visit the [installation page](https://docs.docker.com/installation/) for installation guides. The following instructions are valid and tested in an Ubuntu environment.
 
 ## Run Scenarioo
-You want to set up the scenarioo infrastructure and run the Scenarioo webapp? It's a one-liner:  
+You want to set up the scenarioo infrastructure and run the Scenarioo webapp? It's a one-liner:
 1. Run
 2. Access [http://localhost:8080/scenarioo/](http://localhost:8080/scenarioo/) to verify the running webclient.
 

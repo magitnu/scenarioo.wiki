@@ -9,7 +9,7 @@ Creating a Docker image means to create a ready-to-run-artifact. This contains s
 `sudo docker build -t scenarioo/webapp:2.0.1 .`  
 build is the docker command and the -t options allows to tag/name the created image (repository/artifact:tag). For more options view the docs.
 6. Use `sudo docker images` to verify the existens of the created image
-7. Now your are ready to run (see ["Run Scenarioo"](scenarioo/scenarioo/wiki/Webclient-as-Docker-Image)) or push (see "Push image to Dockerhub") your image.
+7. Now your are ready to run (see ["Run Scenarioo"](/Webclient-as-Docker-Image)) or push (see "Push image to Dockerhub") your image.
 
 ## Push image to Dockerhub
 To make an image public available it is necessary to push it to the Dockerhub. As soon an images is public available on Dockerhub it can be run from everywhere without even pulling it in advance. Just run it as described (see "Run Scenarioo").  

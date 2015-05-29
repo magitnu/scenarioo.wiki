@@ -7,7 +7,7 @@ To either build or run the Scenarioo docker image it is necessary to install Doc
 ## Run Scenarioo
 You want to set up the scenarioo infrastructure and run the Scenarioo webapp? It's a one-liner:
 
-1. Run `sudo docker run -it --rm --name scenarioo -p 8080:8080 -v $(pwd)/scenarioDocuExample:/doku scenarioo/webapp:2.0.1`
+1. Run `sudo docker run -it --rm --name scenarioo -p 8080:8080 -v $(pwd)/scenarioDocuExample:/doku scenarioo/webapp:2.0.1`  
 _--name_ - defines a name for the container (= running image)  
 _-p_ - maps a port of your host OS to the container internal port.  
 _-v_ - defines where the Sceanrioo-Docu-Directory is located (watch out: if you use $(pwd) you have to run the command in a specific directory)  

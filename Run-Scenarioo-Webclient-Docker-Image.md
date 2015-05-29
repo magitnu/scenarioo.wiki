@@ -1,5 +1,3 @@
-# Webclient as Docker Image
-
 Scenarioo provides a Docker Image to run the Scenarioo Webclient on your local machine, on a server or somewhere in the cloud. This page describes, how to build the image, how to run it and how to publish it. The documentation about Docker can be found on [here](https://docs.docker.com/).
 
 To either build or run the Scenarioo docker image it is necessary to install Docker. Visit the [installation page](https://docs.docker.com/installation/) for installation guides. The following instructions are valid and tested in an Ubuntu environment.

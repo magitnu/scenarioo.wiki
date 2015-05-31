@@ -1,6 +1,6 @@
 We use Jekyll to generate our webpage and documentation on the github pages.
 
-## Jekyll Setup for generating webpage
+## Jekyll Setup for generating documentation
 
 you need to install jekyll on your development environment machine:
 

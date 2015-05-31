@@ -11,15 +11,15 @@ This was what I did on the scenarioo dev VM to get it installed:
 
  * Install Ruby 2.x:
    See also http://rvm.io/ for how to install ruby version manager (RVM) to get newest ruby version, I did the following steps on the VM:
-    * sudo apt-get update
-    * gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-    * sudo apt-get install curl
-    * \curl -sSL https://get.rvm.io | bash -s stable
-    * source /home/scenarioo/.rvm/scripts/rvm
-    * rvm get stable
-    * rvm install ruby2.2.1
+    * `sudo apt-get update`
+    * `gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3`
+    * `sudo apt-get install curl`
+    * `\curl -sSL https://get.rvm.io | bash -s stable`
+    * `source /home/scenarioo/.rvm/scripts/rvm`
+    * `rvm get stable`
+    * `rvm install ruby2.2.1`
  * Install Jekyll:
-    * gem install bundler
+    * `gem install bundler`
     * call the following command inside the 'scenarioo' directory (where Gemfile is checked in): 
       `bundle install`
 

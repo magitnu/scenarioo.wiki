@@ -1,15 +1,16 @@
 We use Jekyll to generate our webpage and documentation on the github pages.
 
-See also https://help.github.com/articles/using-jekyll-with-pages/
-
-What is special: We do not directly maintain the docu files in the gh-pages branch. We edit our pages in the 'docu' directory on every branch and finaly release from the docu directory on master branch to gh-pages.
+What is special: 
+We do not directly maintain the docu files in the gh-pages branch. We edit our pages in the 'docu' directory on every branch and finaly release from the docu directory on master branch to gh-pages.
 
 ## Jekyll Setup for generating documentation
 
-You need to install Jekyll and all prerequisites on your development environment machine:
+You need to install Jekyll and all prerequisites on your development environment machine, as explained here under https://help.github.com/articles/using-jekyll-with-pages/.
+
+This was what I did on the scenarioo dev VM to get it installed:
 
  * Install Ruby 2.x:
-   See also http://rvm.io/ for how to install ruby version manager (RVM) to get newest ruby version, I did the following steps on the scenarioo VM:
+   See also http://rvm.io/ for how to install ruby version manager (RVM) to get newest ruby version, I did the following steps on the VM:
     * sudo apt-get update
     * gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
     * sudo apt-get install curl
@@ -20,7 +21,7 @@ You need to install Jekyll and all prerequisites on your development environment
  * Install Jekyll:
     * gem install bundler
     * call the following command inside the 'scenarioo' directory (where Gemfile is checked in): 
-      > bundle install
+      `bundle install`
 
 ## How to maintain/edit the docu
 

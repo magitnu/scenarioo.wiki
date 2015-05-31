@@ -1,10 +1,24 @@
 We use Jekyll to generate our webpage and documentation on the github pages.
 
+See also https://help.github.com/articles/using-jekyll-with-pages/
+
+What is special: We do not directly maintain the docu files in the gh-pages branch. We edit our pages in the 'docu' directory on every branch and finaly release from the docu directory on master branch to gh-pages.
+
 ## Jekyll Setup for generating documentation
 
-you need to install jekyll on your development environment machine:
+You need to install Jekyll and all prerequisites on your development environment machine:
 
-TODO setup instrcutions
+ * Install Ruby 2.x:
+   See also http://rvm.io/ for how to install ruby version manager (RVM) to get newest ruby version, I did the following steps on the scenarioo VM:
+    * sudo apt-get update
+    * gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    * sudo apt-get install curl
+    * \curl -sSL https://get.rvm.io | bash -s stable
+    * source /home/scenarioo/.rvm/scripts/rvm
+    * rvm get stable
+    * rvm install ruby2.2.1
+ * Install Jekyll:
+   *
 
 ## How to maintain/edit the docu
 

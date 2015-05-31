@@ -1,4 +1,4 @@
-Side note: Instead of installing it all yourself, you can also use the Docker image of our web client. See [here](Run Scenarioo Webclient Docker Image) for instructions.
+Side note: Instead of installing it all by yourself, you can also use the Docker image of our web client. See [here](Run Scenarioo Webclient Docker Image) for instructions.
 
 # Download
 

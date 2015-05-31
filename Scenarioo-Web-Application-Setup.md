@@ -1,4 +1,4 @@
-Side note: Instead of installing a tomcat yourself, you can also use the docker image of our web client. See [here](../Run Scenarioo Webclient Docker Image) for instructions.
+Side note: Instead of installing a tomcat yourself, you can also use the docker image of our web client. See [here](Run Scenarioo Webclient Docker Image) for instructions.
 
 # Download
 

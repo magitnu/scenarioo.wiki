@@ -1,5 +1,3 @@
-# Scenarioo User Documentation and Webpage with Jekyll
-
 We use Jekyll to generate our webpage and documentation on the github pages.
 
 ## Jekyll Setup for generating webpage

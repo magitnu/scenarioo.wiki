@@ -18,7 +18,9 @@ You need to install Jekyll and all prerequisites on your development environment
     * rvm get stable
     * rvm install ruby2.2.1
  * Install Jekyll:
-   *
+    * gem install bundler
+    * call the following command inside the 'scenarioo' directory (where Gemfile is checked in): 
+      > bundle install
 
 ## How to maintain/edit the docu
 

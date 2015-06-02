@@ -20,29 +20,27 @@ This was what I did on the scenarioo dev VM to get it installed:
     * `rvm install ruby2.2.1`
  * Install Jekyll:
     * `gem install bundler`
-    * call the following command inside the 'scenarioo' directory (where Gemfile is checked in): 
+    * call the following command inside the 'scenarioo.github.io' directory (where Gemfile is checked in): 
       `bundle install`
 
 ## How to maintain/edit the docu
 
-Simply change the html and markdown files in directory 'docu' on the appropriate branch.
+Simply change the html and markdown files in the repository 'scenarioo.github.io'.
 
+**Attention**: If you work for documentation of a future release, then do not work on the main branch but change the docu on the appropriate branch!
 
 ## How to generate and review docu
 
-TODO how to generate and browse jekyll docu locally
+you can browse the webpage locally, by calling the following commands inside directory 'scenarioo.github.io':
+ * `jekyll serve`
+ * browse to localhost:4000
+
+To be sure that the compilation is similar and uptodate with github pages, you should maybe use the following instead:
+ * TODO
+
 
 ## How to release the docu to github pages
 
 Follow the usual release process, and merge the changes you made to the master branch
 
-TODO we have to setup a CI build that regenerates the webpage using jekyll on each commit to the master branch
-
-## How to make small changes to the docu without releasing a new scenarioo version
-
-1. Create a docu feature branch directly from the master branch
-
-2. Make your changes on this branch and test them
-
-3. Merge back this changes from the feature branch to all other branches: master AND develop!
-
+If you checkin on master branch your change is directly released.

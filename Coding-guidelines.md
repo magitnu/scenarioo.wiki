@@ -1,8 +1,8 @@
 # JavaScript
 * .js code has to conform to versioned **`.jshintrc`**
   * Configure your environment accordingly, see here for Webstorm: https://github.com/scenarioo/scenarioo/wiki/Use-.jshintrc-in-WebStorm
-* The prefix for angular-components (directives, controllers, filters, etc.) is `sc`.
-  * Examples: `scFilterArray`, `scBreadcrumb`
+* Obey the John Papa Style Guide: https://github.com/johnpapa/angular-styleguide
+  * Our prefix for directives is `sc` (e.g. `scMetadataTree`)
 
 # CSS
 * The prefix for our own CSS classes is `sc`.

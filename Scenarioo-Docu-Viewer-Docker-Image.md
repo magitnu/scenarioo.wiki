@@ -9,7 +9,7 @@ To run the Scenarioo docker image it is necessary to install Docker. Visit the [
 You want to set up the scenarioo infrastructure and run the Scenarioo webapplication? It is a one-liner:
 
 1. Run `sudo docker run -it --rm --name scenarioo -p 8080:8080 -v $(pwd)/scenarioDocuExample:/doku scenarioo/webapp:2.0.1`  
-  
+with following parameters:    
 `--name` - defines a name for the container (= running image)  
 `-p` - maps a port of your host OS to the container internal port.  
 `-v` - defines where the Sceanrioo-Docu-Directory is located (watch out: if you use $(pwd) you have to run the command in a specific directory)  

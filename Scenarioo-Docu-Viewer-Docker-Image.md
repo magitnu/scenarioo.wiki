@@ -1,4 +1,4 @@
-Scenarioo provides a Docker Image to run the Scenarioo Webclient on your local machine, on a server or somewhere in the cloud. This page describes, how to run this docker image. More documentation about Docker can be found [here](https://docs.docker.com/).
+Scenarioo provides a Docker Image to run the Scenarioo Docu Viewer web application on your local machine, on a server or somewhere in the cloud. This page describes, how to run this docker image. More documentation about Docker can be found [here](https://docs.docker.com/).
 
 ## Prerequisites
 

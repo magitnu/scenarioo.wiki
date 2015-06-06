@@ -1,6 +1,6 @@
 Scenarioo provides a Docker Image to run the Scenarioo Webclient on your local machine, on a server or somewhere in the cloud. This page describes, how to run this docker image. More documentation about Docker can be found [here](https://docs.docker.com/).
 
-# Prerequisites
+## Prerequisites
 
 To run the Scenarioo docker image it is necessary to install Docker. Visit the [installation page](https://docs.docker.com/installation/) for installation guides. 
 

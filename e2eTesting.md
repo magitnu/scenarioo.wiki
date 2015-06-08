@@ -20,11 +20,11 @@ Prerequisites:
  * have the chrome webdriver installed (make sure your chromebrowser is up-to-date, > v30.x)
  
   ```
-  ./node_modules/protractor/bin/webdriver-manager update --chrome
+  ./node_modules/gulp-protractor/node_modules/protractor/bin/webdriver-manager update --chrome
   ```
   On Windows:
   ```
-  node ./node_modules/protractor/bin/webdriver-manager update
+  node ./node_modules/gulp-protractor/node_modules/protractor/bin/webdriver-manager update
   ```
  * Copy the file 'protractor-e2e.conf.js.sample' to 'protractor-e2e.conf.js' and adjust the 'seleniumServerJar' and 'chromeDriver' paths.
 
@@ -40,19 +40,19 @@ Open your console and change into the client directory.
 Use grunt to start your server
 
    ```
-   grunt server
+   gulp serve
    ```
 
 Open a 2nd console and run the tests (also generates scenarioo docu files)
 
    ```
-   grunt test:scenariooe2e
+   gulp test-e2e
    ```
 
 If you do not want to generate a scenarioo docu from the tests, run this:
 
    ```
-   grunt test:e2e
+   gulp test-e2e-scenarioo --> Currently not working
    ```
 
 Grunt runs karma (testacular) according to the config file: *protractor-e2e-scenarioo.conf.js* / *protractor-e2e.conf.js*

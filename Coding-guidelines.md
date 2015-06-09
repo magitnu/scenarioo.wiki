@@ -7,7 +7,7 @@
      0. general guideline: no inlined anonymous functions --> instead named functions, e.g. see UseCaseCtrl, resetSearchField etc.
      1. `var vm = this;` - vm as an abreviation for "view model" (first line of controller code!)
      2. then initialize all properties that are available on the view model, e.g. `vm.labelConfigurations = {};`
-     3. then assign all public functions on the view model, e.g. `vm.resetSearchField = resetSearchField;`
+     3. then assign all public functions (only the public ones!) on the view model, e.g. `vm.resetSearchField = resetSearchField;`
      4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`
      5. all other initialization logic belongs inside the activate function (never directly inlined inside the controller function)
      6. finally define all other controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)

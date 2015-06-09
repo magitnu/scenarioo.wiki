@@ -10,7 +10,7 @@
      3. then assign all public functions on the view model, e.g. `vm.resetSearchField = resetSearchField;`
      4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`
      5. all other initialization logic belongs inside the activate function (never directly inlined inside the controller function)
-     6. finally all controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)
+     6. finally define all other controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)
   * Our prefix for directives is `sc` (e.g. `scMetadataTree`)
 
 # CSS

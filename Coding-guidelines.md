@@ -5,7 +5,7 @@
   * See the usecase controller for an example of how we want to structure our controllers and components in general conforming to the Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js  
   This usecase controller complies to following controller structure in this strict order:
      0. general guideline: no inlined anonymous functions --> instead named functions, e.g. UseCaseCtrl, resetSearchField etc.
-     1. vm = this  // vm as an abreviation for "view model" (first line of controller code!)
+     1. `var vm = this;` - vm as an abreviation for "view model" (first line of controller code!)
      2. then initialize all properties that are available on the view model, e.g. `vm.labelConfigurations = {};`
      3. then assign all public functions on the view model, e.g. `vm.resetSearchField = resetSearchField;`
      4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`

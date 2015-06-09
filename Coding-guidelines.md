@@ -2,7 +2,7 @@
 * .js code has to conform to versioned **`.jshintrc`**
   * Configure your environment accordingly, see here for Webstorm: https://github.com/scenarioo/scenarioo/wiki/Use-.jshintrc-in-WebStorm
 * Follow the John Papa Style Guide: https://github.com/johnpapa/angular-styleguide
-  * See the usecase controller for an example of how we want to structure our controllers and components in general conforming to the Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js
+  * See the usecase controller for an example of how we want to structure our controllers and components in general conforming to the Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js  
   This usecase controller complies to following controller structure in this strict order:
      0. general guideline: no inlined anonymous functions --> instead named functions, e.g. UseCaseCtrl, resetSearchField etc.
      1. vm = this  // vm as an abreviation for "view model" (first line of controller code!)

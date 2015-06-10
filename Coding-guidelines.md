@@ -1,18 +1,30 @@
 # JavaScript
-* .js code has to conform to the checked in **`.eslintrc`** files.
-  * Configure your environment accordingly, see here for Webstorm:  
-    [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
-* Follow the **[John Papa Style Guide](https://github.com/johnpapa/angular-styleguide)**
-  * See the usecase controller for an example of how we want to structure our controllers and components in general conforming to this Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js  
-  This usecase controller complies to following controller structure in this strict order:
-     0. general guideline: no inlined anonymous functions --> instead named functions, e.g. see UseCaseCtrl, resetSearchField etc.
-     1. `var vm = this;` - vm as an abreviation for "view model" (first line of controller code!)
-     2. then initialize all properties that are available on the view model, e.g. `vm.labelConfigurations = {};`
-     3. then assign all public functions (only the public ones!) on the view model, e.g. `vm.resetSearchField = resetSearchField;`
-     4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`
-     5. all other initialization logic belongs inside the activate function (never directly inlined inside the controller function)
-     6. finally define all other controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)
-  * Our prefix for directives is `sc` (e.g. `scMetadataTree`)
+
+## ESLint
+
+.js code has to conform to the checked in **`.eslintrc`** files. Configure your environment accordingly, see here for Webstorm: [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
+
+## John Papa AngularJS Style Guide
+
+Follow the [John Papa AngularJS Style Guide](https://github.com/johnpapa/angular-styleguide).
+
+See the usecase controller for an example of how we want to structure our controllers and components in general conforming to this Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js
+
+This usecase controller complies to following controller structure in this strict order:
+
+0. general guideline: no inlined anonymous functions --> instead named functions, e.g. see UseCaseCtrl, resetSearchField etc.
+1. `var vm = this;` - vm as an abreviation for "view model" (first line of controller code!)
+2. then initialize all properties that are available on the view model, e.g. `vm.labelConfigurations = {};`
+3. then assign all public functions (only the public ones!) on the view model, e.g. `vm.resetSearchField = resetSearchField;`
+4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`
+5. all other initialization logic belongs inside the activate function (never directly inlined inside the controller function)
+6. finally define all other controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)
+
+Our prefix for directives is `sc` (e.g. `scMetadataTree`)
+
+## Don't write 'use strict';
+
+Our gulp build adds this automatically to each *.js file.
 
 # CSS
 * The prefix for our own CSS classes is `sc`.

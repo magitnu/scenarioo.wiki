@@ -24,7 +24,7 @@ Install gulp, bower, PhantomJS globally:
 
 ### IDE for web development
 
-You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.jshintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
+You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.eslintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
 
 > See also [WebStorm IDE Settings](WebStorm-IDE-Settings).
 

@@ -19,8 +19,8 @@ For the client side of Scenarioo, you need to install these tools:
 
 Official Download: http://nodejs.org/download (Windows, Mac, Linux Source)
 
-Install yoman, grunt, bower, PhantomJS globally:
-`npm install -g yo grunt-cli bower phantomjs`
+Install gulp, bower, PhantomJS globally:
+`npm install -g gulp bower phantomjs`
 
 ### IDE for web development
 
@@ -47,7 +47,7 @@ Now that you have all the tools for development installed, you probably want to 
 
   * Run the _scenarioo-docu-generation-example_ Project in Eclipse as a JUnit test. This will generate some dummy documentation data.
   * Start Apache Tomcat with the scenarioo server deployed.
-  * Run `grunt server` in the folder `scenarioo-client`, this should fire up a browser showing the Scenarioo UI. In case of missing AngularJS resources, run 'bower install' first.
+  * Run `gulp serve` in the folder `scenarioo-client`, this should fire up a browser showing the Scenarioo UI. In case of missing AngularJS resources, run 'bower install' first.
   * Go to the configuration page (linked in the top right corner). You should see some preconfigured values, which means the client was able to reach the server.
   * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create the config.xml file in the folder that you specified in context.xml.
   * Click the _Inport_ link in the top right corner and go to the _Builds_ tab on the _Home_ page of Scenarioo. You should see that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
@@ -88,14 +88,6 @@ After execution of the appropriate VM-Updatescript there are three graphical git
 
 # Howto develop and start the REST server
 
-TODO
-
-# Howto use Yeoman, Grunt, Bower, Karma for Angular JS client
-
-For installations see: http://yeoman.io/ (on our VM just run the update script)
-For usage with angular JS see the following recommended tutorial:
-http://newtriks.com/2013/06/11/automating-angularjs-with-yeoman-grunt-and-bower/
-
 ## How to build, test and run the client
 
 Go to the client directory ~/Code/scenarioo/scenarioo-client
@@ -108,32 +100,31 @@ Installs dependencies (mainly tools) as configured in `package.json`. They are p
 Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
 > bower install
 
-Make sure you execute this line the first time you check out the code or after moving the client directory:
-> grunt build --force
-
 ### Run unit tests
 Run them once:
-> grunt test:unit
+> gulp test
 
 Run them every time a file changes:
-> grunt test:unitwatch
+> gulp test-watch
 
 see also [Webstorm](./Development-Environment#webstorm)
 
 ### Start client for development
+
 If you use this command, each client file change is monitored and the browser is automatically updated.
-> grunt server
+> gulp serve
 
 ### Webstorm
+
 Run unit tests every time a file changes:
 ```
 File/Settings ... / External Tools / +
-Name: grunt test:unitwatch
-Program: grunt
-Parameters: test:unitwatch
+Name: gulp test-watch
+Program: gulp 
+Parameters: test-watch
 Working directory: <scenarioo-client>
 
-run unitwatch by: Tools / grunt test:unitwatch
+run unitwatch by: Tools / gulp test-watch
 ```
 
 # Build WAR file for Server deployement

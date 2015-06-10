@@ -1,4 +1,4 @@
-**We are happy to see that you are interested in contributing to Scenarioo. Before you start doing so, please read the following guidelines carefully. By setting up your development environment accordingly and obeying the rules you can avoid many problems that could otherwise arise.**
+We are happy to see that you are interested in contributing to Scenarioo. Before you start doing so, please read the following guidelines carefully. By setting up your development environment accordingly and obeying the rules you can avoid many problems that could otherwise arise.
 
 ### Setup
 * [Development environment - setup and usage](Development-Environment)

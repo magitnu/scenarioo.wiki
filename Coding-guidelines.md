@@ -2,7 +2,7 @@
 
 ## ESLint
 
-.js code has to conform to the checked in **`.eslintrc`** files. Configure your environment accordingly, see here for Webstorm: [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
+.js code has to conform to the checked in `.eslintrc` files. Configure your environment accordingly, see here for Webstorm: [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
 
 ## John Papa AngularJS Style Guide
 

@@ -32,9 +32,9 @@ For more infos on Protractor see [Protractor API documentation](http://angular.g
 
 Open your console and change into the client directory.
 
-  ```
-  cd scenarioo-client
-  ```
+   ```
+   cd scenarioo-client
+   ```
 
 Serve the client using gulp:
 

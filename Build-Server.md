@@ -1,14 +1,14 @@
-### Jenkins
+# Jenkins
 
 http://ci.scenarioo.org or http://build.scenarioo.org (both forward to http://54.88.202.24/jenkins)
 
-### Demos
+# Demos
 
 Latest release: http://54.88.202.24/scenarioo-master (or use shortcut http://demo.scenarioo.org)
 
 Development for future release: http://54.88.202.24/scenarioo-develop
 
-### Add a new branch to be built and deployed
+# Add a new branch to be built and deployed
 
 * Click "New Item" in the Jenkins menu
 * Set the name of the new build job to "scenarioo-<my-branch-name>"
@@ -19,16 +19,20 @@ Development for future release: http://54.88.202.24/scenarioo-develop
 
 It's important that you use exactly the same <my-branch-name> values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch. Only use alphanumeric characters and the dash in <my-branch-name>. Otherwise you may run into problems.
 
-### Maintenance of the build server
+# Maintenance of the build server
 
 The server is maintained by adiherzog and forkch. Contact them if you need a Jenkins account.
 
-### Setup of build server
+# Setup of build server
 
 There are a number of aliases defined in the .bash_aliases file of the ubuntu user. They all start with `sc-` and lead to the Tomcat, Jenkins and the Scenarioo data directories.
 
-### Periodic restart of Tomcat
+# Periodic restart of Tomcat
 
 Tomcat is regularly restarted at 6 o'clock in the morning via a cronjob.
 
 Since tomcat sometimes hangs / crashes a smoketest jenkins job is setup which checks all 5 minutes the general availability of the demo site (develop and master). Another cronjob checks every 15 minutes if this smoketest failed and restarts tomcat accordingly.
+
+# Setup of e2e tests on build server
+
+![End to End Tests Scenarioo Protractor](https://cloud.githubusercontent.com/assets/3780183/8078418/fe24f0b6-0f5d-11e5-87f2-1b738bc68d57.png)

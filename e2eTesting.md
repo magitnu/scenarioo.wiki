@@ -1,6 +1,6 @@
 [Protractor](https://github.com/angular/protractor) is the UI testing tool for testing AngularJS apps. It uses [Selenium](http://www.seleniumhq.org/) to automate the browser.
 
-To write your own e2e tests, check our example e2e scenarios in scenarioo-client\test\protractorE2E\specs.
+To write your own e2e tests, check our example e2e scenarios in `scenarioo-client\test\protractorE2E\specs`.
 
 For more infos on Protractor see [Protractor API documentation](http://angular.github.io/protractor/#/api).
 

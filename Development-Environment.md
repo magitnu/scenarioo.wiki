@@ -114,18 +114,6 @@ see also [Webstorm](./Development-Environment#webstorm)
 If you use this command, each client file change is monitored and the browser is automatically updated.
 > gulp serve
 
-### Webstorm
-
-Run unit tests every time a file changes:
-```
-File/Settings ... / External Tools / +
-Name: gulp test-watch
-Program: gulp 
-Parameters: test-watch
-Working directory: <scenarioo-client>
-
-run unitwatch by: Tools / gulp test-watch
-```
 
 # Build WAR file for Server deployement
 The following command creates a war file which contains the server and the client code.

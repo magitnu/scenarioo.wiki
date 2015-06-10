@@ -15,3 +15,16 @@ EditorConfig is buggy in WebStorm 9 and causes problems with the code formatter.
     File -> Settings
 
 ![Disable EditorConfig](https://cloud.githubusercontent.com/assets/3780183/6417586/99d438e2-beae-11e4-8fd8-1312d17a08ab.PNG)
+
+# Add Command to run unit tests in Webstorm
+
+Run unit tests every time a file changes:
+```
+File/Settings ... / External Tools / +
+Name: gulp test-watch
+Program: gulp 
+Parameters: test-watch
+Working directory: <scenarioo-client>
+
+run unitwatch by: Tools / gulp test-watch
+```

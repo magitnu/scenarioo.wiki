@@ -1,12 +1,12 @@
-# Enable JSHint checks
+# Enable ESLint checks
 
-This makes sure you see the same JSHint warnings already in WebStorm that you would also see when running JSHint in the build.
+This makes sure you see the same ESLint warnings already in WebStorm that you would also see when running ESLint in the build.
 
 File -> Settings
 
-Languages & Frameworks -> JavaScript -> Code Quality Tools -> JSHint
+Languages & Frameworks -> JavaScript -> Code Quality Tools -> ESLint
 
-![Configure WebStorm to use JSHint](https://cloud.githubusercontent.com/assets/3780183/6417574/813e9386-beae-11e4-8e22-2d917df01da1.png)
+![Configure WebStorm to use ESLint](https://cloud.githubusercontent.com/assets/3780183/8077529/d74055be-0f56-11e5-8542-30c0a74289cf.jpg)
 
 # Disable EditorConfig
 

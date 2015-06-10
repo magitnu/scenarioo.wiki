@@ -1,6 +1,7 @@
 # JavaScript
 * .js code has to conform to the checked in **`.eslintrc`** files.
-  * Configure your environment accordingly, see here for Webstorm: [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
+  * Configure your environment accordingly, see here for Webstorm:  
+    [WebStorm-IDE-Settings](WebStorm-IDE-Settings)
 * Follow the **[John Papa Style Guide](https://github.com/johnpapa/angular-styleguide)**
   * See the usecase controller for an example of how we want to structure our controllers and components in general conforming to this Styleguide: https://github.com/scenarioo/scenarioo/blob/develop/scenarioo-client/app/scripts/controllers/usecase.js  
   This usecase controller complies to following controller structure in this strict order:

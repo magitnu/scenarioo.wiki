@@ -8,8 +8,8 @@ Before you push your commits you always have to perform the following steps:
 3. Make sure all the following tests are green:
 
    * Java unit tests
-   * JavaScript unit tests (`grunt test:unit`)
-   * JsHint checks (included in `grunt test:unit`, but only executed once at the beginning when using `grunt test:unitwatch`)
+   * JavaScript unit tests (`gulp test`)
+   * ESLint checks (`gulp lint`)
    * Protractor end to end tests (see [e2e Testing](e2eTesting))
 
 It is also highly recommended to run this tests regularly and keep them green. Letting tests fails for longer time is not good and will lead to integration problems later.

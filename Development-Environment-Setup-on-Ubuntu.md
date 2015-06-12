@@ -21,7 +21,7 @@ mkdir ~/.npm_global
 sudo npm config set prefix ~/.npm_global -g
 ```
 
-If you did this, the binaries that npm installs globally (typically `grunt` for example) will be linked from `~/.npm_global/bin`. Therefore you have to add this path to your `PATH` variable. You can do this by adding the following line to `~/.bash_aliases`.
+If you did this, the binaries that npm installs globally (typically `gulp` for example) will be linked from `~/.npm_global/bin`. Therefore you have to add this path to your `PATH` variable. You can do this by adding the following line to `~/.bash_aliases`.
 
 ```
 export PATH="$PATH:$HOME/.npm_global/bin"
@@ -47,7 +47,7 @@ Next, install the local modules needed by the Scenarioo client. For this, you ha
 npm install
 ```
 
-# Build with Bower and Grunt
+# Build with Bower and Gulp
 
 If this worked so far without ugly error messages, it looks all fine. Install the bower dependencies now:
 
@@ -55,10 +55,10 @@ If this worked so far without ugly error messages, it looks all fine. Install th
 bower install
 ```
 
-Now you are ready to run the grunt build. Quickly test whether this works by running the unit tests as follows:
+Now you are ready to run the gulp build. Quickly test whether this works by running the unit tests as follows:
 
 ```
-grunt test:unit
+gulp test
 ```
 
 Also have a look at the [client build section](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#howto-use-yeoman-grunt-bower-karma-for-angular-js-client) of the Develpment Environment page.
@@ -103,7 +103,7 @@ If you want to use the same tools that the Scenarioo core developers use, instal
 
 * Then start up the `scenarioo-server` in Tomcat.
 
-* Run the client by executing `grunt server` in the `scenarioo-client` folder. Now you should see the Scenarioo web application in your default browser.
+* Run the client by executing `gulp serve` in the `scenarioo-client` folder. Now you should see the Scenarioo web application in your default browser.
 
 * Go to Manage -> General Settings and configure the "Documentation Data Directory Path" to where .../scenarioo-docu-generation-example/build/scenarioDocuExample is located. Save the change.
 

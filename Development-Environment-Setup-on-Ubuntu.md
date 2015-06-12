@@ -30,7 +30,7 @@ export PATH="$PATH:$HOME/.npm_global/bin"
 Now you are ready to install the few global node modules that we need for Scenarioo.
 
 ```
-npm install -g yo grunt-cli bower phantomjs
+npm install -g gulp bower phantomjs
 ```
 
 # Clone the Scenarioo repository

@@ -1,8 +1,10 @@
 ## Why do I need a Scenarioo Writer?
 
-A Scenarioo Writer Library is used to store documentation information that can then be displayed by the Scenarioo web application. Therefore such a writer has to store information in the the format that Scenarioo can understand.
+A Scenarioo Writer Library is used to store all documentation information that can then be displayed by the Scenarioo Viewer web application. Therefore such a writer has to store information in the format that Scenarioo can understand. This pages describe the exact format of the scenarioo documentation files a Writer has to support.
 
 There are already Scenarioo writer libraries available for a few languages, currently Java, C# and JavaScript (JavaScript writer currently only applicable together with WebDriverJS). If you use any other language / framework for testing, you need to create such a writer library for it. Please contact us, if you plan to write such a new scenarioo writer library in any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
+
+The reference implementation is the Java version of the Scenarioo Writer Library. See https://github.com/scenarioo/scenarioo-java
 
 ## File structure
 
@@ -14,7 +16,7 @@ Scenarioo documentation data is stored in a certain structure of folders and fil
 
 The structure of the files is defined by the Java writer library (which is the master for the format). From the Java writer library we also create an [XML Schema](https://github.com/scenarioo/scenarioo-java/blob/develop/src/main/resources/scenarioo-schemas/scenarioo-api.xsd) that you can use as a reference. Unfortunately, this XML Schema does not have a proper namespace yet. Have a look at the following sections for more information about the XML files.
 
-There's also an [example documentation](https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample) build that you can use as a reference (produced by docu-generation-example throught the Java writer library).
+There's also an [example documentation](https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample) build that you can use as a reference (produced by docu-generation-example through the Java writer library).
 
 **Important note:** Whenever we talk about URL encoding here, we use the `+` sign to encode a space character instead of `%20`.
 
@@ -109,7 +111,7 @@ Your writer library should not decide in any way for the users of the libraries 
 
 ## Common Concepts
 
-Here are some detail descriptions about more advanced concepts that are used in various parts of the scenarioo file format:
+Here are some detail descriptions about important common concepts that are used in various parts of the scenarioo file format and therefore need to be supported by a writer:
 * [Safe Identifiers](Safe Identifiers)
 * [Labels](Labels)
 * [Details](Details)

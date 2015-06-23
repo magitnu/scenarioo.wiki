@@ -96,7 +96,7 @@ A scenario is made up of steps. Each step describes one interaction event in you
 
 * A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots`
 * For each step, there is an XML file in the steps folder (complex type `step` in XML schema), this step files are just numbered like 000.xml, 001.xml, etc.
-* Each step references an image file inside the 'screenshots' directory through the mandatory step attribute ``.
+* Each step references an image file inside the 'screenshots' directory through the mandatory field `stepDescription.screenshotFileName`.
 * Screenshots can be any web image format (we rcommend PNG, but could also be JPEG, whichever better fits your application or the current step, depending on the content of the current screen. Usually PNG is the best fit, unless a screen is graphically very complex and contains a lot of bitmap images like fotos).
 * Mandatory fields: 
   * `stepDescription` (complexType): contains the most important properties to describe a step (also displayed on the scenarioo overview for each step of the scenarioo):

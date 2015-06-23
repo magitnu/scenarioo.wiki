@@ -84,15 +84,20 @@ A scenario documents a certain path that is possible to perform a use case. For 
 
 A scenario is made up of steps. Your writer library should not decide in any way for the users of the libraries when (on what events) and how (what content) a step is stored. We recommend to leave this integration with the tests open to the user of a writer. This means that the user of the library has to write some hooks on his own to capture the ineraction events of the tests and generating the step content. This may sound like a lot of extra work for the test writer. But in reality, it is very easy to write such hooks (even generically for all tests, e.g. by using some listener mechanisms of test toolkits). The advantage of this strategy, to leave this integration into the tests to the test writer, is, that the test writer has a lot of freedom about when and how to generate step content and what information to store in what way into the steps. This advantage outweighs by far the disadvantage of having to write this little amount of code for integrating it into the tests. This gives a lot more power to the test writers on how exactly to create documentation content and what information to store into the documentation.
 
-* A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots` 
-* For each step, there is an image in the screenshot folder and an XML file in the steps folder (complex type `step` in XML schema)
-* Screenshots can be any web image format (preferably png or jpeg, whichever better fits your application, can also be different from step to step, depending on content of the screen, as a default we recommend to use PNG, as long as your screens are not graphically too complex).
-* The step XML files are just numbered like 000.xml, 001.xml, etc.
-* Mandatory fields: none
+* A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots`
+* For each step, there is an XML file in the steps folder (complex type `step` in XML schema), this step files are just numbered like 000.xml, 001.xml, etc.
+* Each step references an image file inside the 'screenshots' directory through the mandatory step attribute ``.
+* Screenshots can be any web image format (we rcommend PNG, but could also be JPEG, whichever better fits your application or the current step, depending on the content of the current screen. Usually PNG is the best fit, unless a screen is graphically very complex and contains a lot of bitmap images like fotos).
+* Mandatory fields: 
+  * `stepDescription` (complexType): contains the most important properties to describe a step (also displayed on the scenarioo overview for each step of the scenarioo):
+    * `index': the number of the step (sequential number, starting with 0 for first step)
+    * `screenshotFileName`: the name of the step screenshot file inside the `screenshots` directory (usually something like '000.png', where 000 is the index of the step and '.png' the used image format)
 * Recommended fields:
-  * page (complex type): The page is there to group several steps of the same page. Therefore something like the jsp name or an html filename including the AngularJs route could be a good page name.
-  * html (complex type): Source code of the page that was displayed in the moment the step was created. Leave it empty if your app is not HTML based.
-  * metadata.details (complex type): Add any interesting stuff in this generic data structure. E.g. it can be used for adding information about backend calls that were made to build the page.
+  * `page` (complex type): The page is there to group several interaction steps that occur on the same page (or view). Therefore you should at least provide a unique identifier for this page or view a step occurs on as the `name` for the page. Usually this is that part of the URL (only!) that identifies the page the user is currently on or the name of the view that is currently displayed or interacted with in this step of the test (jsp-Page names, AngularJS routes, etc. are good candidadtes for page names, but you have to decide depending on your application type).
+  * `stepDescription.title`: The title that is currently displayed for the screen in the browser window title bar or as a title on the page (this makes it possible to search for texts inside this titles in scenarioo).
+  * `stepDescription.details`: more important detail informations to describe important properties of a step can be put into this key-value map. E.g. the current browser URL is a good candidate to store here as a property with name 'URL'. It is recommended to only put the most important properties (that logically belong to the "step description") into this details object. For more detailed metadata about a step (that you do not want to see in the top description section for a step), you should better use `metadata.details` instead.
+  * `html` (complex type): Source code of the page that was displayed in the moment the step was created. Leave it empty if your app is not HTML based (or you can also use it to store other view markup code like XAML).
+  * `metadata.details` (complex type): Add any interesting additional metatdata information in this generic data structure. E.g. it can be used for adding information about backend calls that have been called in this specific step (to render the current screen).
 
 ## Common Concepts
 

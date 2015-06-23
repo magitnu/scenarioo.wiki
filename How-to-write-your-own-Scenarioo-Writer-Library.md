@@ -1,8 +1,8 @@
-## Why do I need an API?
+## Why do I need a Scenarioo Writer?
 
-The APIs are used to store documentation information that can then be displayed by the Scenarioo web application. Therefore an API has to store information in the the format that Scenarioo can understand.
+A Scenarioo Writer Library is used to store documentation information that can then be displayed by the Scenarioo web application. Therefore such a writer has to store information in the the format that Scenarioo can understand.
 
-There are already APIs for a few languages, currently Java, C# and Java Script with WebDriverJS. If you use any other language / framework, you need to create an API for it. Please contact us, if you plan to write such a new API any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
+There are already Scenarioo writer libraries available for a few languages, currently Java, C# and JavaScript (JavaScript writer currently only applicable together with WebDriverJS). If you use any other language / framework for testing, you need to create such a writer library for it. Please contact us, if you plan to write such a new scenarioo writer library in any other language. It would be great if you could open source it for the benefit of the Scenarioo community.
 
 ## File structure
 
@@ -12,18 +12,21 @@ Scenarioo documentation data is stored in a certain structure of folders and fil
 
 ## File contents
 
-The structure of the files is defined by the Java API. From the Java API we also create an [XML Schema](https://github.com/scenarioo/scenarioo-java/blob/develop/src/main/resources/scenarioo-schemas/scenarioo-api.xsd) that you can use as a reference. Unfortunately, this XML Schema does not have a proper namespace yet. Have a look at the following sections for more information about the XML files.
+The structure of the files is defined by the Java writer library (which is the master for the format). From the Java writer library we also create an [XML Schema](https://github.com/scenarioo/scenarioo-java/blob/develop/src/main/resources/scenarioo-schemas/scenarioo-api.xsd) that you can use as a reference. Unfortunately, this XML Schema does not have a proper namespace yet. Have a look at the following sections for more information about the XML files.
 
-There's also an [example documentation](https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample) build that you can use as a reference (produced by the Java API).
+There's also an [example documentation](https://github.com/scenarioo/scenarioo/tree/develop/scenarioo-docu-generation-example/src/test/resources/example/documentation/scenarioDocuExample) build that you can use as a reference (produced by docu-generation-example throught the Java writer library).
 
 **Important note:** Whenever we talk about URL encoding here, we use the `+` sign to encode a space character instead of `%20`.
 
 ### Documentation Root
 
-This is the folder where all the Scenarioo documentation for one application resides. It's great if your API somehow allows to set the documentation root only once so that it does not have to be supplied each time a new use case, scenario or step is stored.
+This is the root output folder where all the documentation for one application is stored in, or where your build system expects the generated documentation as output (to release it later by copying the generated docu to the directory where the scenarioo viewer web app expects all the documentations to read them). It's great if your writer somehow allows to set the documentation root only once so that it does not have to be supplied each time a new use case, scenario or step is stored.
 
+Also in the scenarioo viewer web application you have to configure a documentation root directory, where the web application is reading the documentations from to present them:
 * Configured in property `testDocumentationDirPath` of `config.xml` 
 * Can also be set via `Manage` -> `General` -> `Documentation Data Directory Path` in the Scenarioo UI
+
+Either you directly generate the documentation in the same root folder, that the web application expects the documentation to reside. In this case it is important that you write the build.xml as a last file. The web application ignores all documentation build directories with no build.xml file and does not yet import this documentations. Or you could generate the documentation inside any directory (workspace of your running build) and only in the end copy it (as a seprate "documentation deployment" step) to the directory where the scenarioo viewer web app is reading all the documentations from.
 
 ### Branch Folder and branch.xml
 
@@ -79,11 +82,11 @@ A scenario documents a certain path that is possible to perform a use case. For 
 
 ### Steps
 
-A scenario is made up of steps. Your API can either automatically produce steps on certain events or it can leave it up to the user to decide when a step should be created.
+A scenario is made up of steps. Your writer library should not decide in any way for the users of the libraries when (on what events) and how (what content) a step is stored. We recommend to leave this integration with the tests open to the user of a writer. This means that the user of the library has to write some hooks on his own to capture the ineraction events of the tests and generating the step content. This may sound like a lot of extra work for the test writer. But in reality, it is very easy to write such hooks (even generically for all tests, e.g. by using some listener mechanisms of test toolkits). The advantage of this strategy, to leave this integration into the tests to the test writer, is, that the test writer has a lot of freedom about when and how to generate step content and what information to store in what way into the steps. This advantage outweighs by far the disadvantage of having to write this little amount of code for integrating it into the tests. This gives a lot more power to the test writers on how exactly to create documentation content and what information to store into the documentation.
 
-* A scenario folder contains the `steps` and the `screenshots` subfolder
+* A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots` 
 * For each step, there is an image in the screenshot folder and an XML file in the steps folder (complex type `step` in XML schema)
-* Screenshots can be any web image format (preferably png or jpeg, whichever better fits your application)
+* Screenshots can be any web image format (preferably png or jpeg, whichever better fits your application, can also be different from step to step, depending on content of the screen, as a default we recommend to use PNG, as long as your screens are not graphically too complex).
 * The step XML files are just numbered like 000.xml, 001.xml, etc.
 * Mandatory fields: none
 * Recommended fields:
@@ -93,7 +96,7 @@ A scenario is made up of steps. Your API can either automatically produce steps 
 
 ## Common Concepts
 
-Here are some concepts that are used in various objects of the API file format.
+Here are some concepts that are used in various objects of the sceanrioo file format.
 
 * [Labels](Labels)
 * [Details](Details)

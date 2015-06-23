@@ -17,7 +17,7 @@ See also some data structure examples below.
 
 The Scenarioo Object Repository will index all your objects of type `ObjectDescription` inside your documentation (in any places). You can easily add additional so called "custom object tabs" to the start page of your scenarioo documentation in the Scenarioo Viewer web app. Such a "custom object tab" let's you browse all objects of one or serveral object types. Through this you can enable all Scenarioo Viewer users to easily find all occurrences of a specific object in your scenarioo documentation.
 
-See more information about how to configure such a "Custom Object Tab": here.
+See more information about how to configure such a "Custom Object Tab": [here](Configuration#custom-object-tabs).
 
 ## Details Data Structure Examples
 

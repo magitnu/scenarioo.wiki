@@ -11,13 +11,15 @@ The `value` of such an entry can be of different kinds:
    * `ObjectList`: possibility to store a list of values (e.g. as a bullet list). The contained values could be simply strings, or again of `ObjectDescription` or any other supported value type, as listed here.
    * `ObjectTreeNode`: possibility to store tree structures. Each tree node has an `item` which is the payload of the node, that can be a simple string information or again an `ObjectDescription` or any other supported value type, as listed here. Furthermore each tree node can again have `details` for specific additional information about an item (e.g. the item could be an `ObjectDescription` or `ObjectReference` and the `details` of the tree node contain additional information that is only valid for this specific occurrence of this object inside this tree but not belongs to the object itself). The `children` are again `ObjectTreeNode`s (which are the sub trees of the tree).
 
+See also some data structure examples below.
+
 ### Scenarioo Object Repository: the power of `ObjectDescription`s
 
 The Scenarioo Object Repository will index all your objects of type `ObjectDescription` inside your documentation (in any places). You can easily add additional so called "custom object tabs" to the start page of your scenarioo documentation in the Scenarioo Viewer web app. Such a "custom object tab" let's you browse all objects of one or serveral object types. Through this you can enable all Scenarioo Viewer users to easily find all occurrences of a specific object in your scenarioo documentation.
 
 See more information about how to configure such a "Custom Object Tab": here.
 
-## Examples
+## Details Data Structure Examples
 
 ### Example 1 - Simple String Entries
 

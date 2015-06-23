@@ -1,4 +1,4 @@
-# Scenarioo Webapplication
+# Scenarioo Viewer Web Application
 
 * **[Official Stable WAR Releases](https://github.com/scenarioo/scenarioo/releases)**
 

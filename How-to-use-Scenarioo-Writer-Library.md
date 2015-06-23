@@ -4,10 +4,10 @@ Before you start using a Scenarioo Writer Library, it is a good idea to look at 
 
 If you are using one of the following languages / frameworks, then you are lucky. You can just start writing documentation for Scenarioo using one of these libraries:
 
-* [Java API for Java 6 and newer](https://github.com/scenarioo/scenarioo-java/wiki/How-to-use-the-Java-Scenarioo-API)
-* [Java Script with WebDriverJS](https://github.com/scenarioo/scenarioo-js/wiki/How-to-use-the-JavaScript-Scenarioo-API)
-* [C# API](https://github.com/scenarioo/scenarioo-cs/wiki/How-to-use-the-C%23-Scenarioo-API)
+* [Scenarioo Writer for Java 6 and newer](https://github.com/scenarioo/scenarioo-java/wiki/How-to-use-the-Java-Scenarioo-API)
+* [Scenarioo Writer fpr C#](https://github.com/scenarioo/scenarioo-cs/wiki/How-to-use-the-C%23-Scenarioo-API)
+* [Scenarioo Writer for JavaScript with WebDriverJS](https://github.com/scenarioo/scenarioo-js/wiki/How-to-use-the-JavaScript-Scenarioo-API)
 
 # Other Languages / Frameworks
 
-If you use any other language / framework, there's probably no Scenarioo Writer library out there yet and you have to start creating a new one. Please read the [Scenarioo-Writer-Documentation-Format](Scenarioo-Writer-Documentation-Format) for this purpose.
+If you use any other language / framework, there's probably no Scenarioo Writer library out there yet and you have to start creating a new one, which is not too difficult. Please read the [Scenarioo-Writer-Documentation-Format](Scenarioo-Writer-Documentation-Format) for this purpose.

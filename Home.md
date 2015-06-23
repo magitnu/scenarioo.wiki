@@ -4,7 +4,7 @@ Scenarioo is a tool that helps you create an up-to-date software documentation l
 
 With Scenarioo you can document your frontend application from a business and user perspective. Each UI test scenario is documented as a flow of screens. For a better overview, these scenarios are grouped into use cases. This gives a good high level picture of what an application is capable of and what typical scenarios you had in mind when implementing it.
 
-The Scenarioo web application lets you browse the documentation easily and lets you jump from screen to screen, almost like a cangaroo (therefore our logo).
+The Scenarioo Viewer web application lets you browse the documentation easily and lets you jump from screen to screen, almost like a cangaroo (therefore our logo).
 
 For a more detailed introduction, visit our web page under http://www.scenarioo.org
 
@@ -12,10 +12,10 @@ For a more detailed introduction, visit our web page under http://www.scenarioo.
 
 These are the parts of which Scenarioo is made of.
 
-1. **Scenarioo file format and folder structure**: A format for storing the generated user scenario documentation. As a user of Scenarioo you don't need to know much about this structure, because you probably just want to use one of the existing APIs. If you want to know more about the format, have a look at the [Information for API writers](wiki/API-Developer-Information).
+1. **Scenarioo Documentation Format**: A file format and folder structure for storing the automatic documentation of your user scenarios out of UI tests. As a user of Scenarioo you do not need to know much about this exact format, because you probably just want to use one of the existing writer libraries to write this format. If you want to know more details about the format, have a look at the [Scenarioo-Writer-Documentation-Format](wiki/Scenarioo-Writer-Documentation-Format).
 
-2. **Scenarioo APIs for different languages (currently Java, C#, JavaScript with WebdriverJS and Jasmine)**:
-To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo APIs are here to help you with this task. They know how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [Using an API](Using an API) to find out more.
+2. **Scenarioo Writer libraries for different languages (currently Java, C#, JavaScript with WebdriverJS and Jasmine)**:
+To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo writer library helps you with this task. The Scenarioo Writer library knows how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [Using a Scenarioo Writer Library](Using a Scenarioo Writer Library) to find out more.
 
 3. **Scenarioo web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at [Scenarioo Web Application Setup](Scenarioo Web Application Setup).
 

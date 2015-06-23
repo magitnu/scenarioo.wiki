@@ -30,26 +30,33 @@ Either you directly generate the documentation in the same root folder, that the
 
 ### Branch Folder and branch.xml
 
-Scenarioo allows to document several branches of your applications. You can use this to document coexisting branches and also to document different versions of your software. It most projects where we use Scenarioo so far, we document each version of our software as a separate branch. Usually this corresponds to a branch in our version control system.
+Scenarioo allows to document several branches of your applications. You can use this to document co-existing branches and also to document different versions of your software. In most projects where we use Scenarioo so far, we document each version of our software as a separate branch. Usually this corresponds to a branch in our version control system.
 
 * The documentation root has a sub folder for each branch
 * In each branch folder, there needs to be a `branch.xml` file (complex type `branch` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `branch.xml` 
 * Mandatory fields:
-  * name: Use something that identifies your branch or your software version, e.g. "Release 2014-10-25", "Version 3.1", "trunk" or "123-some-super-new-feature".
+  * `name`: Use something that identifies your branch or your software version, e.g. "Release 2014-10-25", "Version 3.1", "trunk" or "123-some-super-new-feature".
+* Recommended fields:
+  * `description`:  a short description of the purpose of this branch, what version of your application does this branch contain or document.
+
+Often the branch.xml needs not to be generated automatically through the writer library. This can either be created manually for each new branch or through a simple script, because this part should not be different for each generated build.
 
 ### Build Folder and build.xml
 
-You probably want to run a regular build for generating the documentation data. For this purpose, each branch is structured in a number of builds.
+You probably want to run a regular build for generating the documentation data. For this purpose, each branch is structured in a number of builds. Each run of all your tests and a belonging fully generated scenarioo documentation of your application is called a "build".
 
 * A branch folder has a sub folder for each build
 * In each build folder, there needs to be a `build.xml` file (complex type `build` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `build.xml` file
 * Mandatory fields:
-  * name: Use something that reflects the order of your builds, e.g. the date or a sequence number.
-  * date: Start date / time of the build
+  * `name`: Use something that reflects the uniqueness and order of your builds, e.g. the timestamp or a build sequence number.
+  * `date`: Start date / time of the build (as a timestamp)
 * Important optional fields:
-  * status: Whether the build was a `success` or `failed`. If the status is left empty, scenarioo will calculate it from the states of contained use cases and their scenarios. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values.
+  * `revision`: the revision number in your version control system (e.g. changeset number).
+  * `status`: Whether the build was a `success` or `failed`. If the status is left empty, scenarioo will calculate it from the states of contained use cases and their scenarios. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values. All other status values are treated as not successful and displayed in orange by default.
+
+The build.xml file often is generated from your build scripts and does not necessarily have to be written through the writer library.
 
 ### Use Case Folder and usecase.xml
 
@@ -59,12 +66,11 @@ The documentation is structured into use cases. These use cases should whenever 
 * In each use case folder, there needs to be a `usecase.xml` file (complex type `useCase` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `usecase.xml` file
 * Mandatory fields:
-  * name: Use case name, e.g. "log in" or "change profile settings". Keep this short and use the description field for more information.
+  * `name`: Use case name, e.g. "log in" or "change profile settings". Keep this short and use the description field for more information.
 * Recommended fields:
-  * status: Whether the use case was "success" or "failed". If not set explicitly scenarioo will calculate it later from all contained scenarios (it will assume "success" if all scenarios were a "success")
-  * description: This should give a short description of the use case from a business perspective. All the use case descriptions together should give a good high level overview of the functionality your software offers.
-  * labels: Add some info that is interesting on the use case level. E.g. you could label all use cases with "admin" that can only be performed with the admin role.
-
+  * `status`: Whether the use case was "success" or "failed". If not set explicitly scenarioo will calculate it later from all contained scenarios (it will assume "success" if all scenarios were a "success")
+  * `description`: This should give a short description of the use case from a business perspective. All the use case descriptions together should give a good high level overview of the functionality your software offers.
+  * `labels`: Add some info that is interesting on the use case level. E.g. you could label all use cases with "admin" that can only be performed with the admin role.
 
 ### Scenario Folder and scenario.xml
 
@@ -74,15 +80,15 @@ A scenario documents a certain path that is possible to perform a use case. For 
 * In each scenario folder there needs to be a `scenario.xml` file (complex type `scenario` in XML schema)
 * The folder name is the URL encoded version of the `name` value in the `scenario.xml` file
 * Mandatory fields:
-  * name: Scenario name, e.g. "successful log in"
-  * status: Whether the scenario was successful. A scenario usually corresponds to one test case. Therefore this just says whether the test case was green. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values.
+  * `name`: Scenario name, e.g. "successful log in"
+  * `status`: Whether the scenario was successful. A scenario usually corresponds to one test case. Therefore this just says whether the test case was green. Scenarioo by default (if not configured otherwise) only supports "failed" and "success" as known status values.
 * Recommended fields:
-  * description: Here you can add further information about what's special in a scenario and add further documentation about the logic used in the scenario. E.g. "A successful login is only possible if the account is already activated.".
-  * labels: Make navigation of scenarios easier, e.g. by labeling scenarios as "happy path" or "rare path".
+  * `description`: Here you can add further information about what's special in a scenario and add further documentation about the logic used in the scenario. E.g. "A successful login is only possible if the account is already activated.".
+  * `labels`: Make navigation of scenarios easier, e.g. by labeling scenarios as "happy" (for most important happy path through a use case) or "error" (for error scenarios). Also other cross cutting topics can be put as labels on the scenarios, which makes it easy to find all scenarios concerned with such a specific topic over all use cases.
 
 ### Steps
 
-A scenario is made up of steps. Your writer library should not decide in any way for the users of the libraries when (on what events) and how (what content) a step is stored. We recommend to leave this integration with the tests open to the user of a writer. This means that the user of the library has to write some hooks on his own to capture the ineraction events of the tests and generating the step content. This may sound like a lot of extra work for the test writer. But in reality, it is very easy to write such hooks (even generically for all tests, e.g. by using some listener mechanisms of test toolkits). The advantage of this strategy, to leave this integration into the tests to the test writer, is, that the test writer has a lot of freedom about when and how to generate step content and what information to store in what way into the steps. This advantage outweighs by far the disadvantage of having to write this little amount of code for integrating it into the tests. This gives a lot more power to the test writers on how exactly to create documentation content and what information to store into the documentation.
+A scenario is made up of steps. Each step describes one interaction event in your scenario. Several interactions can happen on the same page (or view) of your user interface.
 
 * A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots`
 * For each step, there is an XML file in the steps folder (complex type `step` in XML schema), this step files are just numbered like 000.xml, 001.xml, etc.
@@ -99,10 +105,11 @@ A scenario is made up of steps. Your writer library should not decide in any way
   * `html` (complex type): Source code of the page that was displayed in the moment the step was created. Leave it empty if your app is not HTML based (or you can also use it to store other view markup code like XAML).
   * `metadata.details` (complex type): Add any interesting additional metatdata information in this generic data structure. E.g. it can be used for adding information about backend calls that have been called in this specific step (to render the current screen).
 
+Your writer library should not decide in any way for the users of the libraries when (on what events) and how (what content) a step is stored. We recommend to leave this integration with the tests open to the user of a writer. This means that the user of the library has to write some hooks on his own to capture the ineraction events of the tests and generating the step content. This may sound like a lot of extra work for the test writer. But in reality, it is very easy to write such hooks (even generically for all tests, e.g. by using some listener mechanisms of test toolkits). The advantage of this strategy, to leave this integration into the tests to the test writer, is, that the test writer has a lot of freedom about when and how to generate step content and what information to store in what way into the steps. This advantage outweighs by far the disadvantage of having to write this little amount of code for integrating it into the tests. This gives a lot more power to the test writers on how exactly to create documentation content and what information to store into the documentation. Also it helps to focus in the writer library on "doing one small responsibility right" (namely writing the documentation format correctly) and to not make the writer library depend on application or test toolkit specific stuff.
+
 ## Common Concepts
 
-Here are some concepts that are used in various objects of the sceanrioo file format.
-
+Here are some detail descriptions about more advanced concepts that are used in various parts of the scenarioo file format:
+* [Safe Identifiers](Safe Identifiers)
 * [Labels](Labels)
 * [Details](Details)
-* [Safe Identifiers](Safe Identifiers)

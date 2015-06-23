@@ -96,11 +96,10 @@ A scenario is made up of steps. Each step describes one interaction event in you
 
 * A scenario folder (named after the scenario) contains a subfolder `steps` and a sufolder `screenshots`
 * For each step, there is an XML file in the steps folder (complex type `step` in XML schema), this step files are just numbered like 000.xml, 001.xml, etc.
-* Each step references an image file inside the 'screenshots' directory through the mandatory field `stepDescription.screenshotFileName`.
-* Screenshots can be any web image format (we rcommend PNG, but could also be JPEG, whichever better fits your application or the current step, depending on the content of the current screen. Usually PNG is the best fit, unless a screen is graphically very complex and contains a lot of bitmap images like fotos).
+* Each step references an image file inside the 'screenshots' directory through the mandatory field `stepDescription.screenshotFileName`. This screenshots can be of any web image format: we recommend PNG, but could also be JPEG, whichever better fits your application or the current step, depending on the content of the current screen. Usually PNG is the best fit, unless a screen is graphically very complex and contains a lot of bitmap images like fotos.
 * Mandatory fields: 
   * `stepDescription` (complexType): contains the most important properties to describe a step (also displayed on the scenarioo overview for each step of the scenarioo):
-    * `index': the number of the step (sequential number, starting with 0 for first step)
+    * `index`: the number of the step (sequential number, starting with 0 for first step)
     * `screenshotFileName`: the name of the step screenshot file inside the `screenshots` directory (usually something like '000.png', where 000 is the index of the step and '.png' the used image format)
 * Recommended fields:
   * `page` (complex type): The page is there to group several interaction steps that occur on the same page (or view). Therefore you should at least provide a unique identifier for this page or view a step occurs on as the `name` for the page. Usually this is that part of the URL (only!) that identifies the page the user is currently on or the name of the view that is currently displayed or interacted with in this step of the test (jsp-Page names, AngularJS routes, etc. are good candidadtes for page names, but you have to decide depending on your application type).

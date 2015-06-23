@@ -14,7 +14,7 @@ Use this continuous demo deployment for testing new features before we release i
 
 # Scenarioo Java Writer library
 
-**Download binary releases for the Java API:**
+**Download binary releases:**
 https://github.com/scenarioo/scenarioo-java/releases
 
 **Or simply use our Maven Repo:**

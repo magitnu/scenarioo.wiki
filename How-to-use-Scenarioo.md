@@ -2,7 +2,7 @@
 
 How to setup the web application for browsing your generated user scenario documentations ...
 
-[Scenarioo Web Application Setup](Scenarioo Web Application Setup)
+[Scenarioo Viewer Web Application Setup](Scenarioo Viewer Web Application Setup)
 
 # Usage of Scenarioo Writer libraries 
 

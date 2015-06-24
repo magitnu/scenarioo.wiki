@@ -17,7 +17,7 @@ We are happy to see that you are interested in contributing to Scenarioo. Before
 * [Versioning](Versioning)
 * [Branching strategy](Branching-strategy)
 * [Release Scenarioo Writer library](Release-Scenarioo-Writer-Library)
-* [Release Scenarioo Viewer web application](Release-Scenarioo-Viewer-Webapp)
+* [Release Scenarioo Viewer web application](Release-Scenarioo-Viewer-Web-Application)
 
 ### Technologies
 Scenarioo is based on following technologies:

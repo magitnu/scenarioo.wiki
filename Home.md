@@ -15,15 +15,15 @@ These are the parts of which Scenarioo is made of.
 1. **Scenarioo Documentation Format**: A file format and folder structure for storing the automatic documentation of your user scenarios out of UI tests. As a user of Scenarioo you do not need to know much about this exact format, because you probably just want to use one of the existing writer libraries to write this format. If you want to know more details about the format, have a look at the [Scenarioo-Writer-Documentation-Format](wiki/Scenarioo-Writer-Documentation-Format).
 
 2. **Scenarioo Writer libraries for different languages (currently Java, C#, JavaScript with WebdriverJS and Jasmine)**:
-To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo writer library helps you with this task. The Scenarioo Writer library knows how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [Using a Scenarioo Writer Library](Using a Scenarioo Writer Library) to find out more.
+To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo writer library helps you with this task. The Scenarioo Writer library knows how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [How to use a Scenarioo Writer Library](How-to-use-Scenarioo-Writer-Library) to find out more.
 
-3. **Scenarioo web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at [Scenarioo Web Application Setup](Scenarioo Web Application Setup).
+3. **Scenarioo Viewer web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at [Scenarioo Web Application Setup](Scenarioo Web Application Setup).
 
 # See Scenarioo in Action
 
-Have a look at our demo: http://demo.scenarioo.org/scenarioo-master
+Have a look at our demo: http://demo.scenarioo.org
 
-There are also demo links for next release candidates of Scenarioo, see [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
+There are also demo links for next release candidates of Scenarioo that are currently under development, see [Downloads & Links](wiki/Scenarioo-Downloads-&-Links).
 
 # Use Scenarioo in your project
 
@@ -37,8 +37,8 @@ If you want to contribute to Scenarioo please carefully read and follow the guid
 
 [Information for Scenarioo Contributors](wiki/Contributor-Information)
 
-# Information for API writers
+# Information for Scenarioo Writer developers
 
-The Java API is a core part of Scenarioo. Furthermore we maintain a C# and a JavaScript Protractor API. If you want to contribute to one of the APIs or want to start a new API in a different language, you will find all the required information on the following page.
+The Scenarioo Writer library is a core part of Scenarioo. The Java version of this library is the reference implementation. Furthermore we maintain a C# and a JavaScript Protractor API. If you want to contribute to one of this libraries or want to start a new Scenarioo Writer library in a different language, you will find most important required information on the following page.
 
-[Information for API writers](wiki/API-Developer-Information)
+[Scenarioo Writer Documentation Format](wiki/Scenarioo-Writer-Documentation-Format)

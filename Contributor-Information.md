@@ -16,8 +16,8 @@ We are happy to see that you are interested in contributing to Scenarioo. Before
 ### Branching and Releases
 * [Versioning](Versioning)
 * [Branching strategy](Branching-strategy)
-* [Release new API version](Creating-a-new-API-release)
-* [Release of client](Create-a-release-of-the-Scenarioo-client)
+* [Release Scenarioo Writer library](Release-Scenarioo-Writer-Library)
+* [Release Scenarioo Viewer web application](Release-Scenarioo-Viewer-Webapp)
 
 ### Technologies
 Scenarioo is based on following technologies:

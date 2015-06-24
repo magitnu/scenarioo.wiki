@@ -47,7 +47,7 @@ Now that you have all the tools for development installed, you probably want to 
 
   * Run the _scenarioo-docu-generation-example_ Project in Eclipse as a JUnit test. This will generate some dummy documentation data.
   * Start Apache Tomcat with the scenarioo server deployed.
-  * Run `gulp serve` in the folder `scenarioo-client`, this should fire up a browser showing the Scenarioo UI. In case of missing AngularJS resources, run 'bower install' first.
+  * Run `gulp serve` in the folder `scenarioo-client`. Then open the Scenarioo Viewer web app in the browser (http://localhost:9000). In case of missing AngularJS resources, run 'bower install' first.
   * Go to the configuration page (linked in the top right corner). You should see some preconfigured values, which means the client was able to reach the server.
   * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create the config.xml file in the folder that you specified in context.xml.
   * Click the _Inport_ link in the top right corner and go to the _Builds_ tab on the _Home_ page of Scenarioo. You should see that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).

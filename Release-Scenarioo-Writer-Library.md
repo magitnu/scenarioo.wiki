@@ -13,7 +13,7 @@ Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` re
     new scenarioo-java version x.y.z
 8. Change the version used in the webapplication (repository 'scenarioo' on appropriate branch) to use the newer version and commit.
 
-# Extend C&#35; API
+# Release C&#35; library
 
 The pre-condition is, that you pulled the whole scenarioo-cs repository. Set the final version number in `AddemblyInfo.cs` or in the Scenarioo project properties equal to x.y.z. The build number will automatically set in build server. Your final `git push` will trigger the Continuous Integration build on AppVeyor and deploy all build artifacts to NuGet store where you can shortly get it from there. To verify the build status, please refer to https://github.com/scenarioo/scenarioo-cs.
 

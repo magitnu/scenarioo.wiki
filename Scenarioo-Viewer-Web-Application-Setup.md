@@ -1,13 +1,15 @@
-Side note: Instead of installing it all by yourself, you can also use the Docker image of our web client. See [here](Run Scenarioo Webclient Docker Image) for instructions.
+# Use as docker image
 
-# Download
+Instead of installing the Scenarioo Viewer web app by yourself (as described below) you can simply run scenarioo as a docker image: See [Scenarioo Viewer Docker Image](Scenarioo-Viewer-Docker-Image) for instructions.
+
+# Download as WAR
 
 The latest stable Scenarioo web application WAR file can be downloaded from the release section:
 [Scenarioo Webapplication Releases](https://github.com/scenarioo/scenarioo/releases)
 
 Scenarioo requires Java 6 or higher.
 
-# Installation and Setup of Scenarioo Webapplication
+# Installation and Setup
 
 1. Install a tomcat webserver or any other favourite Java webserver.
 

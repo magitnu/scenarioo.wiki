@@ -17,7 +17,7 @@ These are the parts of which Scenarioo is made of.
 2. **Scenarioo Writer libraries for different languages (currently Java, C#, JavaScript with WebdriverJS and Jasmine)**:
 To generate the Scenarioo documentation files, you need to extend your UI tests (written in e.g. Selenium, Robotium, etc.) so that they store information about use cases and scenarios into a documentation folder. The Scenarioo writer library helps you with this task. The Scenarioo Writer library knows how the documentation data has to be stored on disk, so that you can concentrate on supplying the relevant information. Have a look at [How to use a Scenarioo Writer Library](How-to-use-Scenarioo-Writer-Library) to find out more.
 
-3. **Scenarioo Viewer web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at [Scenarioo Web Application Setup](Scenarioo Web Application Setup).
+3. **Scenarioo Viewer web application for browsing the generated documentation**: The web app makes the documentation available to anybody that is interested in it. This includes developers, business analysts and even business people. Therefore it let's you easily browse use cases, scenarios and their steps. If you just need to know how to set up the web app, have a look at the [Scenarioo Viewer Web Application Setup](Scenarioo-Viewer-Web-Application-Setup).
 
 # See Scenarioo in Action
 

@@ -39,6 +39,6 @@ If you want to contribute to Scenarioo please carefully read and follow the guid
 
 # Information for Scenarioo Writer developers
 
-The Scenarioo Writer library is a core part of Scenarioo. The Java version of this library is the reference implementation. Furthermore we maintain a C# and a JavaScript Protractor API. If you want to contribute to one of this libraries or want to start a new Scenarioo Writer library in a different language, you will find most important required information on the following page.
+The Scenarioo Writer library is a core part of Scenarioo. The Java version of this library is the reference implementation. Furthermore we maintain a library for C# and JavaScript. If you want to contribute to one of this libraries or want to start a new Scenarioo Writer library in a different language, you will find most important required information on the following page.
 
 [Scenarioo Writer Documentation Format](wiki/Scenarioo-Writer-Documentation-Format)

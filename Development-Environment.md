@@ -71,13 +71,15 @@ This process describes how you clean update all your sources and build everythin
 5. Start Apache Tomcat with the scenarioo server deployed (usually done in your IDE).
 
 6. Build, serve and browse the client of the web app:
-```
-cd ~/scenarioo/scenarioo-client
-bower install
-gulp serve
-# then open the browser to browse the application (on specified URL, usually http://localhost:9000)
-```
-See below for more details (if you encounter problems) and also for how to run the javascript unit tests and e2e tests.
+    ```
+    cd ~/scenarioo/scenarioo-client
+    npm install
+    bower install
+    gulp serve
+    # then open the browser to browse the application 
+    # on given URL, usually http://localhost:9000
+    ```
+    See below for more details (if you encounter problems) and also for how to run the javascript unit tests and e2e tests.
 
 7. Configure webapp correctly (if not yet) and browse it:
    * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
@@ -85,14 +87,15 @@ See below for more details (if you encounter problems) and also for how to run t
   * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
   * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
 
+8. Also check that all unit tests (on all subprojects, also on the client, see below) and [E2E Tests](e2eTests) are running correctly locally, before you start to code and break them! ;-)
 
 **Well done, now you're ready to code!**
 
 Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 
-Please see below for also running all unit tests (also javascript unit tests) and how to run the E2E tests before you start breaking them ;-)
-
 ## How to build, test and run the client
+
+More details about how to build, test and run the client (Remark by bruderol: not sure if this is redundant with most descriptions above, except for how to run the javascript unit tests)
 
 Go to the client directory ~/Code/scenarioo/scenarioo-client
 
@@ -122,13 +125,10 @@ If you use this command, each client file change is monitored and the browser is
 
 see [E2E Tests](e2eTests)
 
-### Build WAR file for Server deployement
+# Build WAR file for Server deployement
 The following command creates a war file which contains the server and the client code.
 
 > gradlew war
-
-# Develop using the scenarioo virtual machine
-[see here](Scenarioo-development-virtual-machine)
 
 # Some words on GIT Usage
 
@@ -158,3 +158,5 @@ After execution of the appropriate VM-Updatescript there are three graphical git
   * gitg : Simple git interface (very nice git history tree)
   * giggle : more of a git viewer to review changes in the files graphically
 
+# Develop using the scenarioo virtual machine
+[see here](Scenarioo-development-virtual-machine)

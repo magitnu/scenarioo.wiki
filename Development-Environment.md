@@ -41,24 +41,94 @@ For the server side, you need to install these tools:
  
 > See [Eclipse IDE Settings](Eclipse-IDE-Settings)
 
-## First startup of server and client
+# Update, build, test, start, configure and browse your local scenarioo version under development
 
-Now that you have all the tools for development installed, you probably want to get started running the server and the client.
+this process describes how you clean update all your sources and build everything needed to properly run the demo and the E2E tests:
 
-  * Run the _scenarioo-docu-generation-example_ Project in Eclipse as a JUnit test. This will generate some dummy documentation data.
-  * Start Apache Tomcat with the scenarioo server deployed.
-  * Run `gulp serve` in the folder `scenarioo-client`. Then open the Scenarioo Viewer web app in the browser (http://localhost:9000). In case of missing AngularJS resources, run 'bower install' first.
-  * Go to the configuration page (linked in the top right corner). You should see some preconfigured values, which means the client was able to reach the server.
-  * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create the config.xml file in the folder that you specified in context.xml.
-  * Click the _Inport_ link in the top right corner and go to the _Builds_ tab on the _Home_ page of Scenarioo. You should see that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
-  * As soon as the state of the build is SUCCESS, reload the page. Now the Branch _example-branch_ and it's build are selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
+1. update and build the writer library and install the newest SNAPSHOT in local maven repo  
+(only needed for develop and feature branches to use the newest development SNAPSHOT)
+```
+cd scenarioo-java
+git pull
+gradle clean build test install
+```
+
+2. build the server
+```
+cd ~/scenarioo
+git pull
+gradle clean build test
+```
+
+3. Refresh and build in your IDE (Eclispe or IntelliJ)
+   * choose "refresh" on all projects (in Eclipse!)
+   * choose ">Gradle>Refresh all" on 'scenarioo' project, and if needed on all other projects
+   * if needed, choose ">Gradle>Refresh dependencies" (e.g. if some dependency is not found or automatic dependency management in turned off) on all server and example-data-generator projects.
+
+4. Build the current dummy data that is needed to run the demo:
+   * choose to run all unit tests on project 'scenarioo-docu-generation-example`: this builds all dummy data of the 'wikipedia-docu-example'.
+
+5. Start Apache Tomcat with the scenarioo server deployed (usually done in your IDE).
+
+6. Build, serve and browse the client of the web app:
+```
+cd ~/scenarioo/scenarioo-client
+bower install
+gulp serve
+# then open the browser to browse the application (on specified URL, usually http://localhost:9000)
+```
+
+7. Configure webapp correctly (if not yet):
+   * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
+   * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create or update your config.xml file in the folder that you specified in context.xml of the server.
+  * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
+  * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
 
 **Well done, now you're ready to code!**
 
 Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 
+Please see below for also running all unit tests (also javascript unit tests) and how to run the E2E tests before you start breaking them ;-)
 
-# GIT Usage
+## How to build, test and run the client
+
+Go to the client directory ~/Code/scenarioo/scenarioo-client
+
+### Download needed node.js modules
+Installs dependencies (mainly tools) as configured in `package.json`. They are placed in the folder `node_modules`.
+> npm install
+
+### Download client dependencies
+Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
+> bower install
+
+### Run unit tests
+Run them once:
+> gulp test
+
+Run them every time a file changes:
+> gulp test-watch
+
+see also [Webstorm](./Development-Environment#webstorm)
+
+### Start client for development
+
+If you use this command, each client file change is monitored and the browser is automatically updated:
+> gulp serve
+
+### Run E2E tests
+
+TODO
+
+### Build WAR file for Server deployement
+The following command creates a war file which contains the server and the client code.
+
+> gradlew war
+
+# Develop using the scenarioo virtual machine
+[see here](Scenarioo-development-virtual-machine)
+
+# Some words on GIT Usage
 
 As a repository we use GIT on github.
 
@@ -86,39 +156,3 @@ After execution of the appropriate VM-Updatescript there are three graphical git
   * gitg : Simple git interface (very nice git history tree)
   * giggle : more of a git viewer to review changes in the files graphically
 
-# Howto develop and start the REST server
-
-## How to build, test and run the client
-
-Go to the client directory ~/Code/scenarioo/scenarioo-client
-
-### Download needed node.js modules
-Installs dependencies (mainly tools) as configured in `package.json`. They are placed in the folder `node_modules`.
-> npm install
-
-### Download client dependencies
-Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
-> bower install
-
-### Run unit tests
-Run them once:
-> gulp test
-
-Run them every time a file changes:
-> gulp test-watch
-
-see also [Webstorm](./Development-Environment#webstorm)
-
-### Start client for development
-
-If you use this command, each client file change is monitored and the browser is automatically updated.
-> gulp serve
-
-
-# Build WAR file for Server deployement
-The following command creates a war file which contains the server and the client code.
-
-> gradlew war
-
-# Develop using the scenarioo virtual machine
-[see here](Scenarioo-development-virtual-machine)

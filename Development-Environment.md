@@ -41,24 +41,24 @@ For the server side, you need to install these tools:
  
 > See [Eclipse IDE Settings](Eclipse-IDE-Settings)
 
-# Update, build, test, start, configure and browse your local scenarioo version under development
+# Developer Guide: Update, build, test, start, configure and browse 
 
-this process describes how you clean update all your sources and build everything needed to properly run the demo and the E2E tests:
+This process describes how you clean update all your sources and build everything needed to properly run the demo locally:
 
 1. update and build the writer library and install the newest SNAPSHOT in local maven repo  
 (only needed for develop and feature branches to use the newest development SNAPSHOT)
-```
-cd scenarioo-java
-git pull
-gradle clean build test install
-```
+     ```
+     cd scenarioo-java
+     git pull
+     gradle clean build test install
+     ```
 
 2. build the server
-```
-cd ~/scenarioo
-git pull
-gradle clean build test
-```
+    ```
+    cd ~/scenarioo
+    git pull
+    gradle clean build test
+    ```
 
 3. Refresh and build in your IDE (Eclispe or IntelliJ)
    * choose "refresh" on all projects (in Eclipse!)
@@ -77,12 +77,14 @@ bower install
 gulp serve
 # then open the browser to browse the application (on specified URL, usually http://localhost:9000)
 ```
+See below for more details (if you encounter problems) and also for how to run the javascript unit tests and e2e tests.
 
-7. Configure webapp correctly (if not yet):
+7. Configure webapp correctly (if not yet) and browse it:
    * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
    * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create or update your config.xml file in the folder that you specified in context.xml of the server.
   * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
   * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
+
 
 **Well done, now you're ready to code!**
 
@@ -118,7 +120,7 @@ If you use this command, each client file change is monitored and the browser is
 
 ### Run E2E tests
 
-TODO
+see [E2E Tests](e2eTests)
 
 ### Build WAR file for Server deployement
 The following command creates a war file which contains the server and the client code.

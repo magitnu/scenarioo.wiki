@@ -7,7 +7,7 @@ Contact the core development team if you want to use the same virtual machine to
 
 As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
-> For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
+> More specific setup instructions for Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
 
 ## General
 

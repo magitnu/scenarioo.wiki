@@ -1,6 +1,6 @@
 ##  VM Installation
 
-(this data is probably outdated, we have a different VM that we use now, please contact us, if you need it)
+**this page is probably outdated, we have a different VM that we use now, please contact us, if you need it! **
 
 We develop in an Ubuntu VM.
 Setup by: Benjamin Müller and Sandra Weber

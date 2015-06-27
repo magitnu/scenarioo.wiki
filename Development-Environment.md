@@ -13,7 +13,7 @@ As this is an open source project, we would like to encourage contributions from
 
 ## General
 
-* As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
+* As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows. See more hints about git usage below at the end of this this page.
 * Our build uses Gradle, but you **do not need to install Gradle**, as we use the [Gradle Wrapper](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)
 
 ## Client Development
@@ -45,6 +45,34 @@ For the server side, you need to install these tools:
   * Add the server to the _Servers_ view in Eclipse and publish the _scenarioo-server_ under the path _/scenarioo_ (should be correct by default).
  
 > See [Eclipse IDE Settings](Eclipse-IDE-Settings)
+
+# GIT Usage, Settings and Tools
+
+As a repository we use GIT on github.
+
+Our major repositories are located here:
+https://github.com/scenarioo/scenarioo
+https://github.com/scenarioo/scenarioo-java
+
+> We do not recommend the Eclipse git integration EGit but instead use the git support of WebStorm, which is very good.
+
+However the best way to get used to work with git is to use the command line.
+
+Please refer to [branching strategy](Branching-strategy) about how we use branches and create releases.
+
+## Important GIT commands
+Please refer to the very good (and free) book at http://git-scm.com/book to get started with git. 
+
+## Useful Git settings for bash
+see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh
+(make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
+
+## Graphical GIT-Tools
+After execution of the appropriate VM-Updatescript there are three graphical git tools installed
+  * gitk : Very rich functionality
+  * git gui : gui to stage, stash, commit and push your changes 
+  * gitg : Simple git interface (very nice git history tree)
+  * giggle : more of a git viewer to review changes in the files graphically
 
 # Developer Guide
 

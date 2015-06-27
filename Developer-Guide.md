@@ -78,32 +78,5 @@ The following command creates a war file which contains the server and the clien
   gradlew war
   ```
 
-# GIT Usage Guide
-
-As a repository we use GIT on github.
-
-Our repository is located here:
-https://github.com/scenarioo/scenarioo
-
-> We do not recommend the Eclipse git integration EGit but instead use the git support of WebStorm, which is very good.
-
-However the best way to get used to work with git is to use the command line.
-
-Please refer to [branching strategy](Branching-strategy) about how we use branches and create releases.
-
-## Important GIT commands
-Please refer to the very good (and free) book at http://git-scm.com/book to get started with git. 
-
-## Useful Git settings for bash
-see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh
-(make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
-
-## Graphical GIT-Tools
-After execution of the appropriate VM-Updatescript there are three graphical git tools installed
-  * gitk : Very rich functionality
-  * git gui : gui to stage, stash, commit and push your changes 
-  * gitg : Simple git interface (very nice git history tree)
-  * giggle : more of a git viewer to review changes in the files graphically
-
 
 

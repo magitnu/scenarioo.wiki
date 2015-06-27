@@ -9,6 +9,8 @@ As this is an open source project, we would like to encourage contributions from
 
 > More specific setup instructions for Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
 
+> Develop using the scenarioo virtual machine [see here](Scenarioo-development-virtual-machine)
+
 ## General
 
 * As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
@@ -44,12 +46,7 @@ For the server side, you need to install these tools:
  
 > See [Eclipse IDE Settings](Eclipse-IDE-Settings)
 
-
-
 # Developer Guide
 
 How to build, test, start, configure and browse the Scenarioo Viewer Web app locally, please refer to the [Developer Guide](Developer Guide)
 
-
-# Develop using the scenarioo virtual machine
-[see here](Scenarioo-development-virtual-machine)

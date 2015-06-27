@@ -11,8 +11,7 @@ This process describes how you clean update all your sources and build everythin
 0. you need to have checked out all sources (if not yet):
 
 
-1. update and build the writer library and install the newest SNAPSHOT in local maven repo  
-(only needed for develop and feature branches to use the newest development SNAPSHOT)
+1. update and build the writer library and install the newest SNAPSHOT in local maven repo (only needed for develop and feature branches to use the newest development SNAPSHOT)
      ```
      cd scenarioo-java
      git pull

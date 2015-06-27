@@ -2,9 +2,13 @@ This page describes the setup and important usage information about the developm
 
 # Setting up your own development environment
 
-Some of the core developers use a virtual machine with all the required tools for Scenarioo development (contact the core development team if you want to use the same virtual machine, instead of setting it up on your own, which is recommended). As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
+Some of the core developers use a virtual machine with all the required tools for Scenarioo development.
+Contact the core development team if you want to use the same virtual machine to start more quickly.
+
+As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
 > For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
+
 
 ## General
 

@@ -33,12 +33,13 @@ Now you are ready to install the few global node modules that we need for Scenar
 npm install -g gulp bower phantomjs
 ```
 
-# Clone the Scenarioo repository
+# Clone the Scenarioo repositories
 
 If you did not clone the Scenarioo repo yet, do so now:
 
 ```
 git clone https://github.com/scenarioo/scenarioo.git scenarioo
+git clone https://github.com/scenarioo/scenarioo-java.git scenarioo-java
 ```
 
 Next, install the local modules needed by the Scenarioo client. For this, you have to navigate to the `scenarioo/scenarioo-client` folder that you checked out. Then execute:
@@ -46,22 +47,6 @@ Next, install the local modules needed by the Scenarioo client. For this, you ha
 ```
 npm install
 ```
-
-# Build with Bower and Gulp
-
-If this worked so far without ugly error messages, it looks all fine. Install the bower dependencies now:
-
-```
-bower install
-```
-
-Now you are ready to run the gulp build. Quickly test whether this works by running the unit tests as follows:
-
-```
-gulp test
-```
-
-Also have a look at the [client build section](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#howto-use-yeoman-grunt-bower-karma-for-angular-js-client) of the Develpment Environment page.
 
 # Java Development Kit for Java 6
 
@@ -97,15 +82,8 @@ If you want to use the same tools that the Scenarioo core developers use, instal
 * WebStorm 9
 * Firefox and Google Chrome
 
-# Start it up
+# Build Scenarioo Viewer Web App
 
-* Run the `AllTests` JUnit test suite (Exlipse run configuration `scenarioo-docu-generation-example-all-webtest`). This generates some documentation data that we use for testing the Scenarioo web app.
+If this worked so far without ugly error messages, it looks all fine and you could work with your development environment. 
 
-* Then start up the `scenarioo-server` in Tomcat.
-
-* Run the client by executing `gulp serve` in the `scenarioo-client` folder. Now you should see the Scenarioo web application in your default browser.
-
-* Go to Manage -> General Settings and configure the "Documentation Data Directory Path" to where .../scenarioo-docu-generation-example/build/scenarioDocuExample is located. Save the change.
-
-* Go to the Builds tab and click "Import & Update builds". Now you should see a few builds. When you refresh the page, the should all be imported. You can now select the branch and build in the navigation bar. If you see a list of use cases, you are ready to start development.
-
+Please refer to the [Develop Environment Guide](https://github.com/scenarioo/scenarioo/wiki/Development-Environment) for about how to build, run and test the scenarioo webapplication.

@@ -9,6 +9,9 @@ You need a correctly setup Development environment for working on sceanrioo as d
 This process describes how you clean update all your sources and build everything needed to properly run the demo locally and to run tests:
 
 0. you need to have checked out all sources (if not yet):
+    https://github.com/scenarioo/scenarioo
+    https://github.com/scenarioo/scenarioo-java
+
 
 
 1. update and build the writer library and install the newest SNAPSHOT in local maven repo (only needed for develop and feature branches to use the newest development SNAPSHOT)

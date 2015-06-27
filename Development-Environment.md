@@ -9,7 +9,6 @@ As this is an open source project, we would like to encourage contributions from
 
 > For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
 
-
 ## General
 
 * As the code is hosted on GitHub, you need **[git](http://git-scm.com/download)**. Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows.
@@ -69,10 +68,10 @@ This process describes how you clean update all your sources and build everythin
    * choose ">Gradle>Refresh all" on 'scenarioo' project, and if needed on all other projects
    * if needed, choose ">Gradle>Refresh dependencies" (e.g. if some dependency is not found or automatic dependency management in turned off) on all server and example-data-generator projects.
 
-4. Build the current dummy data that is needed to run the demo:
-   * choose to run all unit tests on project 'scenarioo-docu-generation-example`: this builds all dummy data of the 'wikipedia-docu-example'.
+4. Generate the dummy test data:
+   * choose to run the `AllTests` JUnit test suite (Exlipse run configuration `scenarioo-docu-generation-example-all-webtest`) in project 'scenarioo-docu-generation-example`: this builds all dummy data of the 'wikipedia-docu-example' that you need for testing the Scenarioo web app (and running e2e tests later).
 
-5. Start Apache Tomcat with the scenarioo server deployed (usually done in your IDE).
+5. Start up the `scenarioo-server` in Tomcat (usually done in your IDE).
 
 6. Build, serve and browse the client of the web app:
     ```
@@ -90,11 +89,11 @@ This process describes how you clean update all your sources and build everythin
 
 7. Configure webapp correctly (if not yet) and browse it:
    * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
-   * Set the text field "Path to documentation data" to the path, were your dummy documentation data is stored (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create or update your config.xml file in the folder that you specified in context.xml of the server.
-  * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
-  * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
+   * Set the text field "Documentation Data Directory Path" to the path, were your dummy documentation data was generated (`<scenarioo-root>\scenarioo-docu-generation-example\build\scenarioDocuExample`) and save it. This will create or update your config.xml file in the folder that you specified in context.xml of the server.   
+   * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
+   * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation. If you see a list of use cases, everything should be okay.
 
-8. Before you start to develop, you should check that all unit tests and E2E test are successful, before you start to break them ;-)
+8. Before you start to develop, you should check that all unit tests and E2E test are successful, before you start to break them ;-) Make sure to run these tests regularly when you develop and to keep them successful:
   * run all unit tests:
     * run all java unit tests inside scenarioo-java
     * run all java unit tests inside scenarioo/scenarioo-server

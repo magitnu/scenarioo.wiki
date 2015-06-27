@@ -2,7 +2,7 @@ This page describes the setup and important usage information about the developm
 
 # Setting up your own development environment
 
-Some of the core developers use a virtual machine with all the required tools for Scenarioo development. As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
+Some of the core developers use a virtual machine with all the required tools for Scenarioo development (contact the core development team if you want to use the same virtual machine, instead of setting it up on your own, which is recommended). As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
 
 > For Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
 
@@ -43,7 +43,7 @@ For the server side, you need to install these tools:
 
 # Developer Guide: Update, build, test, start, configure and browse 
 
-This process describes how you clean update all your sources and build everything needed to properly run the demo locally:
+This process describes how you clean update all your sources and build everything needed to properly run the demo locally and to run tests:
 
 1. update and build the writer library and install the newest SNAPSHOT in local maven repo  
 (only needed for develop and feature branches to use the newest development SNAPSHOT)
@@ -78,8 +78,11 @@ This process describes how you clean update all your sources and build everythin
     gulp serve
     # then open the browser to browse the application 
     # on given URL, usually http://localhost:9000
+    # if you change files in the client the browser will refresh automatically
     ```
-    See below for more details (if you encounter problems) and also for how to run the javascript unit tests and e2e tests.
+    Some remarks about this:
+    * `npm install`: Installs node.js modules (mainly needed tools) as configured in `package.json`. They are placed in the folder `node_modules`.
+    * `bower install`: Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
 
 7. Configure webapp correctly (if not yet) and browse it:
    * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
@@ -87,50 +90,30 @@ This process describes how you clean update all your sources and build everythin
   * In the _Builds_ tab on the _Manage_ page of Scenarioo you can click on the _Import & Update Builds_ link in the top right corner. You should see then that Scenarioo is either currently importing the build (state = PROCESSING) or already done with it (state = SUCCESS).
   * Reload the page, as soon as the state of the builds are SUCCESS the Branch _wikipedia-docu-example_ and it's builds should be selectable in the Scenarioo navigation bar. Select the build and navigate the example documentation.
 
-8. Also check that all unit tests (on all subprojects, also on the client, see below) and [E2E Tests](e2eTests) are running correctly locally, before you start to code and break them! ;-)
+8. Before you start to develop, you should check that all unit tests and E2E test are successful, before you start to break them ;-)
+  * run all unit tests:
+    * run all java unit tests inside scenarioo-java
+    * run all java unit tests inside scenarioo/scenarioo-server
+    * run all java-script unit tests inside scenarioo/scenarioo-client:
+      `gulp test`
+      or use following command to run them everytime a file changes:
+      `gulp test-watch`
+      for running javascript tests from inside WebStorm see also [Webstorm](./Development-Environment#webstorm)
+  * run all E2E tests: see [E2E Tests](e2eTests)
 
 **Well done, now you're ready to code!**
 
 Now have fun improving and extending Scenarioo, we are awaiting for your first pull request soon ;-)
 
-## How to build, test and run the client
-
-More details about how to build, test and run the client (Remark by bruderol: not sure if this is redundant with most descriptions above, except for how to run the javascript unit tests)
-
-Go to the client directory ~/Code/scenarioo/scenarioo-client
-
-### Download needed node.js modules
-Installs dependencies (mainly tools) as configured in `package.json`. They are placed in the folder `node_modules`.
-> npm install
-
-### Download client dependencies
-Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
-> bower install
-
-### Run unit tests
-Run them once:
-> gulp test
-
-Run them every time a file changes:
-> gulp test-watch
-
-see also [Webstorm](./Development-Environment#webstorm)
-
-### Start client for development
-
-If you use this command, each client file change is monitored and the browser is automatically updated:
-> gulp serve
-
-### Run E2E tests
-
-see [E2E Tests](e2eTests)
 
 # Build WAR file for Server deployement
-The following command creates a war file which contains the server and the client code.
 
-> gradlew war
+The following command creates a war file which contains the server and the client code.  
+  ```
+  gradlew war
+  ```
 
-# Some words on GIT Usage
+# GIT Usage Guide
 
 As a repository we use GIT on github.
 
@@ -149,7 +132,6 @@ Please refer to the very good (and free) book at http://git-scm.com/book to get 
 ## Useful Git settings for bash
 see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh
 (make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
-
 
 ## Graphical GIT-Tools
 After execution of the appropriate VM-Updatescript there are three graphical git tools installed

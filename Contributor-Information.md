@@ -1,10 +1,11 @@
 We are happy to see that you are interested in contributing to Scenarioo. Before you start doing so, please read the following guidelines carefully. By setting up your development environment accordingly and obeying the rules you can avoid many problems that could otherwise arise.
 
 ### Setup
-* [Development environment - setup and usage](Development-Environment)
-* [Build and demo server](Build-Server)
+* [Development Environment Setup](Development-Environment)
+* [Build and Demo Server](Build-Server)
 
 ### Coding
+* [Developer Guide](Developer Guide)
 * [Code of Conduct: Rules & Guidelines](code-of-conduct)
 * [Coding Guidelines](Coding-Guidelines)
 * [End to End Testing](e2eTesting)

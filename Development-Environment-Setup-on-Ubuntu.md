@@ -86,4 +86,4 @@ If you want to use the same tools that the Scenarioo core developers use, instal
 
 If this worked so far without ugly error messages, it looks all fine and you could work with your development environment. 
 
-Please refer to the [Develop Environment Guide](https://github.com/scenarioo/scenarioo/wiki/Development-Environment#developer-guide-update-build-test-start-configure-and-browse) for about how to build, run and test the scenarioo webapplication.
+How to build, test, start, configure and browse the Scenarioo Viewer Web app locally, please refer to the [Developer Guide](Developer Guide)

@@ -41,6 +41,7 @@ Our gulp build adds this automatically to each *.js file.
   5. Other methods
   6. hashCode / equals / toString
 * Use constructor dependency injection. Make sure that classes with "business logic" get their dependencies injected, so that they are easily testable.
+* Do not add the `serialVersionUID` to classes.
 
 # C&#35;
 * Formatting and code style must be conform with settings defined here:

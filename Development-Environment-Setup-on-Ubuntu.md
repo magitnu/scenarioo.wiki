@@ -6,13 +6,7 @@ sudo apt-get install git
 
 # NPM
 
-Install node.js from Chris Leas PPA repository (see also [http://askubuntu.com/a/83290](http://askubuntu.com/a/83290)):
-
-```
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get install nodejs
-```
+Install node.js (Version 0.10.33 or newer). See here for installation instructions: https://github.com/nodesource/distributions.
 
 To prevent problems with access rights of globally installed node modules (the ones where use use `npm install -g`) we suggest to create your own folder for storing global modules. One way to achieve this is to create a folder in your home directory and set it as the prefix for global npm installs. The idea is inspired by this [Stackoverflow post](http://stackoverflow.com/a/21712034/581553).
 

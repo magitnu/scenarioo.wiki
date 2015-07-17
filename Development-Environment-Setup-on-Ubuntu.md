@@ -54,6 +54,12 @@ sudo apt-get install oracle-java6-installer
 
 Execute `java -version` to make sure the version is 1.6.xx.
 
+Alternatively you can also use OpenJDK.
+
+```
+sudo apt-get install openjdk-7-jdk
+```
+
 # Tomcat
 
 Just download and unzip. Don't use `apt-get` for this.

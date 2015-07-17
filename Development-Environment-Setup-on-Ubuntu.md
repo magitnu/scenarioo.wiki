@@ -76,10 +76,12 @@ For running Scenarioo you need to speicify the folder where Scenarioo should sto
 
 If you want to use the same tools that the Scenarioo core developers use, install these:
 
-* Eclipse Luna
-  * Add the Gradle plugin (http://dist.springsource.com/release/TOOLS/gradle, only select Gradle IDE). See [here](http://marketplace.eclipse.org/content/gradle-integration-eclipse-44#.VHuc2zGG88q) for Eclipse Luna.
-  * Import the project using `File` -> `Import...` -> `Gradle` -> `Gradle Project`. Browse to the location where you checked out the Scenarioo repository. Click `Build Model`. Then select all projects except `scenarioo-client` and import them.
-* WebStorm 9
+* Variant 1: IntelliJ 14 or newer
+* Variant 2: Eclipse + WebStorm
+  * Eclipse Luna
+    * Add the Gradle plugin (http://dist.springsource.com/release/TOOLS/gradle, only select Gradle IDE). See [here](http://marketplace.eclipse.org/content/gradle-integration-eclipse-44#.VHuc2zGG88q) for Eclipse Luna.
+    * Import the project using `File` -> `Import...` -> `Gradle` -> `Gradle Project`. Browse to the location where you checked out the Scenarioo repository. Click `Build Model`. Then select all projects except `scenarioo-client` and import them.
+  * WebStorm 9
 * Firefox and Google Chrome
 
 # Build Scenarioo Viewer Web App

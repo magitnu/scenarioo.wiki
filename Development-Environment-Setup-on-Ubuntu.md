@@ -1,7 +1,7 @@
 # Git
 
 ```
-sudo npm install git
+sudo apt-get install git
 ```
 
 # NPM

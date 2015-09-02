@@ -24,7 +24,7 @@ For this to work, you need to define an API key in your `config.xml` file. This 
 Use e.g. `curl` to add a documentation build to Scenarioo. Here's an example:
 
 ```
-curl -v -F"file=@build-for-post.zip" http://localhost:8080/scenarioo/rest/builds?apiKey=af98dfdaf4061a70247af775cdff3e72
+curl -v -F"file=@build-to-post.zip" http://localhost:8080/scenarioo/rest/builds?apiKey=af98dfdaf4061a70247af775cdff3e72
 
 ```
 

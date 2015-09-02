@@ -18,14 +18,14 @@ This process describes how you clean update all your sources and build everythin
      ```
      cd scenarioo-java
      git pull
-     gradle clean build test install
+     ./gradlew clean build test install
      ```
 
 2. build the server
     ```
     cd ~/scenarioo
     git pull
-    gradle clean build test
+    ./gradlew clean build test
     ```
 
 3. Refresh and build in your IDE (Eclispe or IntelliJ)

@@ -77,9 +77,10 @@ Now have fun improving and extending Scenarioo, we are awaiting for your first p
 # Build WAR File for Server Deployement
 
 The following command creates a war file which contains the server and the client code.  
-  ```
-  gradlew war
-  ```
+
+```
+./gradlew war
+```
 
 
 

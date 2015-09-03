@@ -1,3 +1,7 @@
+# Basic Architecture
+
+![Scenarioo Architecture](https://cloud.githubusercontent.com/assets/3780183/9653298/d03ba2dc-5222-11e5-80a4-9a58a6ccd004.png)
+
 # The Scenarioo Domain Model
 
 The following model shows the most basic structure of the Scenarioo documentation model.

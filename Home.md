@@ -10,7 +10,9 @@ For a more detailed introduction, visit our web page under http://www.scenarioo.
 
 # What does Scenarioo consist of?
 
-These are the parts of which Scenarioo is made of.
+These are the parts of which Scenarioo is made of:
+
+![Scenarioo Architecture](https://cloud.githubusercontent.com/assets/3780183/9653298/d03ba2dc-5222-11e5-80a4-9a58a6ccd004.png)
 
 1. **Scenarioo Documentation Format**: A file format and folder structure for storing the automatic documentation of your user scenarios out of UI tests. As a user of Scenarioo you do not need to know much about this exact format, because you probably just want to use one of the existing writer libraries to write this format. If you want to know more details about the format, have a look at the [Scenarioo-Writer-Documentation-Format](wiki/Scenarioo-Writer-Documentation-Format).
 

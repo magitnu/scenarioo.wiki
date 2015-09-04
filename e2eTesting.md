@@ -51,7 +51,7 @@ Open a 2nd console and run the tests:
 If you do not want to generate a scenarioo docu from the tests, run this:
 
    ```
-   gulp test-e2e-scenarioo --> Currently not working
+   gulp test-e2e-scenarioo
    ```
 
 Gulp runs the e2e tests according to the config file `protractor-e2e.conf.js` (no Scenarioo documentation) or `protractor-e2e-scenarioo.conf.js` (with Scenarioo documentation).

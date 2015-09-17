@@ -1,35 +1,40 @@
 Documentation can be published in two ways.
 
-## Copy into documentation directory
+## A) Copy into documentation directory
 
 Copy the data into the directory that is configured in `testDocumentationDirPath` in the `config.xml` file of your Scenarioo installation. Then call the `.../scenarioo/rest/builds/updateAndImport` endpoint to import the newly added build(s).
 
 **Up to Version 2.0.1 of Scenarioo, this is the only possible way to publish data.**
 
-## HTTP POST request
+## B) HTTP POST request
 
-In future versions of Scenarioo **(probably starting from 2.1.0)** we will also allow adding new documentation data using a HTTP POST request.
+In future versions of Scenarioo **(probably starting from 2.1.0)** we will also allow adding new documentation data using a HTTP POST request. This is only possible as an authenticated user that has the role `scenarioo-post-build`.
 
-For this to work, you need to define an API key in your `config.xml` file. This prevents people that do not have permission from adding documentation data. The API key has to be at least 30 characters long. Here's the relevant part from `config.xml`:
+> We strongly recommend to use HTTPS for this in order to safely transmit the authentication information.
+
+### Configure a user
+
+Add a user to `tomcat-users.xml`. Assign it the role `scenarioo-post-build` and choose a strong password. Here's an example:
 
 ```
-</configuration>
-  ...
-  <secretConfig>
-    <apiKey>af98dfdaf4061a70247af775cdff3e72</apiKey>
-  </secretConfig>
-</configuration>
+<?xml version="1.0" encoding="UTF-8"?>
+<tomcat-users>
+    <role rolename="scenarioo-post-build"/>
+    <user username="scenarioo-build-adder" password="defineYourOwnPasswordHere" roles="scenarioo-post-build"/>
+</tomcat-users>
 ```
+
+### Usage
 
 Use e.g. `curl` to add a documentation build to Scenarioo. Here's an example:
 
 ```
-curl -F"file=@build-to-post.zip" http://localhost:8080/scenarioo/rest/builds?apiKey=af98dfdaf4061a70247af775cdff3e72
-
+curl --user scenarioo-build-adder:defineYourOwnPasswordHere -F"file=@build-to-post.zip" http://localhost:8080/scenarioo/rest/builds
 ```
 
 Please make sure you obey the following rules:
 
+* If you do not convey the authorization headers you will receive a `HTTP/1.1 401 Unauthorized` response.
 * The ZIP file must contain exactly one branch directory with a `branch.xml` file. The `branch.xml` file is only used if the branch did not exist yet in the documentation directory.
 * The branch directory must contain exactly one build directory.
 * The POST-Request must have the Content-Type `multipart/form-data`. If you use the above `curl` command, this works out of the box.

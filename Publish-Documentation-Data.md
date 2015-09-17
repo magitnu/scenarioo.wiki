@@ -38,3 +38,5 @@ Please make sure you obey the following rules:
 * The branch directory must contain exactly one build directory.
 * The POST-Request must have the Content-Type `multipart/form-data`. If you use the above `curl` command, this works out of the box.
 * The Multipart content must contain exactly one part that is of type `application/octet-stream`. This is the ZIP file. If you use the above `curl` command, this works out of the box.
+
+There's no need to increase the POST request file size limit in Tomcat (parameter `maxPostSize`), as this limit does not apply to the content-type `multipart/form-data` that we use (see here: http://stackoverflow.com/questions/14075287/does-maxpostsize-apply-to-multipart-form-data-file-uploads).

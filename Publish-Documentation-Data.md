@@ -34,7 +34,6 @@ curl --user scenarioo-build-adder:defineYourOwnPasswordHere -F"file=@build-to-po
 
 Please make sure you obey the following rules:
 
-* If you do not convey the authorization headers you will receive a `HTTP/1.1 401 Unauthorized` response.
 * The ZIP file must contain exactly one branch directory with a `branch.xml` file. The `branch.xml` file is only used if the branch did not exist yet in the documentation directory.
 * The branch directory must contain exactly one build directory.
 * The POST-Request must have the Content-Type `multipart/form-data`. If you use the above `curl` command, this works out of the box.

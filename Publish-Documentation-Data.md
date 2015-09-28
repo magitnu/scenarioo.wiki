@@ -2,7 +2,10 @@ Documentation can be published in two ways.
 
 ## A) Copy into documentation directory
 
-Copy the data into the directory that is configured in `testDocumentationDirPath` in the `config.xml` file of your Scenarioo installation. Then call the `.../scenarioo/rest/builds/updateAndImport` endpoint to import the newly added build(s).
+1. Generate or copy the data into the directory that is configured in `testDocumentationDirPath` in the `config.xml` file of your Scenarioo installation.
+In case you are generating your documentations directly into this directory you should write the build.xml as a last file, to ensure that a build does not get imported before it has completely been written.
+
+2. To import newly added builds call the `<your-scenarioo-url>/rest/builds/updateAndImport` REST endpoint to import the newly added build(s).
 
 **Up to Version 2.0.1 of Scenarioo, this is the only possible way to publish data.**
 

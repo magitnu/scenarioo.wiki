@@ -34,12 +34,12 @@ Demo is available at http://54.88.202.24/scenarioo-<your-branch-name-here>
 ## Restart tomcat manually
 
 1. SSH to the demo server:
-> ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24
+> ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24  
 (you need the key for that!)
 
 2. Stop and start tomcat:
-> sudo service tomcat7 stop
-> sudo service tomcat7 start
+> sudo service tomcat7 stop  
+> sudo service tomcat7 start  
 
 ## Automatic Restart of Tomcat
 

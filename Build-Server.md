@@ -29,13 +29,14 @@ There are a number of aliases defined in the .bash_aliases file of the ubuntu us
 
 # Demo Server
 
-Demo is available at http://54.88.202.24/scenarioo-<your-branch-name-here>
+Demo is available at http://54.88.202.24/scenarioo-&lt;your-branch-name-here&gt;
 
 ## Restart tomcat manually
 
 1. SSH to the demo server:
 > ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24  
-(you need the key for that!)
+
+(you need the key for that! ask one of the Leads if you need it)
 
 2. Stop and start tomcat:
 > sudo service tomcat7 stop  

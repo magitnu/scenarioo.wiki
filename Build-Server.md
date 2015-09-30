@@ -11,13 +11,13 @@ Development for future release: http://54.88.202.24/scenarioo-develop
 # Add a new branch to be built and deployed
 
 * Click "New Item" in the Jenkins menu
-* Set the name of the new build job to "scenarioo-<my-branch-name>"
+* Set the name of the new build job to "scenarioo-{my-branch-name}"
 * Select "Copy existing Item" and enter "scenarioo-master" as the base item.
 * Click "Ok"
 * Set the correct branch next to "Branches to build"
-* In the post-build task where the "deploy-demo-and-run-e2e-tests" task is called, set "BRANCH=<my-branch-name>".
+* In the post-build task where the "deploy-demo-and-run-e2e-tests" task is called, set "BRANCH={my-branch-name}".
 
-It's important that you use exactly the same <my-branch-name> values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch. Only use alphanumeric characters and the dash in <my-branch-name>. Otherwise you may run into problems.
+It's important that you use exactly the same {my-branch-name} values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch. Only use alphanumeric characters and the dash in {my-branch-name}. Otherwise you may run into problems.
 
 # Maintenance of the build server
 
@@ -29,13 +29,12 @@ There are a number of aliases defined in the .bash_aliases file of the ubuntu us
 
 # Demo Server
 
-Demo is available at http://54.88.202.24/scenarioo-&lt;your-branch-name-here&gt;
+Demo is available at http://54.88.202.24/scenarioo-{your-branch-name-here}
 
 ## Restart tomcat manually
 
 1. SSH to the demo server:
 > ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24  
-
 (you need the key for that! ask one of the Leads if you need it)
 
 2. Stop and start tomcat:

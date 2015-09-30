@@ -11,19 +11,19 @@ In case you are generating your documentations directly into this directory you 
 
 ## B) HTTP POST request
 
-In future versions of Scenarioo **(probably starting from 2.1.0)** we will also allow adding new documentation data using a HTTP POST request. This is only possible as an authenticated user that has the role `scenarioo-post-build`.
+In future versions of Scenarioo **(probably starting from 2.1.0)** we will also allow adding new documentation data using a HTTP POST request. This is only possible as an authenticated user that has the role `scenarioo-build-publisher`.
 
 > We strongly recommend to use HTTPS for this in order to safely transmit the authentication information.
 
 ### Configure a user
 
-Add a user to `tomcat-users.xml`. Assign it the role `scenarioo-post-build` and choose a strong password. Here's an example:
+Add a user to `tomcat-users.xml`. Assign it the role `scenarioo-build-publisher` and choose a strong password. Here's an example:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <tomcat-users>
-    <role rolename="scenarioo-post-build"/>
-    <user username="scenarioo-build-adder" password="defineYourOwnPasswordHere" roles="scenarioo-post-build"/>
+    <role rolename="scenarioo-build-publisher"/>
+    <user username="john" password="defineYourOwnPasswordHere" roles="scenarioo-build-publisher"/>
 </tomcat-users>
 ```
 
@@ -32,7 +32,7 @@ Add a user to `tomcat-users.xml`. Assign it the role `scenarioo-post-build` and 
 Use e.g. `curl` to add a documentation build to Scenarioo. Here's an example:
 
 ```
-curl --user scenarioo-build-adder:defineYourOwnPasswordHere -F"file=@build-to-post.zip" http://localhost:8080/scenarioo/rest/builds
+curl --user john:defineYourOwnPasswordHere -F"file=@build-to-post.zip" http://localhost:8080/scenarioo/rest/builds
 ```
 
 Please make sure you obey the following rules:

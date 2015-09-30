@@ -27,7 +27,23 @@ The server is maintained by adiherzog and forkch. Contact them if you need a Jen
 
 There are a number of aliases defined in the .bash_aliases file of the ubuntu user. They all start with `sc-` and lead to the Tomcat, Jenkins and the Scenarioo data directories.
 
-# Periodic restart of Tomcat
+# Demo Server
+
+Demo is available at http://54.88.202.24/scenarioo-<your-branch-name-here>
+
+## Restart tomcat manually
+
+1. SSH to the demo server:
+> ssh -i .ssh/Scenarioo-Keypair.pem ubuntu@54.88.202.24
+(you need the key for that!)
+
+2. Stop and start tomcat:
+> sudo service tomcat7 stop
+> sudo service tomcat7 start
+
+## Automatic Restart of Tomcat
+
+this information is probably outdated, it seems that the restart does not realy work anymore ...
 
 Tomcat is regularly restarted at 6 o'clock in the morning via a cronjob.
 

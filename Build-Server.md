@@ -53,11 +53,11 @@ Two cronjobs are defined:
 Too see all defined cronjobs:
 > sudo crontab -l
 
-'''
+```
 0 6 * * * service tomcat7 restart
 
 */15 * * * * /root/restart_tomcat_if_smoketest_failed 
-'''
+```
 
 # Setup of e2e tests on build server
 

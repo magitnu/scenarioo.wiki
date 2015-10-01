@@ -43,11 +43,21 @@ Demo is available at http://54.88.202.24/scenarioo-{your-branch-name-here}
 
 ## Automatic Restart of Tomcat
 
-this information is probably outdated, it seems that the restart does not realy work anymore ...
+Jenkins build 'smoketest' checks every 5 minutes if the demo (on master and develop) is currently available.
+(ATTENTION! this job is currently disabled and we should reactivate it and introduce an email on failure to lead devs)
 
-Tomcat is regularly restarted at 6 o'clock in the morning via a cronjob.
+Two cronjobs are defined:
+1. 6 o clock in the morning: restart tomcat
+2. every 15 minutes: restart tomcat if special jenkins job 'smoketest' failed (REMARK: might be not optimal, because the smoketest might fail because of parallel running deployment?)
 
-Since tomcat sometimes hangs / crashes a smoketest jenkins job is setup which checks all 5 minutes the general availability of the demo site (develop and master). Another cronjob checks every 15 minutes if this smoketest failed and restarts tomcat accordingly.
+Too see all defined cronjobs:
+> sudo crontab -l
+
+'''
+0 6 * * * service tomcat7 restart
+
+*/15 * * * * /root/restart_tomcat_if_smoketest_failed 
+'''
 
 # Setup of e2e tests on build server
 

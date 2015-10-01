@@ -47,7 +47,9 @@ Jenkins build 'smoketest' checks every 5 minutes if the demo (on master and deve
 (ATTENTION! this job is currently disabled and we should reactivate it and introduce an email on failure to lead devs)
 
 Two cronjobs are defined:
+
 1. 6 o clock in the morning: restart tomcat
+
 2. every 15 minutes: restart tomcat if special jenkins job 'smoketest' failed (REMARK: might be not optimal, because the smoketest might fail because of parallel running deployment?)
 
 Too see all defined cronjobs:

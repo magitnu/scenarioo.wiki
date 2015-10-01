@@ -51,9 +51,11 @@ Two cronjobs are defined:
 2. every 15 minutes: restart tomcat if special jenkins job 'smoketest' failed (REMARK: might be not optimal, because the smoketest might fail because of parallel running deployment?)
 
 Too see all defined cronjobs:
-> sudo crontab -l
+
 
 ```
+> sudo crontab -l
+
 0 6 * * * service tomcat7 restart
 
 */15 * * * * /root/restart_tomcat_if_smoketest_failed 

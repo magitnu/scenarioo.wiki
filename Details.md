@@ -1,3 +1,5 @@
+## Details - Additional Documentation Information
+
 Details are a generic data structure used for storing additional (application specific) information inside the Scenarioo documentation.
 
 This `details` are simple maps of key-value-pairs. Each `entry` in such a details map has a `key` and a `value`. 
@@ -19,9 +21,9 @@ The Scenarioo Object Repository will index all your objects of type `ObjectDescr
 
 See more information about how to configure such a "Custom Object Tab": [here](Configuration#custom-object-tabs).
 
-## Details Data Structure Examples
+### Details Data Structure Examples
 
-### Example 1 - Simple String Entries
+#### Example 1 - Simple String Entries
 
 For adding some simple information, you could simply provide entries with string data as values:
 
@@ -36,7 +38,7 @@ For adding some simple information, you could simply provide entries with string
         </entry>
     </details>
 
-## Example 2 - ObjectList with ObjectDescriptions
+#### Example 2 - ObjectList with ObjectDescriptions
 
 You could e.g. add a list of all service calls (as object descriptions) that occur on a step:
 
@@ -76,11 +78,8 @@ You could e.g. add a list of all service calls (as object descriptions) that occ
         </entry>
     </details>
 
-## Custom Object Tabs - Make your Objects searchable
+### Custom Object Tabs - Make your Objects searchable
 
 Thanks to the object repository you can then configure an additonal "custom object tab" to appear on the start page of the Scenarioo Viewer web app to make all objects of type "serviceCall" searchable in an additional tab on the Scenarioo Viewer start page. 
 
 See [Configuration of Custom Object Tabs](Configuration#custom-object-tabs) for how to configure such additional tabs.
-
-
-

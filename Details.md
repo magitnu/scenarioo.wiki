@@ -76,6 +76,11 @@ You could e.g. add a list of all service calls (as object descriptions) that occ
         </entry>
     </details>
 
+## Custom Object Tabs - Make your Objects searchable
+
 Thanks to the object repository you can then configure an additonal "custom object tab" to appear on the start page of the Scenarioo Viewer web app to make all objects of type "serviceCall" searchable in an additional tab on the Scenarioo Viewer start page. 
+
+See [Configuration of Custom Object Tabs](Configuration#custom-object-tabs) for how to configure such additional tabs.
+
 
 

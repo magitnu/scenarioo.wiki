@@ -9,7 +9,7 @@ Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` re
     * for productive releases from master branch: do not use the `SNAPSHOT` tag in version number (this should already be done if you're on the master branch, otherwise remove and commit it)
     * if not on master branch: Bump version in `build.gradle` to next patch release and add `SNAPSHOT` tag (used to mark that this API release is not a final version when published to the maven repository)
 5. commit your changes (the new version number)
-5. run `gradle clean build publish`
+5. run `./gradlew clean build publish`
 6. `cd ../mvn-repo`
 7. Commit and push new files and directories to repository with the the following commit message format    
     new scenarioo-java version x.y.z

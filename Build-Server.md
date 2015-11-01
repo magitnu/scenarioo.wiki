@@ -12,7 +12,7 @@ Development for future release: http://54.88.202.24/scenarioo-develop
 
 * Click "New Item" in the Jenkins menu
 * Set the name of the new build job to "scenarioo-{my-branch-name}"
-* Select "Copy existing Item" and enter "scenarioo-master" as the base item.
+* Select "Copy existing Item" and enter "scenarioo-develop" or "scenarioo-master" (depending on from where you branched) as the base item.
 * Click "Ok"
 * Set the correct branch next to "Branches to build"
 * In the post-build task where the "deploy-demo-and-run-e2e-tests" task is called, set "BRANCH={my-branch-name}".

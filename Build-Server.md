@@ -19,6 +19,8 @@ Development for future release: http://54.88.202.24/scenarioo-develop
 
 It's important that you use exactly the same {my-branch-name} values for both occurrences. It does not have to be the exact git branch name, but it should identify the branch. Only use alphanumeric characters and the dash in {my-branch-name}. Otherwise you may run into problems.
 
+We use nginx as a reverse proxy. Therefore you also have to add a configuration for the new Scenarioo instance URL in `/etc/nginx/sites-available/default`. Otherwise the demo is not reachable.
+
 # Maintenance of the build server
 
 The server is maintained by adiherzog and forkch. Contact them if you need a Jenkins account.

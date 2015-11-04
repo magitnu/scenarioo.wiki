@@ -67,7 +67,7 @@ This process describes how you clean update all your sources and build everythin
       or use following command to run them everytime a file changes:
       `gulp test-watch`
       for running javascript tests from inside WebStorm see also [Webstorm](./Development-Environment#webstorm)
-  * run all E2E tests: see [E2E Tests](e2eTests)
+  * run all E2E tests (=web tests): see [E2E Testing](e2eTesting)
 
 **Well done, now you're ready to code!**
 

@@ -20,11 +20,11 @@ For more infos on Protractor see [Protractor API documentation](http://angular.g
  * Have the chrome webdriver installed (make sure your chromebrowser is up-to-date, > v30.x)
  
   ```
-  ./node_modules/gulp-protractor/node_modules/protractor/bin/webdriver-manager update --chrome
+  ./node_modules/protractor/bin/webdriver-manager update --chrome
   ```
   On Windows:
   ```
-  node ./node_modules/gulp-protractor/node_modules/protractor/bin/webdriver-manager update
+  node ./node_modules/protractor/bin/webdriver-manager update
   ```
 
 

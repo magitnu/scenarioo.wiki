@@ -3,7 +3,6 @@
 * **[Official Stable WAR Releases](https://github.com/scenarioo/scenarioo/releases)**
 
 * **[Demonstration of Latest Official Release](http://demo.scenarioo.org)**  
-**NOTICE**: currently this demo is running on a special port that is blocked by some firewalls, we apologize and will change this soon.
 
 * **[Unstable Latest Development Release](http://54.88.202.24:8081/job/scenarioo-develop/lastSuccessfulBuild/artifact/scenarioo-server/build/libs/)**: Use this WAR release for testing new features of latest and greatest major development branch.
 

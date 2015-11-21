@@ -1,5 +1,9 @@
 We use git flow (see [branching strategy](Branching-strategy)). Therefore the procedure is:
 
+### Increase internal format version
+
+Set `org.scenarioo.business.aggregator.ServerVersion.DERIVED_FILE_FORMAT_VERSION` to a new version, usually the same as the Scenarioo version that you are going to release. If you are a 100% sure that the internal format did not change since the last release, you can keep the version from the previous release.
+
 ### Prepare release notes
 
 * Create the release notes using GitHubs infrastructure: https://github.com/scenarioo/scenarioo/releases. Make sure you safe them as a draft and do not publish them yet.

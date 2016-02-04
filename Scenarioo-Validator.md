@@ -1,7 +1,7 @@
 The Scenarioo Validator is a command line tool that validates produced scenarioo documentation folders and files.
 It is helpful when developing writer libraries (scenarioo-cs, scenarioo-js) in order to assure that the produced output can be successfully imported by the scenarioo application.
 
-# Use
+# Usage
 
 After you checked out the scenarioo source-code, you can run the following command in order to build the validator tool:
 
@@ -16,3 +16,12 @@ On UNIX systems run
 On Windows run the .bat file
 
 `$ ./scenarioo-validator/build/install/scenarioo-validator/bin/scenarioo-validator.bat <PATH_TO_YOUR_DOCU_DIRECTORY>`
+
+## Options
+
+```
+ scenarioo-validator [-c] <pathToDirectory>
+ -c,--clean-derived   If set, derived files will be deleted before
+                      validation
+
+```

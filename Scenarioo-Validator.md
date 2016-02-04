@@ -23,5 +23,10 @@ On Windows run the .bat file
  scenarioo-validator [-c] <pathToDirectory>
  -c,--clean-derived   If set, derived files will be deleted before
                       validation
-
 ```
+
+## Implementation Details
+
+The tool uses already existing functionality from scenarioo-server. It validates the given directory by importing it with *org.scenarioo.business.builds.ScenarioDocuBuildsManager* and *org.scenarioo.business.builds.BuildImporter*.
+
+See *org.scenarioo.validator.ScenariooValidator* for a starting point.

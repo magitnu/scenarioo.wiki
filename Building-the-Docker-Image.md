@@ -6,7 +6,8 @@ Creating a Docker image means to create a ready-to-run-artifact. This contains s
 3. Asure that the Dockerfile and the scenarioo.war are located in the same directory. The names of the file have to be exactly as described.
 4. Open a bash and navigate to the directory, which contains the files (`cd ./?/?`)
 5. Now run the following command:  
-`sudo docker build -t scenarioo/webapp:2.0.1 .`  
+`sudo docker build -t scenarioo/webapp:x.x.x .`
+where x.x.x stands for the Scenarioo version.  
 build is the docker command and the -t options allows to tag/name the created image (repository/artifact:tag). For more options view the docs.
 6. Use `sudo docker images` to verify the existens of the created image
 7. Now your are ready to run (see ["Run Scenarioo"](/scenarioo/scenarioo/wiki/Webclient-as-Docker-Image)) or push (see "Push image to Dockerhub") your image.

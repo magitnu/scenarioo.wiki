@@ -25,6 +25,10 @@ Set `org.scenarioo.business.aggregator.ServerVersion.DERIVED_FILE_FORMAT_VERSION
 * Make sure the master branch builds on the build server. As the build uses the git tag as a version number,
  it's important to distribute a build artifact that was build after the tag was pushed!
 
+### Create and push Docker image
+
+* Create a new Docker image for this release according to [this manual](Building-the-Docker-Image)
+
 ### Finish release notes and create links
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").
 * Publish the release notes.

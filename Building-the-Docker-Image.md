@@ -6,8 +6,8 @@ Creating a Docker image means to create a ready-to-run-artifact. This contains s
 3. Asure that the Dockerfile and the scenarioo.war are located in the same directory. The names of the file have to be exactly as described.
 4. Open a bash and navigate to the directory, which contains the files (`cd ./?/?`)
 5. Now run the following command:  
-`sudo docker build -t scenarioo/webapp:x.x.x .`
-where x.x.x stands for the Scenarioo version.  
+`sudo docker build -t scenarioo/webapp:x.y.z .`
+where `x.y.z` stands for the Scenarioo version.  
 build is the docker command and the -t options allows to tag/name the created image (repository/artifact:tag). For more options view the docs.
 6. Use `sudo docker images` to verify the existens of the created image
 7. Now your are ready to run (see ["Run Scenarioo"](Scenarioo-Viewer-Docker-Image)) or push (see "Push image to Dockerhub") your image.
@@ -18,7 +18,7 @@ To make an image public available it is necessary to push it to the Dockerhub. A
 1. Open a bash an check that the docker image is listed on the working machine:  
 `sudo docker images`
 2. Run `sudo docker login` for authentication. You will be asked for the username (scenarioo) and the password.
-3. Run the command: `sudo docker push scenarioo/webapp:2.0.1`
+3. Run the command: `sudo docker push scenarioo/webapp:x.y.z` where `x.y.z` stands for the Scenarioo version.
 4. Check [Dockerhub](https://hub.docker.com/u/scenarioo/) to verify the image.
 
 Check the docs for furthermore actions like deleting, tagging and other commands on images.

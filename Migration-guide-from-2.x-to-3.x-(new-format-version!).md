@@ -16,5 +16,5 @@
  * Set the value to the path that was previously defined in the config file as `testDocumentationDirPath`.
 * If it is not defined in the servlet context, then you have two options now to set it:
  * Define it in the servlet context as described above or
- * define an environment variable called `SCENARIOO_DATA_DIR` and set the value there.
+ * define an environment variable called `SCENARIOO_DATA` and set the value there.
  * See also [[here|How-Scenarioo-knows-where-to-find-the-data-(new-format-version!)]] for the full list of rules about the data directory.

@@ -5,6 +5,6 @@ This page describes the rules of how Scenarioo determines in which directory it 
 Scenarioo searches for the data directory in the following order:
 
 * It checks, if there is a Tomcat servlet context parameter called `scenariooDataDirectory`.
-* Then it checks, if there is an environment variable called `SCENARIOO_DATA_DIR`.
+* Then it checks, if there is an environment variable called `SCENARIOO_DATA`.
 * Otherwise it assumes that the data must lie in the default directory `.scenarioo` which is located in the home directory of the user, that is running the Tomcat server (e.g.: `/home/scenarioo/.scenarioo`).
 

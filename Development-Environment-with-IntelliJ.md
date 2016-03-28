@@ -27,11 +27,19 @@ Contact the core development team if you want to use the same virtual machine to
      ```
      see also here: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
- * In case you are a GIT newbie, please refer to the very good (and free) book at http://git-scm.com/book to get started
- * For working with github, github desktop might be helpful: https://desktop.github.com/
+ * In case you are a GIT newbie, please refer to the very good (and free) book at:
+   http://git-scm.com/book to get started
+
  * For most things you will work with the IntelliJ GIT client or use the GIT command line
- * Please refer to [branching strategy](Branching-strategy) about how we use branches and create releases
- * (optional) some useful git settings for bash, see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh (make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
+
+ * (optional) For working with github, github desktop might be helpful: https://desktop.github.com/
+
+ * Please refer to our [branching strategy](Branching-strategy) about how we use branches and create releases.
+
+ * (optional) some useful git settings for git bash (unsure whether this works for all platforms ...):
+   see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh 
+   (make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
+
  * (optional) you can use whatever other GIT tools you need
     * (optional) on the linux developer VM we had once following recommended tools installed:
        * gitk : Very rich functionality

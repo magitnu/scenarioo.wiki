@@ -6,4 +6,4 @@ This page describes the setup of the development environment to develop the Scen
 
 **3. Setup Eclipse and Webstorms to develop** (old, currently used setup on the virtual Machine): the old setup, that still most developers use, is described here: [Development Environment with Eclipse and WebStorm](Development-Environment-with-Eclipse-And-WebStorm)
 
-**4. Setup on Ubuntu:** (with WebStorm and Eclipse) There are some more specific setup instructions on how to setup more or less the same setup that we currently have in our virtual machine, you can find this setup here [Development Environment on Ubuntu](Development-Environment-on-Ubuntu).
+**4. Setup on Ubuntu:** (with WebStorm and Eclipse) There are some more specific setup instructions on how to setup more or less the same setup that we currently have in our virtual machine, you can find this setup here [Development Environment Setup on Ubuntu](Development-Environment-Setup-on-Ubuntu).

@@ -1,8 +1,5 @@
-Currently we try to migrate to a new developer setup using IntelliJ Ultimate.
-
+**Currently we try to migrate to a new developer setup using IntelliJ Ultimate.**
 **The described setup here is still experimental and use at your own risk!**
-
-# Setting up your own development environment with IntelliJ
 
 The following page describes how to setup a simple development environment to develop for the open source project Scenarioo in the area of the Scenarioo Viewer WebApp (including AngularJS frontend and Java REST backend) as well as the Java Writer library for writing content. 
 

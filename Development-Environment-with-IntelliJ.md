@@ -20,7 +20,7 @@ Contact the core development team if you want to use the same virtual machine to
  * Install GIT
  * Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows (make sure to configure GIT accordingly, if not yet!). 
  * **Make sure that you personalize your GIT by setting your username and email for commits (!! important !!)**:
-     '''
+     ```
       $ git config --global user.name "John Doe"
       $ git config --global user.email johndoe@example.com
      ```

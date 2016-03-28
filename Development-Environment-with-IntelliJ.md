@@ -19,10 +19,15 @@ Contact the core development team if you want to use the same virtual machine to
 
  * Install GIT
  * Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows (make sure to configure GIT accordingly, if not yet!). 
- * **Make sure that you personalize your GIT by setting your username and email for commits**, as described here:
+ * **Make sure that you personalize your GIT by setting your username and email for commits (!! important !!)**:
+     '''
+      $ git config --global user.name "John Doe"
+      $ git config --global user.email johndoe@example.com
+     ```
+     see also here: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
  * In case you are a GIT newbie, please refer to the very good (and free) book at http://git-scm.com/book to get started
  * For working with github, github desktop might be helpful: https://desktop.github.com/
- * For most things you will work with the IntelliJ GIT client or use the command line
+ * For most things you will work with the IntelliJ GIT client or use the GIT command line
  * Please refer to [branching strategy](Branching-strategy) about how we use branches and create releases
  * (optional) some useful git settings for bash, see https://github.com/forkch/dotfiles/blob/develop/git-settings.sh (make sure to download the files 'git-prompt.sh' and 'git-completion.sh' as well)
  * (optional) you can use whatever other GIT tools you need
@@ -53,11 +58,11 @@ But this two repositories should be sufficient for most usual developers.
 
 ## Setup intelliJ
 
- * Install IntelliJ Ultimate
+ * Install IntelliJ IDEA Ultimate: newest version, and either use one of our scenarioo open source licenses or even better get yourself a commercial personal license (especially if you also need it for commercial work!).
  * Install following plugins: nodejs, markdown plugins, gradle, ... (this is not yet well defined)
- * Import the projects:
-    * scenarioo-java: Import as a Gradle project and use the gradle wrapper (default settings)
-    * scenarioo: Import as a Gradle project and use the gradle wrapper (default settings)
+ * Import the projects by using "New project from existing sources":
+    * scenarioo-java: Import "from external model: Gradle" and use the gradle wrapper (default settings)
+    * scenarioo: Import "From external model: Gradle" and use the gradle wrapper (default settings)
 
 ## Open points from old setup to be integrated in this development setup instructions above
 

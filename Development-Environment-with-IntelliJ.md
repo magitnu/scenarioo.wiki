@@ -44,12 +44,12 @@ _Use the latest versions of nodejs / npm / bower and you should be fine. If you 
 
 You need to clone at least the following repositories:
 
-https://github.com/scenarioo/scenarioo
-https://github.com/scenarioo/scenarioo-java
+ * https://github.com/scenarioo/scenarioo
+ * https://github.com/scenarioo/scenarioo-java
 
 There are more interesting repositories with more examples and other writer libraries available under https://github.com/scenarioo
 
-But this is sufficient for most usual developers.
+But this two repositories should be sufficient for most usual developers.
 
 ## Setup intelliJ
 

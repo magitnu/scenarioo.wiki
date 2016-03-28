@@ -20,11 +20,13 @@ Contact the core development team if you want to use the same virtual machine to
  * Install GIT
  * Keep in mind to **always commit with Unix style line endings**, also if you are working on Windows (make sure to configure GIT accordingly, if not yet!). 
  * **Make sure that you personalize your GIT by setting your username and email for commits (!! important !!)**:
+
      ```
       $ git config --global user.name "John Doe"
       $ git config --global user.email johndoe@example.com
      ```
      see also here: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+
  * In case you are a GIT newbie, please refer to the very good (and free) book at http://git-scm.com/book to get started
  * For working with github, github desktop might be helpful: https://desktop.github.com/
  * For most things you will work with the IntelliJ GIT client or use the GIT command line

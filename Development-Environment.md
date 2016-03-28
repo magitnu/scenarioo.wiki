@@ -1,29 +1,9 @@
-This page describes the setup of the development environment.
+This page describes the setup of the development environment to develop the Scenarioo Viewer Webapplication and the Java and Javascript Writer Libraries. You have currently the following possible options to choose from:
 
-# Setting up your own development environment
+**1. Use the Virtual Machine:** (with WebStorm and Eclipse) Contact the core development team if you want to use the same virtual machine to start more quickly. This virtual machine should contain all tools that we currently use, and using it is described here: [see here](Scenarioo-development-virtual-machine)
 
-Some of the core developers use a virtual machine with all the required tools for Scenarioo development.
-Contact the core development team if you want to use the same virtual machine to start more quickly.
+**2. Setup IntelliJ to develop** (experimental, recommended in future, not yet included in Virtual Machine): best for fast developing all javascript and java parts of Scenarioo in one place, see setup instructions here: [Scenarioo Development Environment with IntelliJ](Scenarioo-development-environment-IntelliJ)
 
-As this is an open source project, we would like to encourage contributions from any willing developer. Therefore the following chapter tells you exactly what you need to get started with working on Scenarioo.
+**3. Setup Eclipse and Webstorms to develop** (old, currently used setup on the virtual Machine): the old setup, that still most developers use, is described here: TODO
 
-> More specific setup instructions for Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
-
-> Develop using the scenarioo virtual machine [see here](Scenarioo-development-virtual-machine)
-
-## Integrated development environment (new, experimental ...)
-
-For frontend as well as for server or java library development we recommend following development environment based on IntelliJ. With IntelliJ Ultimate you can use a great development environment to develop your HTML/JS-frontend part and the java backend part in one place.
-
-This setup will be our recommended setup to use in the future. for now you can still use the old setup, that is described here: 
-
-
-
-... TODO ...
-
-
-
-## Developer Guide
-
-How to build, test, start, configure and browse the Scenarioo Viewer Web app locally, please refer to the [Developer Guide](Developer Guide)
-
+**4. Setup on Ubuntu:** (with WebStorm and Eclipse) There are some more specific setup instructions on how to setup more or less the same setup that we currently have in our virtual machine, you can find this setup here [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).

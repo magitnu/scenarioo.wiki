@@ -1,8 +1,19 @@
-Currently we try to migrate to a new developer setup using IntelliJ Ultimate, as described here:
+Currently we try to migrate to a new developer setup using IntelliJ Ultimate.
 
+This page contains the old setup instructions, for those still working with the old setup, until the new setup is more stable.
 
-This page contains the old development environment setup instructions (until the new setup is tested and accepted).
+This page describes the setup of the development environment.
 
+# Setting up your own development environment
+
+Some of the core developers use a virtual machine with all the required tools for Scenarioo development.
+Contact the core development team if you want to use the same virtual machine to start more quickly.
+
+As this is an open source project, we would like to encourage contributions from any willing developer. Therefore this chapter tells you exactly what you need to get started with working on Scenarioo.
+
+> More specific setup instructions for Ubuntu see [Development Environment Setup on Ubuntu](Development Environment Setup on Ubuntu).
+
+> Develop using the scenarioo virtual machine [see here](Development-Environment-with-VM)
 
 ## General
 
@@ -20,21 +31,19 @@ Official Download: http://nodejs.org/download (Windows, Mac, Linux Source)
 Install gulp, bower, PhantomJS globally:
 `npm install -g gulp bower phantomjs`
 
-_Use the latest versions of nodejs / npm / bower and you should be fine. If you discover that something does not work with the latest version and you have to fix it, please inform the community about it so that they have a chance to upgrade their tools.
+_Use the latest versions of nodejs / npm / bower and you should be fine. If you discover that something does not work with the latest version and you have to fix it, please inform the community about it so that they have a chance to upgrade their tools._
 
-
-
-### IDE for web development (old)
+### IDE for web development
 
 You can use your favourite Web IDE. It's best to use one that can check your JavaScript code against our `.eslintrc` file. We use [WebStorm](http://www.jetbrains.com/webstorm/).
 
 > See also [WebStorm IDE Settings](WebStorm-IDE-Settings).
 
-## Server AND Java library Development (old)
+## Server Development
 
-For the server side and for working on the java writer library, that also defines the scenarioo documentation format, you need to install these tools:
+For the server side, you need to install these tools:
 
-* **JDK 7** (currently we try to be backward compatible with 1.7 for those projects that can not yet use java 1.8)
+* **JDK 7**
 * **[Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/)** (Kepler) with these additional Plugins:
   * **Gradle IDE** (only pick this one!) from update site `http://dist.springsource.com/release/TOOLS/gradle`. Import the scenarioo root folder and all sub-projects into Eclipse using "Import Gradle Project".
   * All developers have to use same formatting and other java settings in eclipse, as explained here: https://github.com/scenarioo/scenarioo/wiki/Eclipse-IDE-Settings
@@ -70,3 +79,8 @@ After execution of the appropriate VM-Updatescript there are three graphical git
   * git gui : gui to stage, stash, commit and push your changes 
   * gitg : Simple git interface (very nice git history tree)
   * giggle : more of a git viewer to review changes in the files graphically
+
+# Developer Guide
+
+How to build, test, start, configure and browse the Scenarioo Viewer Web app locally, please refer to the [Developer Guide](Developer Guide)
+

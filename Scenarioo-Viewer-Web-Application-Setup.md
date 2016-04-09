@@ -24,7 +24,11 @@ sudo chown -R tomcat: <scenarioo-docu-directory>
 sudo chmod ug+rws <scenarioo-docu-directory>
 ```
   * the config.xml file will be created for you automatically by the Scenarioo webapplication inside this directory, when you do some configuration changes inside the webapplication for the first time and save it.
+
 4. start the tomcat server (or whatever java server you are using)
+
 5. Startup scenarioo through your browser using following URL: http://{your-ip-address-and-port-or-host-url}/scenarioo (e.g. http://localhost:8080/scenarioo )
+
 6. Configure your scenarioo webapplication in the "Manage" area (see top right link in the application) on the "Configuration" tab. 
+
     * you have to configure the directory where you want to generate the documentation content into, which must also be a directory where the webapplication has write access and can create sub folders (see linux access right commands above). We recommend to configure the same directory, where you allready configured to store the configuration for scenarioo, such that you have all the scenarioo data stored in one place. In future versions of scenarioo we will anyway change this, such that you can only configure one scenarioo data directory and this will be only configurable in the server configuration (and not through the globaly accessible config UI anymore). So by configuring this directory to point to the same scenarioConfigurationDirectory you are allready well prepared for updates to future scenarioo versions.

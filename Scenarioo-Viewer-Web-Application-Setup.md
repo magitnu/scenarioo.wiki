@@ -11,7 +11,7 @@ Scenarioo requires Java 6 or higher.
 
 # Installation and Setup
 
-1. Install a tomcat webserver or any other favourite Java webserver.
+1. Install a tomcat webserver or any other favourite Java webserver (currently we recommend tomcat7, all other servers are currently untested to be compatible with scenarioo).
 
 2. Deploy the WAR file into it, e.g. simply copy the WAR file into the webapps folder on tomcat. If you use a release candidate WAR file that has the version in the name, then make sure to rename the war to simply `scenarioo.war` before deploying it, because the name defines the context under which you can access the app.
 

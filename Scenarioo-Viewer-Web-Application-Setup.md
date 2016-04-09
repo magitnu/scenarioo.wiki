@@ -13,14 +13,18 @@ Scenarioo requires Java 6 or higher.
 
 1. Install a tomcat webserver or any other favourite Java webserver.
 
-2. Deploy the WAR file into it (e.g. simply copy the WAR file into the webapps folder on tomcat).
+2. Deploy the WAR file into it, e.g. simply copy the WAR file into the webapps folder on tomcat. If you use a release candidate WAR file that has the version in the name, then make sure to rename the war to simply `scenarioo.war` before deploying it, because the name defines the context under which you can access the app.
 
-3. In case your web server is runnining under a username that has no write access to its "user.home"-Directory, you have to change the following settings in the web server's configuration to point to a directory on your system where the web server and therefore the running webapplication has write access (otherwise you will get the `no valid system configuration directory` exception on server startup or when you once try to save some changed configuration in scenarioo webapplication):
-  * add the following line to context.xml in your webserver's installation directory (usually located in folder 'conf' of your tomcat installation):  
-`<Parameter name="scenariooConfigurationDirectory" value=">>>path to a directory where your scenarioo config.xml will be or is stored<<<" override="true" description="Location of scenarioo config.xml file"/>`
-  * Optional: By setting the parameter 'scenariooConfigurationFilename' in the same way you can override optionally the default configuration filename (config.xml) if needed:
-`<Parameter name="scenariooConfigurationFilename" value=">>>the overriding config file name (instead of config.xml)<<<" override="true" description="Special config file name (instead of config.xml)"/>`
-  * the file will be created for you automatically by the Scenarioo webapplication, when you do some configuration changes inside the webapplication for the first time and save it.
+3. Configure the directory where you want to store documentation data and scenarioo can read this data from and store additional data inside, like e.g. its configuration. By default scenarioo is using a folder `.scenarioo` in your "user.home"-directory. You have to ensure that the scenarioo webapplication has access rights to create additional data (directories and files) inside this directory. Otherwise you will encounter some exceptions on server startup or when you try to save configuration changes in the webapplication. Proceed as follows to configure such a directory:
+  * To configure a different directory to use add the following line to context.xml in your webserver's installation directory (usually located in folder 'conf' of your tomcat installation):  
+`<Parameter name="scenariooConfigurationDirectory" value=">>>path to a directory where scenarioo can store its configuration data<<<" override="true" description="Location of scenarioo config.xml file"/>`
+  * Make sure that the tomcat user has the correct access rights for this folder (needs rights to create files and directories inside). Under linux systems you can do this with following commands:
+```
+sudo chown -R tomcat: <scenarioo-docu-directory>
+sudo chmod ug+rws <scenarioo-docu-directory>
+```
+  * the config.xml file will be created for you automatically by the Scenarioo webapplication inside this directory, when you do some configuration changes inside the webapplication for the first time and save it.
 4. start the tomcat server (or whatever java server you are using)
 5. Startup scenarioo through your browser using following URL: http://{your-ip-address-and-port-or-host-url}/scenarioo (e.g. http://localhost:8080/scenarioo )
-6. Configure your scenarioo webapplication (especially the directory where you want to generate the documentation content into, which must also be a directory where the webapplication has write access) on the "Configuration" page (see top right "Manage" link) in the scenarioo webapplication.
+6. Configure your scenarioo webapplication in the "Manage" area (see top right link in the application) on the "Configuration" tab. 
+    * you have to configure the directory where you want to generate the documentation content into, which must also be a directory where the webapplication has write access and can create sub folders (see linux access right commands above). We recommend to configure the same directory, where you allready configured to store the configuration for scenarioo, such that you have all the scenarioo data stored in one place. In future versions of scenarioo we will anyway change this, such that you can only configure one scenarioo data directory and this will be only configurable in the server configuration (and not through the globaly accessible config UI anymore). So by configuring this directory to point to the same scenarioConfigurationDirectory you are allready well prepared for updates to future scenarioo versions.

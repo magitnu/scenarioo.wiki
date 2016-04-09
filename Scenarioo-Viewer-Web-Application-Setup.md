@@ -19,10 +19,10 @@ Scenarioo requires Java 6 or higher.
   * To configure a different directory to use add the following line to context.xml in your webserver's installation directory (usually located in folder 'conf' of your tomcat installation):  
 `<Parameter name="scenariooConfigurationDirectory" value=">>>path to a directory where scenarioo can store its configuration data<<<" override="true" description="Location of scenarioo config.xml file"/>`
   * Make sure that the tomcat user has the correct access rights for this folder (needs rights to create files and directories inside). Under linux systems you can do this with following commands:
-```
-sudo chown -R tomcat: <scenarioo-docu-directory>
-sudo chmod ug+rws <scenarioo-docu-directory>
-```
+     ```
+     sudo chown -R tomcat: <scenarioo-docu-directory>
+     sudo chmod ug+rws <scenarioo-docu-directory> 
+     ```
   * the config.xml file will be created for you automatically by the Scenarioo webapplication inside this directory, when you do some configuration changes inside the webapplication for the first time and save it.
 
 4. start the tomcat server (or whatever java server you are using)

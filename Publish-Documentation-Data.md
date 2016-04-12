@@ -11,7 +11,7 @@ In case you are generating your documentations directly into this directory you 
 
 ## B) HTTP POST request
 
-In future versions of Scenarioo **(probably starting from 2.1.0)** we will also allow adding new documentation data using a HTTP POST request. This is only possible as an authenticated user that has the role `scenarioo-build-publisher`.
+Since version 2.1.0 of the scenarioo viewewr web application we also allow adding new documentation data using a HTTP POST request to a REST endpoint. This is only possible as an authenticated user that has the role `scenarioo-build-publisher`.
 
 > We strongly recommend to use HTTPS for this in order to safely transmit the authentication information.
 

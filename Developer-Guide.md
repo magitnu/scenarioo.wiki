@@ -42,15 +42,13 @@ This process describes how you clean update all your sources and build everythin
     ```
     cd ~/scenarioo/scenarioo-client
     npm install
-    bower install
     gulp serve
     # then open the browser to browse the application 
     # on given URL, usually http://localhost:9000
     # if you change files in the client the browser will refresh automatically
     ```
     Some remarks about this:
-    * `npm install`: Installs node.js modules (mainly needed tools) as configured in `package.json`. They are placed in the folder `node_modules`.
-    * `bower install`: Installs client dependencies (e.g. angular, bootstrap) as configured in bower.json. They are placed in `app/components`.
+    * `npm install`: Installs node.js modules (mainly needed tools) as configured in `package.json`. They are placed in the folder `node_modules`. It also calls the relatively insalled bower binary to install frontend dependencies.
 
 7. Configure webapp correctly (if not yet) and browse it:
    * Go to the configuration page (under _Manage_ in the top right corner, then choose tab _General Settings_). You should see some preconfigured values, which means the client was able to reach the server.
@@ -67,6 +65,8 @@ This process describes how you clean update all your sources and build everythin
       or use following command to run them everytime a file changes:
       `gulp test-watch`
       for running javascript tests from inside WebStorm see also [Webstorm](./Development-Environment#webstorm)
+      or use
+      `npm test` which will call gulp under the hood
   * run all E2E tests (=web tests): see [E2E Testing](e2eTesting)
 
 **Well done, now you're ready to code!**

@@ -32,6 +32,3 @@ Set `org.scenarioo.business.aggregator.ServerVersion.DERIVED_FILE_FORMAT_VERSION
 ### Finish release notes and create links
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").
 * Publish the release notes.
-* Link the final release on the wiki page.
-  * https://github.com/scenarioo/scenarioo/wiki
-  * https://github.com/scenarioo/scenarioo/wiki/Scenarioo-Downloads-&-Links

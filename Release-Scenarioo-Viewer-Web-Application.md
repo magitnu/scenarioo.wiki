@@ -35,4 +35,3 @@ Set `org.scenarioo.business.aggregator.ServerVersion.DERIVED_FILE_FORMAT_VERSION
 * Link the final release on the wiki page.
   * https://github.com/scenarioo/scenarioo/wiki
   * https://github.com/scenarioo/scenarioo/wiki/Scenarioo-Downloads-&-Links
-* Link the release on the website.

@@ -28,6 +28,9 @@ Set `org.scenarioo.business.aggregator.ServerVersion.DERIVED_FILE_FORMAT_VERSION
 ### Create and push Docker image
 
 * Create a new Docker image for this release according to [this manual](Building-the-Docker-Image)
+* Do not forget to update the usage instructions for the Docker Image:     
+    https://github.com/scenarioo/scenarioo/wiki/Scenarioo-Viewer-Docker-Image 
+    (**!! change the version number in the example!**)
 
 ### Finish release notes and create links
 * Attach the binary of the release (WAR-file) to the release notes (see area "Attach binaries by dropping them here ...").

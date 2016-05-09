@@ -82,5 +82,9 @@ The following command creates a war file which contains the server and the clien
 ./gradlew war
 ```
 
+# Client package update strategy (package.json)
+Packages should by specified statically
+``` "gulp-ng-annotate": "2.0.x" ``` with only the bugfix version being dynamic. This will make our builds more stable. Specify the dynamic version by using the 'x' character.
 
+Npm packages may be checked by using the command ``` npm outdated ```. 
 

@@ -52,7 +52,7 @@ https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y1
 
 ### Directive Component Names
 
-Use consistent names for all directives using camel-case. Use a short prefix to describe the area that the directives belong (some example are company prefix or project prefix). For Scenarioo we use the prefix `sc`.
+Use consistent names for all directives using camel-case. Use a short prefix to describe the area that the directives belong (some example are company prefix or project prefix). For Scenarioo we use the prefix `sc` (e.g. `scMetadataTree`).
 
 https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y126
 
@@ -79,6 +79,7 @@ https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#style-y1
 ### Structure of controllers:
 
 TODO: Is this still up to date?
+
 0. general guideline: no inlined anonymous functions --> instead named functions, e.g. see UseCaseCtrl, resetSearchField etc.
 1. `var vm = this;` - vm as an abreviation for "view model" (first line of controller code!)
 2. then initialize all properties that are available on the view model, e.g. `vm.labelConfigurations = {};`
@@ -86,9 +87,6 @@ TODO: Is this still up to date?
 4. then call the activate function, which is responsible to initialize the controller / view model: `activate()`
 5. all other initialization logic belongs inside the activate function (never directly inlined inside the controller function)
 6. finally define all other controller logic functions (ordered top-down by their dependencies, as most comfortable for developers)
-
-Our prefix for directives is `sc` (e.g. `scMetadataTree`)
-
 
 
 # CSS

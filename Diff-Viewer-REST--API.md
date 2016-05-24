@@ -7,13 +7,14 @@ comparisonName
 Returns the configuration of a comparison
 
 Request URL:
-`/diffViewer/comparisonConfiguration/comparisonName/:comparisonName`
+>/diffViewer/comparisonConfiguration/comparisonName/:comparisonName
 
 Request Method:
-`GET`
+
+>GET
 
 Example Request:
-`http://localhost:8080/scenarioo/rest/diffViewer/comparisonConfiguration/comparisonName/exampleComparison`
+>http://localhost:8080/scenarioo/rest/diffViewer/comparisonConfiguration/comparisonName/exampleComparison
 
 Example Response:
 ```json

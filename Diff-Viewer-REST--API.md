@@ -455,5 +455,4 @@ Example Request:
 >http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/last%20successful/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/stepIndex/5/stepDiffScreenshot
 
 Example Response:
-
-```
+![diffScreenshot](http://s33.postimg.org/duhfqsw8v/step_Diff_Screenshot.png)

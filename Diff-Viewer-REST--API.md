@@ -172,3 +172,197 @@ Example Response:
    }
 }
 ```
+
+==
+
+### ScenarioDiffInfo
+Returns a ScenarioDiffInfo element
+
+Request URL:
+>diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/scenarioName/:scenarioName/scenarioDiffInfo
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/scenarioDiffInfo
+
+Example Response:
+```json
+{
+   "added":0,
+   "changed":1,
+   "removed":2,
+   "addedElements":[
+
+   ],
+   "removedElements":[
+      {
+         "stepLink":{
+            "stepIdentifierForObjectRepository":"selectDrinks/0/1",
+            "useCaseName":"OrderPizza",
+            "pageIndex":3,
+            "scenarioName":"orderPizza_plusRedWine",
+            "pageName":"selectDrinks",
+            "pageOccurrence":0,
+            "stepInPageOccurrence":1,
+            "stepIndex":5
+         },
+         "stepDescription":{
+            "details":{
+
+            },
+            "labels":{
+               "labels":[
+
+               ],
+               "empty":true
+            },
+            "screenshotFileName":"005.png",
+            "index":5,
+            "status":"success",
+            "title":""
+         }
+      },
+      {
+         "stepLink":{
+            "stepIdentifierForObjectRepository":"confirmation/0/0",
+            "useCaseName":"OrderPizza",
+            "pageIndex":5,
+            "scenarioName":"orderPizza_plusRedWine",
+            "pageName":"confirmation",
+            "pageOccurrence":0,
+            "stepInPageOccurrence":0,
+            "stepIndex":7
+         },
+         "stepDescription":{
+            "details":{
+
+            },
+            "labels":{
+               "labels":[
+
+               ],
+               "empty":true
+            },
+            "screenshotFileName":"007.png",
+            "index":7,
+            "status":"success",
+            "title":""
+         }
+      }
+   ],
+   "name":"orderPizza_plusRedWine",
+   "changeRate":25.15692708
+}
+```
+
+### ScenarioDiffInfos
+Returns an array of ScenarioDiffInfo elements
+
+Request URL:
+>/diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/scenarioDiffInfos
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioDiffInfos
+
+Example Response:
+```json
+{
+   "unknownPhoneNumber_asksToEnterAddress":{
+      "added":0,
+      "changed":0,
+      "removed":0,
+      "addedElements":[
+
+      ],
+      "removedElements":[
+
+      ],
+      "name":"unknownPhoneNumber_asksToEnterAddress",
+      "changeRate":0.0
+   },
+   "orderPizza_plusRedWine":{
+      "added":0,
+      "changed":1,
+      "removed":2,
+      "addedElements":[
+
+      ],
+      "removedElements":[
+         {
+            "stepLink":{
+               "stepIdentifierForObjectRepository":"selectDrinks/0/1",
+               "useCaseName":"OrderPizza",
+               "pageIndex":3,
+               "scenarioName":"orderPizza_plusRedWine",
+               "pageName":"selectDrinks",
+               "pageOccurrence":0,
+               "stepInPageOccurrence":1,
+               "stepIndex":5
+            },
+            "stepDescription":{
+               "details":{
+
+               },
+               "labels":{
+                  "labels":[
+
+                  ],
+                  "empty":true
+               },
+               "screenshotFileName":"005.png",
+               "index":5,
+               "status":"success",
+               "title":""
+            }
+         },
+         {
+            "stepLink":{
+               "stepIdentifierForObjectRepository":"confirmation/0/0",
+               "useCaseName":"OrderPizza",
+               "pageIndex":5,
+               "scenarioName":"orderPizza_plusRedWine",
+               "pageName":"confirmation",
+               "pageOccurrence":0,
+               "stepInPageOccurrence":0,
+               "stepIndex":7
+            },
+            "stepDescription":{
+               "details":{
+
+               },
+               "labels":{
+                  "labels":[
+
+                  ],
+                  "empty":true
+               },
+               "screenshotFileName":"007.png",
+               "index":7,
+               "status":"success",
+               "title":""
+            }
+         }
+      ],
+      "name":"orderPizza_plusRedWine",
+      "changeRate":25.15692708
+   },
+   "knownPhoneNumber_butIncorrectPhoneNumber":{
+      "added":0,
+      "changed":0,
+      "removed":0,
+      "addedElements":[
+
+      ],
+      "removedElements":[
+
+      ],
+      "name":"knownPhoneNumber_butIncorrectPhoneNumber",
+      "changeRate":0.0
+   }
+}
+```

@@ -173,8 +173,6 @@ Example Response:
 }
 ```
 
-==
-
 ### ScenarioDiffInfo
 Returns a ScenarioDiffInfo element
 
@@ -363,6 +361,83 @@ Example Response:
       ],
       "name":"knownPhoneNumber_butIncorrectPhoneNumber",
       "changeRate":0.0
+   }
+}
+```
+
+
+==
+
+### StepDiffInfo
+Returns a StepDiffInfo element
+
+Request URL:
+>diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/scenarioName/:scenarioName/stepIndex/:stepIndex/stepDiffInfo
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/stepIndex/5/stepDiffInfo
+
+Example Response:
+```json
+{
+   "comparisonScreenshotName":"006.png",
+   "pageName":"summary",
+   "pageOccurrence":0,
+   "stepInPageOccurrence":0,
+   "index":5,
+   "changeRate":1.25541664
+}
+```
+
+### StepDiffInfos
+Returns an array of StepDiffInfos elements
+
+Request URL:
+>/diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/scenarioName/:scenarioName/stepDiffInfos
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/stepDiffInfos
+
+Example Response:
+```json
+{
+   "0":{
+      "pageName":"enterPhoneNumber",
+      "pageOccurrence":0,
+      "stepInPageOccurrence":0,
+      "comparisonScreenshotName":"000.png",
+      "index":0,
+      "changeRate":0.0
+   },
+   "1":{
+      "pageName":"confirmAddress",
+      "pageOccurrence":0,
+      "stepInPageOccurrence":0,
+      "comparisonScreenshotName":"001.png",
+      "index":1,
+      "changeRate":0.0
+   },
+   "2":{
+      "pageName":"selectPizza",
+      "pageOccurrence":0,
+      "stepInPageOccurrence":0,
+      "comparisonScreenshotName":"002.png",
+      "index":2,
+      "changeRate":0.0
+   },
+   "3":{
+      "pageName":"summary",
+      "pageOccurrence":0,
+      "stepInPageOccurrence":0,
+      "comparisonScreenshotName":"003.png",
+      "index":3,
+      "changeRate":1.25541664
    }
 }
 ```

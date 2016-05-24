@@ -1,6 +1,8 @@
 #Diff Viewer REST API
 ## Parameter Overview
 comparisonName
+baseBranchName
+baseBuildName
 
 ## API Calls
 ### Comparison Configuration
@@ -65,19 +67,35 @@ Example Response:
       ],
       "name":"exampleComparison",
       "changeRate":5.17420445
-   },
-   {
-      "added":0,
-      "changed":0,
-      "removed":0,
-      "addedElements":[
-
-      ],
-      "removedElements":[
-
-      ],
-      "name":"mostRecent",
-      "changeRate":0.0
    }
 ]
+```
+
+### BuildDiffInfo
+Returns a BuildDiffInfo element
+
+Request URL:
+>/diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/buildDiffInfo
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/buildDiffInfo
+
+Example Response:
+```json
+{
+   "added":0,
+   "changed":2,
+   "removed":0,
+   "addedElements":[
+
+   ],
+   "removedElements":[
+
+   ],
+   "name":"exampleComparison",
+   "changeRate":5.17420445
+}
 ```

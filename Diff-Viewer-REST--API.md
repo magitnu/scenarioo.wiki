@@ -441,3 +441,19 @@ Example Response:
    }
 }
 ```
+
+### DiffScreenshot
+Returns a screenshot with highlighted changes
+
+Request URL:
+>/diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/scenarioName/:scenarioName/stepIndex/:stepIndex/stepDiffScreenshot
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/last%20successful/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/stepIndex/5/stepDiffScreenshot
+
+Example Response:
+
+```

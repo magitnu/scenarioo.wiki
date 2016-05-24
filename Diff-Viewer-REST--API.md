@@ -1,11 +1,13 @@
 #Diff Viewer REST API
 ## Parameter Overview
-- comparisonName: Name of the active comparison
-- baseBranchName: Name of the active branch
-- baseBuildName: Name of the active build
-- useCaseName: Name of the active use case
-- scenarioName: Name of the active scenairo
-- stepIndex: Name of the active step
+| Parameter            | Description      | 
+| :------------------- | :------------------------------------    |
+| comparisonName       | Name of the active comparison       | 
+| baseBranchName       | Name of the active branch      |
+| baseBuildName        | Name of the active build      |
+| useCaseName          | Name of the active use case      |
+| scenarioName         | Name of the active scenairo      |
+| stepIndex            | Name of the active step      |
 
 Further information about these parameters can be found in the glossary:
 https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/glossary.md

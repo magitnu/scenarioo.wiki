@@ -5,7 +5,7 @@ baseBranchName
 baseBuildName
 
 ## API Calls
-### Comparison Configuration
+### ComparisonConfiguration
 Returns the configuration of a comparison
 
 Request URL:
@@ -97,5 +97,78 @@ Example Response:
    ],
    "name":"exampleComparison",
    "changeRate":5.17420445
+}
+```
+
+### UseCaseDiffInfo
+Returns a UseCaseDiffInfo element
+
+Request URL:
+>diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseName/:useCaseName/useCaseDiffInfo
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/useCaseDiffInfo
+
+Example Response:
+```json
+{
+   "added":0,
+   "changed":1,
+   "removed":0,
+   "addedElements":[
+
+   ],
+   "removedElements":[
+
+   ],
+   "name":"OrderPizza",
+   "changeRate":8.38564236
+}
+```
+
+### UseCaseDiffInfos
+Returns an array of UseCaseDiffInfo elements
+
+Request URL:
+>diffViewer/baseBranchName/:baseBranchName/baseBuildName/:baseBuildName/comparisonName/:comparisonName/useCaseDiffInfos
+
+Request Method:
+>GET
+
+Example Request:
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/useCaseDiffInfo
+
+Example Response:
+```json
+{
+   "LookUpPhoneNumber":{
+      "added":0,
+      "changed":1,
+      "removed":0,
+      "addedElements":[
+
+      ],
+      "removedElements":[
+
+      ],
+      "name":"LookUpPhoneNumber",
+      "changeRate":1.96276654
+   },
+   "OrderPizza":{
+      "added":0,
+      "changed":1,
+      "removed":0,
+      "addedElements":[
+
+      ],
+      "removedElements":[
+
+      ],
+      "name":"OrderPizza",
+      "changeRate":8.38564236
+   }
 }
 ```

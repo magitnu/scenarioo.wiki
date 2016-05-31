@@ -13,28 +13,6 @@ Further information about these parameters can be found in the glossary:
 https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/glossary.md
 
 ## API Calls
-### ComparisonConfiguration
-Returns the configuration of a comparison
-
-Request URL:
->/diffViewer/comparisonConfiguration/comparisonName/:comparisonName
-
-Request Method:
->GET
-
-Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/comparisonConfiguration/comparisonName/exampleComparison
-
-Example Response:
-```json
-{
-   "baseBranchName":"gh-pages",
-   "comparisonBranchName":"gh-pages",
-   "comparisonBuildName":"2016-05-14T10:23:39.749",
-   "name":"exampleComparison"
-}
-```
-
 ### BuildDiffInfos
 Returns an array of BuildDiffInfo elements
 
@@ -61,7 +39,9 @@ Example Response:
 
       ],
       "name":"compareToNew",
-      "changeRate":0.0
+      "changeRate":0.0,
+      "comparisonBranchName" : "myComparisonBranch",
+      "comparisonBuildName" : "myComparisonBuild"
    },
    {
       "added":0,
@@ -74,7 +54,9 @@ Example Response:
 
       ],
       "name":"exampleComparison",
-      "changeRate":5.17420445
+      "changeRate":5.17420445,
+      "comparisonBranchName" : "myComparisonBranch",
+      "comparisonBuildName" : "myComparisonBuild"
    }
 ]
 ```
@@ -104,7 +86,9 @@ Example Response:
 
    ],
    "name":"exampleComparison",
-   "changeRate":5.17420445
+   "changeRate":5.17420445,
+    "comparisonBranchName" : "myComparisonBranch",
+    "comparisonBuildName" : "myComparisonBuild"
 }
 ```
 

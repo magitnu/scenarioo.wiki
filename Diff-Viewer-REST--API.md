@@ -23,40 +23,38 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/buildDiffInfos
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/Development/baseBuildName/2014-05-19/buildDiffInfos
 
 Example Response:
 ```json
-[
-   {
-      "added":0,
-      "changed":0,
-      "removed":0,
-      "addedElements":[
-
-      ],
-      "removedElements":[
-
-      ],
-      "name":"compareToNew",
-      "changeRate":0.0,
-      "comparisonBranchName" : "myComparisonBranch",
-      "comparisonBuildName" : "myComparisonBuild"
-   },
-   {
-      "added":0,
+[  
+   {  
+      "comparisonBranchName":"wikipedia-docu-example-dev",
+      "comparisonBuildName":"2014-04-19",
+      "added":1,
       "changed":2,
-      "removed":0,
-      "addedElements":[
-
+      "removed":1,
+      "addedElements":[  
+         "SwitchLanguageUserInterfaceTest"
       ],
-      "removedElements":[
+      "removedElements":[  
+         {  
+            "labels":{  
+               "labels":[  
 
+               ],
+               "empty":true
+            },
+            "details":{  
+               "Webtest Class":"org.scenarioo.uitest.example.testcases.SwitchLanguageUITest"
+            },
+            "name":"Switch Language",
+            "description":"Search in a different language and switch language of current article.",
+            "status":null
+         }
       ],
-      "name":"exampleComparison",
-      "changeRate":5.17420445,
-      "comparisonBranchName" : "myComparisonBranch",
-      "comparisonBuildName" : "myComparisonBuild"
+      "name":"To last Sprint",
+      "changeRate":73.33333333333334
    }
 ]
 ```
@@ -71,24 +69,37 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/buildDiffInfo
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/Development/baseBuildName/2014-05-19/comparisonName/To%20last%20Sprint/buildDiffInfo
 
 Example Response:
 ```json
 {
-   "added":0,
+   "comparisonBranchName":"wikipedia-docu-example-dev",
+   "comparisonBuildName":"2014-04-19",
+   "added":1,
    "changed":2,
-   "removed":0,
+   "removed":1,
    "addedElements":[
-
+      "SwitchLanguageUserInterfaceTest"
    ],
    "removedElements":[
+      {
+         "labels":{
+            "labels":[
 
+            ],
+            "empty":true
+         },
+         "details":{
+            "Webtest Class":"org.scenarioo.uitest.example.testcases.SwitchLanguageUITest"
+         },
+         "name":"Switch Language",
+         "description":"Search in a different language and switch language of current article.",
+         "status":null
+      }
    ],
-   "name":"exampleComparison",
-   "changeRate":5.17420445,
-    "comparisonBranchName" : "myComparisonBranch",
-    "comparisonBuildName" : "myComparisonBuild"
+   "name":"To last Sprint",
+   "changeRate":73.33333333333334
 }
 ```
 
@@ -102,22 +113,43 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/useCaseDiffInfo
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/Development/baseBuildName/2014-05-19/comparisonName/To%20last%20Sprint/useCaseName/Donate/useCaseDiffInfo
 
 Example Response:
 ```json
 {
-   "added":0,
-   "changed":1,
-   "removed":0,
+   "added":1,
+   "changed":0,
+   "removed":1,
    "addedElements":[
-
+      "find_donate_page"
    ],
    "removedElements":[
+      {
+         "numberOfSteps":6,
+         "scenario":{
+            "labels":{
+               "labels":[
 
+               ],
+               "empty":true
+            },
+            "details":{
+               "User Role":"unauthenticated",
+               "Very Long Metadata Lines":{
+                  "Long value with spaces":"Whenever you find yourself on the side of the majority, it is time to pause and reflect. -- Mark Twain",
+                  "Long value without spaces":"A_man_who_carries_a_cat_by_the_tail_learns_something_he_can_learn_in_no_other_way._--_Mark_Twain",
+                  "A_very_long_metadata_label_without_any_spaces_just_to_test_whether_this_is_displayed_nicely.":"Cheers!"
+               }
+            },
+            "name":"find_donate_page_test",
+            "description":"User tries to find out how to donate to Wikipedia.",
+            "status":"success"
+         }
+      }
    ],
-   "name":"OrderPizza",
-   "changeRate":8.38564236
+   "name":"Donate",
+   "changeRate":100.0
 }
 ```
 
@@ -131,36 +163,67 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/useCaseDiffInfo
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/Development/baseBuildName/2014-05-19/comparisonName/To%20last%20Sprint/useCaseDiffInfos
 
 Example Response:
 ```json
-{
-   "LookUpPhoneNumber":{
-      "added":0,
-      "changed":1,
-      "removed":0,
-      "addedElements":[
-
+{  
+   "Technical Corner Cases":{  
+      "added":2,
+      "changed":0,
+      "removed":2,
+      "addedElements":[  
+         "dummy_scenario_with_no_page_names_set_test",
+         "dummy_scenario_with_no_steps_test"
       ],
-      "removedElements":[
+      "removedElements":[  
+         {  
+            "numberOfSteps":5,
+            "scenario":{  
+               "labels":{  
+                  "labels":[  
+                     "rare"
+                  ],
+                  "empty":false
+               },
+               "details":{  
+                  "User Role":"unauthenticated",
+                  "Very Long Metadata Lines":{  
+                     "Long value with spaces":"Whenever you find yourself on the side of the majority, it is time to pause and reflect. -- Mark Twain",
+                     "Long value without spaces":"A_man_who_carries_a_cat_by_the_tail_learns_something_he_can_learn_in_no_other_way._--_Mark_Twain",
+                     "A_very_long_metadata_label_without_any_spaces_just_to_test_whether_this_is_displayed_nicely.":"Cheers!"
+                  }
+               },
+               "name":"dummy_scenario_with_no_page_names_set",
+               "description":"Dummy scenario with no page names set for all pages, which should be presented in Scenarioo as if the steps are all for different (unknown) pages.",
+               "status":"success"
+            }
+         },
+         {  
+            "numberOfSteps":0,
+            "scenario":{  
+               "labels":{  
+                  "labels":[  
 
+                  ],
+                  "empty":true
+               },
+               "details":{  
+                  "User Role":"unauthenticated",
+                  "Very Long Metadata Lines":{  
+                     "Long value with spaces":"Whenever you find yourself on the side of the majority, it is time to pause and reflect. -- Mark Twain",
+                     "Long value without spaces":"A_man_who_carries_a_cat_by_the_tail_learns_something_he_can_learn_in_no_other_way._--_Mark_Twain",
+                     "A_very_long_metadata_label_without_any_spaces_just_to_test_whether_this_is_displayed_nicely.":"Cheers!"
+                  }
+               },
+               "name":"dummy_scenario_with_no_steps",
+               "description":"Dummy scenario with no steps at all.",
+               "status":"success"
+            }
+         }
       ],
-      "name":"LookUpPhoneNumber",
-      "changeRate":1.96276654
-   },
-   "OrderPizza":{
-      "added":0,
-      "changed":1,
-      "removed":0,
-      "addedElements":[
-
-      ],
-      "removedElements":[
-
-      ],
-      "name":"OrderPizza",
-      "changeRate":8.38564236
+      "name":"Technical Corner Cases",
+      "changeRate":66.66666666666667
    }
 }
 ```
@@ -175,75 +238,24 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioName/orderPizza_plusRedWine/scenarioDiffInfo
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/Development/baseBuildName/2014-05-19/comparisonName/To%20Projectstart/useCaseName/Donate/scenarioName/find_donate_page/scenarioDiffInfo
 
 Example Response:
 ```json
-{
-   "added":0,
-   "changed":1,
-   "removed":2,
-   "addedElements":[
-
+{  
+   "added":3,
+   "changed":0,
+   "removed":4,
+   "addedElements":[  
+      1,
+      2,
+      5
    ],
-   "removedElements":[
-      {
-         "stepLink":{
-            "stepIdentifierForObjectRepository":"selectDrinks/0/1",
-            "useCaseName":"OrderPizza",
-            "pageIndex":3,
-            "scenarioName":"orderPizza_plusRedWine",
-            "pageName":"selectDrinks",
-            "pageOccurrence":0,
-            "stepInPageOccurrence":1,
-            "stepIndex":5
-         },
-         "stepDescription":{
-            "details":{
-
-            },
-            "labels":{
-               "labels":[
-
-               ],
-               "empty":true
-            },
-            "screenshotFileName":"005.png",
-            "index":5,
-            "status":"success",
-            "title":""
-         }
-      },
-      {
-         "stepLink":{
-            "stepIdentifierForObjectRepository":"confirmation/0/0",
-            "useCaseName":"OrderPizza",
-            "pageIndex":5,
-            "scenarioName":"orderPizza_plusRedWine",
-            "pageName":"confirmation",
-            "pageOccurrence":0,
-            "stepInPageOccurrence":0,
-            "stepIndex":7
-         },
-         "stepDescription":{
-            "details":{
-
-            },
-            "labels":{
-               "labels":[
-
-               ],
-               "empty":true
-            },
-            "screenshotFileName":"007.png",
-            "index":7,
-            "status":"success",
-            "title":""
-         }
-      }
+   "removedElements":[  
+      {  },
    ],
-   "name":"orderPizza_plusRedWine",
-   "changeRate":25.15692708
+   "name":"find_donate_page",
+   "changeRate":70.0
 }
 ```
 
@@ -257,108 +269,59 @@ Request Method:
 >GET
 
 Example Request:
->http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/gh-pages/baseBuildName/2016-05-14T10:28:19.082/comparisonName/exampleComparison/useCaseName/OrderPizza/scenarioDiffInfos
+>http://localhost:8080/scenarioo/rest/diffViewer/baseBranchName/wikipedia-docu-example/baseBuildName/2014-03-19/comparisonName/To%20Projectstart/useCaseName/Donate/scenarioDiffInfos
 
 Example Response:
 ```json
-{
-   "unknownPhoneNumber_asksToEnterAddress":{
-      "added":0,
-      "changed":0,
-      "removed":0,
-      "addedElements":[
-
+{  
+   "find_donate_page":{  
+      "added":3,
+      "changed":3,
+      "removed":4,
+      "addedElements":[  
+         1,
+         2,
+         5
       ],
-      "removedElements":[
-
-      ],
-      "name":"unknownPhoneNumber_asksToEnterAddress",
-      "changeRate":0.0
-   },
-   "orderPizza_plusRedWine":{
-      "added":0,
-      "changed":1,
-      "removed":2,
-      "addedElements":[
-
-      ],
-      "removedElements":[
-         {
-            "stepLink":{
-               "stepIdentifierForObjectRepository":"selectDrinks/0/1",
-               "useCaseName":"OrderPizza",
-               "pageIndex":3,
-               "scenarioName":"orderPizza_plusRedWine",
-               "pageName":"selectDrinks",
+      "removedElements":[  
+         {  
+            "stepLink":{  
+               "pageIndex":1,
+               "useCaseName":"Donate",
+               "stepIdentifierForObjectRepository":"portal.jsp/0/0",
+               "pageName":"portal.jsp",
                "pageOccurrence":0,
-               "stepInPageOccurrence":1,
-               "stepIndex":5
+               "stepInPageOccurrence":0,
+               "stepIndex":1,
+               "scenarioName":"find_donate_page"
             },
-            "stepDescription":{
-               "details":{
-
-               },
-               "labels":{
-                  "labels":[
+            "stepDescription":{  
+               "screenshotFileName":"001.png",
+               "labels":{  
+                  "labels":[  
 
                   ],
                   "empty":true
                },
-               "screenshotFileName":"005.png",
-               "index":5,
+               "details":{  
+
+               },
+               "index":1,
                "status":"success",
                "title":""
             }
          },
-         {
-            "stepLink":{
-               "stepIdentifierForObjectRepository":"confirmation/0/0",
-               "useCaseName":"OrderPizza",
-               "pageIndex":5,
-               "scenarioName":"orderPizza_plusRedWine",
-               "pageName":"confirmation",
-               "pageOccurrence":0,
-               "stepInPageOccurrence":0,
-               "stepIndex":7
-            },
-            "stepDescription":{
-               "details":{
-
-               },
-               "labels":{
-                  "labels":[
-
-                  ],
-                  "empty":true
-               },
-               "screenshotFileName":"007.png",
-               "index":7,
-               "status":"success",
-               "title":""
-            }
-         }
+         { ... },
+         { ... },
+         { ... }
       ],
-      "name":"orderPizza_plusRedWine",
-      "changeRate":25.15692708
-   },
-   "knownPhoneNumber_butIncorrectPhoneNumber":{
-      "added":0,
-      "changed":0,
-      "removed":0,
-      "addedElements":[
-
-      ],
-      "removedElements":[
-
-      ],
-      "name":"knownPhoneNumber_butIncorrectPhoneNumber",
-      "changeRate":0.0
+      "name":"find_donate_page",
+      "changeRate":74.14100838300001
    }
 }
 ```
 
 
-==
 
 ### StepDiffInfo
 Returns a StepDiffInfo element

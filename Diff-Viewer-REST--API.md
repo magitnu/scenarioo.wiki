@@ -252,7 +252,36 @@ Example Response:
       5
    ],
    "removedElements":[  
-      {  },
+      {  
+         "stepLink":{  
+            "pageIndex":1,
+            "useCaseName":"Donate",
+            "stepIdentifierForObjectRepository":"portal.jsp/0/0",
+            "pageName":"portal.jsp",
+            "pageOccurrence":0,
+            "stepInPageOccurrence":0,
+            "stepIndex":1,
+            "scenarioName":"find_donate_page"
+         },
+         "stepDescription":{  
+            "screenshotFileName":"001.png",
+            "labels":{  
+               "labels":[  
+
+               ],
+               "empty":true
+            },
+            "details":{  
+
+            },
+            "index":1,
+            "status":"success",
+            "title":""
+         }
+      },
+      { ... },
+      { ... },
+      { ... }
    ],
    "name":"find_donate_page",
    "changeRate":70.0

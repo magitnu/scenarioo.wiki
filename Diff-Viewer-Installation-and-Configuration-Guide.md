@@ -104,26 +104,33 @@ Sample configuration:
    ```
     ...
     <branchAliases/>
+
     <comparisonConfigurations>
+
         <comparisonConfiguration>
             <name>To last successful</name>
             <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
             <comparisonBranchName>wikipedia-docu-example</comparisonBranchName>
             <comparisonBuildName>last successful</comparisonBuildName>
         </comparisonConfiguration>
+
         <comparisonConfiguration>
             <name>To most recent</name>
             <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
             <comparisonBranchName>Production</comparisonBranchName>
             <comparisonBuildName>most recent</comparisonBuildName>
         </comparisonConfiguration>
+
         <comparisonConfiguration>
             <name>To Projectstart</name>
             <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
             <comparisonBranchName>Production</comparisonBranchName>
             <comparisonBuildName>2014-01-20</comparisonBuildName>
         </comparisonConfiguration>
+
     </comparisonConfigurations>
+
+
     <labelConfigurations/>
     ...
    ```

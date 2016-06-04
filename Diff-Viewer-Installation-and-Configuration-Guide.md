@@ -45,8 +45,8 @@ Detailed process:
 
 **License Agreement**
  * Select
-    ** [x] I accept the agreement
-    ** [ ] I do not accept the agreement
+   * [x] I accept the agreement
+   * [ ] I do not accept the agreement
  * click [next]
  
 **Information**
@@ -60,14 +60,14 @@ Detailed process:
  * Browse to your preferred start menu folder
  * click [Next>]
 
-** Select Additional Tasks **
+** Select Additional Tasks**
 * Select 
-  ** [ ] Create a desktop icon 
-  ** [X] **Update executable search path (IMPORTANT!)**
-  ** [ ] Associate supported file extensions
-  ** [ ] Install PerlMagick for ActiveState Perl v...
-  ** [ ] Install ImageMagickObject OLE Control for VBscript, Visual Basic, and WSH
- * click [Next>]
+    * [ ] Create a desktop icon 
+    * [X] **Update executable search path (IMPORTANT!)**
+    * [ ] Associate supported file extensions
+    * [ ] Install PerlMagick for ActiveState Perl v...
+    * [ ] Install ImageMagickObject OLE Control for VBscript, Visual Basic, and WSH
+* click [Next>]
 
 **Ready to Install**
  * Check your selected folders
@@ -85,6 +85,50 @@ Detailed process:
 For more informations refer to http://www.graphicsmagick.org/INSTALL-windows.html
 
 ## 2. Add a comparison configuration
+In your config.xml file you can edit the comparison configuration.
+Each comparisonConfiguration has the following settings:
+* **name**: Name of this specific comparison. The name gets displayed in the comparison selection menu.
+* **baseBranchName**: Name of the base Branch. The other build gets compared to the build of this branch.
+* **comparisonBranchName**: Name of the comparison branch. This branch gets compared to the base branch.
+* **comparisonBuildName**: Name of the comparison build. This build gets compared.
+ * It is possible to compare to the following comparisons:
+   * last successful: The last successfull build gets compared
+    * most recent: The most recent build gets compared
+    * the original buildname. For example '2014-01-20'
 
+Refer to the glossary for further details: https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/glossary.md
+
+   ```
+    ...
+    <branchAliases/>
+    <comparisonConfigurations>
+        <comparisonConfiguration>
+            <name>To last successful</name>
+            <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
+            <comparisonBranchName>wikipedia-docu-example</comparisonBranchName>
+            <comparisonBuildName>last successful</comparisonBuildName>
+        </comparisonConfiguration>
+        <comparisonConfiguration>
+            <name>To most recent</name>
+            <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
+            <comparisonBranchName>Production</comparisonBranchName>
+            <comparisonBuildName>most recent</comparisonBuildName>
+        </comparisonConfiguration>
+        <comparisonConfiguration>
+            <name>To Projectstart</name>
+            <baseBranchName>wikipedia-docu-example-dev</baseBranchName>
+            <comparisonBranchName>Production</comparisonBranchName>
+            <comparisonBuildName>2014-01-20</comparisonBuildName>
+        </comparisonConfiguration>
+    </comparisonConfigurations>
+    <labelConfigurations/>
+    ...
+   ```
 
 ## 3. (Re-)import the configured build
+To start the build comparison you have to options:
+* Reimport an existing build:
+   * Scenario Viewer > Manage > Click on the reimport symbol next to the preferred build
+* Restart the scenarioo-server. The builds get compared on server startup.
+
+In feature versions, there might be the possibility to start and configure comparisons in the web client.

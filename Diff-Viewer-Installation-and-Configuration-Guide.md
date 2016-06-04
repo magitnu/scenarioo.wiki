@@ -2,9 +2,11 @@
 This guide describes how you can set up the Diff Viewer feature.
 The Diff Viewer feature makes it possible to compare two different builds to each other.
 In three easy step, you are ready to compare your own builds:
-1. Install  [GraphicsMagick] (http://www.graphicsmagick.org/)
-2. Add a comparison configuration
-3. (Re-)import the configured build
+
+
+1. [Install  GraphicsMagick] (#1-install--graphicsmagick)
+2. [Add a comparison configuration](#2-add-a-comparison-configuration)
+3. [Start comparison](#3-start-comparison)
 
 ## 1. Install  [GraphicsMagick] (http://www.graphicsmagick.org/) 
 The GraphicsMagick Image Processing System calls itself the the swiss army knife of image processing.
@@ -98,6 +100,7 @@ Each comparisonConfiguration has the following settings:
 
 Refer to the glossary for further details: https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/glossary.md
 
+Sample configuration:
    ```
     ...
     <branchAliases/>
@@ -125,7 +128,7 @@ Refer to the glossary for further details: https://github.com/magitnu/scenarioo/
     ...
    ```
 
-## 3. (Re-)import the configured build
+## 3. Start comparison
 To start the build comparison you have to options:
 * Reimport an existing build:
    * Scenario Viewer > Manage > Click on the reimport symbol next to the preferred build

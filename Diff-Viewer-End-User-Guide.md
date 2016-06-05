@@ -13,7 +13,7 @@ Try out the following possibilites in your own environment or on our [Demo Site]
 * At least one build should have been compared to generate Diff Information data
 
 ##Select a comparison
-If all the [preconditions] (#Preconditions) are met, you can start the Diff Viewer feature by selecting a comparison in the comparison menu. The comparison menu is located in the header next to the build selection menu. The name of the comparison was defined during the [comparison configuration](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-Installation-and-Configuration-Guide#2-add-a-comparison-configuration)
+If all the [preconditions] (#Preconditions) are met, you can start the Diff Viewer feature by selecting a comparison in the comparison menu. The comparison menu is located in the header next to the build selection menu. The name of the comparison was defined during the [comparison configuration](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-Installation-and-Configuration-Guide#2-add-a-comparison-configuration). If no comparison menu is shown, then no comparison is available or the [preconditions] (#Preconditions) are not fullfilled.
 
 You can change the selected comparison at any time, on every layer. It does not matter if you are on the page view or on the use case overview. The Diff Viewer will show the difference between the two builds immediately. The selected comparison will be stored in your browser. Therefore you can reload the page without loosing your selected comparison.
 

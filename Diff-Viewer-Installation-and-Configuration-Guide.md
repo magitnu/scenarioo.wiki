@@ -7,10 +7,10 @@ In three easy step, you are ready to compare your own builds:
 1. [Install  GraphicsMagick] (#1-install--graphicsmagick)
 2. [Add a comparison configuration](#2-add-a-comparison-configuration)
 3. [Start comparison](#3-start-comparison)
+4. [Delete a comparison](#4-delete-a-comparison)
 
 ## 1. Install  [GraphicsMagick] (http://www.graphicsmagick.org/) 
-The GraphicsMagick Image Processing System calls itself the the swiss army knife of image processing.
-It is used in the Diff Viewer feature for performant screenshot comparisons.
+The [GraphicsMagick Image Processing System](http://www.graphicsmagick.org/) calls itself the the swiss army knife of image processing. It is used by Diff Viewer feature to perform screenshot comparisons.
 
 ### Installation on Linux
 Simply run the following command:
@@ -30,7 +30,6 @@ If there is any error, add the ppa:dhor/myway repository:
 
 For more informations refer to http://www.graphicsmagick.org/INSTALL-unix.html
 
-http://www.graphicsmagick.org/INSTALL-unix.html
 
 ### Installation on Windows
 Download and run the latest GraphicsMagick installer for Windows with administrator privilieges.
@@ -38,7 +37,7 @@ https://sourceforge.net/projects/graphicsmagick/files/latest/download?source=fil
 
 Follow the installation Guide:
 * You can leave the default settings.
-* After the installation reopen all cmd windows or eclipse, so that they get the new path variables.
+* After copmleting the installation, reopen all console windows/eclipse, so that they load the updated path variable.
 
 Detailed process:
 
@@ -88,6 +87,10 @@ For more informations refer to http://www.graphicsmagick.org/INSTALL-windows.htm
 
 ## 2. Add a comparison configuration
 In your config.xml file you can edit the comparison configuration.
+It is possible to add one or more comparison configurations. On each import, all the configured comparisons get compared.
+You can delete a comparisonConfiguration, then it will not be compared in the feature. 
+The old comparisons will not be deleted automatically. Check out [Delete a comparison](#4-delete-a-comparison) for further details.
+
 Each comparisonConfiguration has the following settings:
 * **name**: Name of this specific comparison. The name gets displayed in the comparison selection menu.
 * **baseBranchName**: Name of the base Branch. The other build gets compared to the build of this branch.
@@ -136,9 +139,18 @@ Sample configuration:
    ```
 
 ## 3. Start comparison
-To start the build comparison you have to options:
+To start the build comparison you have two options:
 * Reimport an existing build:
    * Scenario Viewer > Manage > Click on the reimport symbol next to the preferred build
 * Restart the scenarioo-server. The builds get compared on server startup.
 
 In feature versions, there might be the possibility to start and configure comparisons in the web client.
+
+## 4. Delete a comparison
+All comparisons are stored in the following folder:
+>scenarioo-application-data\diffViewer
+
+To delete a comparison you only have to delete the appropriate folder. 
+You have the following options:
+* Delete all the comparisons at once
+* Delete selected comparisons

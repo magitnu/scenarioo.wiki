@@ -9,6 +9,8 @@ In three easy step, you are ready to compare your own builds:
 3. [Start comparison](#3-start-comparison)
 4. [Delete a comparison](#4-delete-a-comparison)
 
+You are now ready to use the Diff Viewer feature. 
+Check out the [Diff Viewer End User Guide](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-End-User-Guide) for further Details.
 ## 1. Install  [GraphicsMagick] (http://www.graphicsmagick.org/) 
 The [GraphicsMagick Image Processing System](http://www.graphicsmagick.org/) calls itself the the swiss army knife of image processing. It is used by Diff Viewer feature to perform screenshot comparisons.
 

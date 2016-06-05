@@ -146,6 +146,11 @@ To start the build comparison you have two options:
    * Scenario Viewer > Manage > Click on the reimport symbol next to the preferred build
 * Restart the scenarioo-server. The builds get compared on server startup.
 
+If any problems occur during the comparison, check out the log file for detailed error information.
+You can find the log file in the following place:
+
+> scenarioo-application-data\diffViewer\\\<baseBranchName>\\\<baseBuildName>\\\<comparisonName>\comparison.derived.log
+
 In feature versions, there might be the possibility to start and configure comparisons in the web client.
 
 ## 4. Delete a comparison

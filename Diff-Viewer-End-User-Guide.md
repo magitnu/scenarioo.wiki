@@ -9,7 +9,7 @@ Try out the following possibilites in your own environment or on our [Demo Site]
 
 
 ##Preconditions
-* Make sure your scenarioo-server has the appropriate Diff Viewer configuration as descirbed in the [Diff Viewer Installation and Configuration Guide](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-Installation-and-Configuration-Guide)
+* Make sure your scenarioo-server has the appropriate Diff Viewer configuration as described in the [Diff Viewer Installation and Configuration Guide](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-Installation-and-Configuration-Guide)
 * At least one build should have been compared to generate Diff Information data
 
 ##Select a comparison

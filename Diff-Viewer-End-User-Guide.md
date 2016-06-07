@@ -1,6 +1,6 @@
 #Diff Viewer End User Guide
 This guide describes how to use the Scenarioo Diff Viewer feature.
-The Diff Viewer feature makes it possible to compare two different builds to each other.
+The Diff Viewer feature makes it possible to compare two different builds against each other.
 Try out the following possibilites in your own environment or on our [Demo Site](http://demo.scenarioo.org/scenarioo-fork-diffviewer/)
 * [Select a comparison] (#select-a-comparison)
 * [Interpret changes] (#interpret-changes)

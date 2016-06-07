@@ -1,6 +1,6 @@
 #Diff Viewer Installation and Configuration Guide
 This guide describes how you can set up the Diff Viewer feature.
-The Diff Viewer feature makes it possible to compare two different builds to each other.
+The Diff Viewer feature makes it possible to compare two different builds against each other.
 In three easy step, you are ready to compare your own builds:
 
 
@@ -9,10 +9,10 @@ In three easy step, you are ready to compare your own builds:
 3. [Start comparison](#3-start-comparison)
 4. [Delete a comparison](#4-delete-a-comparison)
 
-You are now ready to use the Diff Viewer feature. 
+After that you are ready to use the Diff Viewer feature 
 Check out the [Diff Viewer End User Guide](https://github.com/magitnu/scenarioo/wiki/Diff-Viewer-End-User-Guide) for further Details.
 ## 1. Install  [GraphicsMagick] (http://www.graphicsmagick.org/) 
-The [GraphicsMagick Image Processing System](http://www.graphicsmagick.org/) calls itself the the swiss army knife of image processing. It is used by Diff Viewer feature to perform screenshot comparisons.
+The [GraphicsMagick Image Processing System](http://www.graphicsmagick.org/) calls itself the swiss army knife of image processing. It is used by Diff Viewer feature to perform screenshot comparisons.
 
 ### Installation on Linux
 Simply run the following command:
@@ -34,8 +34,10 @@ For more informations refer to http://www.graphicsmagick.org/INSTALL-unix.html
 
 
 ### Installation on Windows
-Download and run the latest GraphicsMagick installer for Windows with administrator privilieges.
-https://sourceforge.net/projects/graphicsmagick/files/latest/download?source=files
+Download and run the GraphicsMagick installer for Windows with administrator privilieges.
+Diff Viewer is successfully tested with GraphicsMagick Version 1.3.23:
+ftp://ftp.graphicsmagick.org/pub/GraphicsMagick/windows/GraphicsMagick-1.3.22-windows-source.7z
+
 
 Follow the installation Guide:
 * You can leave the default settings.
@@ -95,9 +97,9 @@ The old comparisons will not be deleted automatically. Check out [Delete a compa
 
 Each comparisonConfiguration has the following settings:
 * **name**: Name of this specific comparison. The name gets displayed in the comparison selection menu.
-* **baseBranchName**: Name of the base Branch. The other build gets compared to the build of this branch.
-* **comparisonBranchName**: Name of the comparison branch. This branch gets compared to the base branch.
-* **comparisonBuildName**: Name of the comparison build. This build gets compared.
+* **baseBranchName**: Name of the base Branch. The comparison build gets only compared to the builds of this branch. It is possible to use branch aliases. 
+* **comparisonBranchName**: Name of the comparison branch.
+* **comparisonBuildName**: Name of the comparison build. This build gets compared to all builds in the defined baseBranch.
  * It is possible to compare to the following comparisons:
    * last successful: The last successfull build gets compared
     * most recent: The most recent build gets compared

@@ -1,4 +1,4 @@
-#Diff Viewer End User Guide
+i#Diff Viewer End User Guide
 This guide describes how to use the Scenarioo Diff Viewer feature.
 The Diff Viewer feature makes it possible to compare two different builds to each other.
 Try out the following possibilites in your own environment or on our [Demo Site](http://demo.scenarioo.org/scenarioo-fork-diffviewer/)
@@ -62,7 +62,7 @@ Single page view
 ![StepSInglePageView](https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/images/EndUserGuide/StepSinglePage.png)
 
 **Naming**
-* **Base screenshot:** The screenshot of the selected build
+* **Selected screenshot:** The screenshot of the selected build
 * **Comparison screenshot:** The screenshot of the selected comparison build
 
 Refer to the [glossary](https://github.com/magitnu/scenarioo/blob/develop/documentation/diff-viewer/glossary.md) for further details: 
@@ -70,9 +70,9 @@ Refer to the [glossary](https://github.com/magitnu/scenarioo/blob/develop/docume
 **Options**
 * **Side by side view:** Show the screenshots next to each other
 * **Single page view:** Show one large screenshot
-* **Show highlights:** Highlight differences between the screenshot in red
+* **Show highlights:** Highlight differences between the screenshot
 * **Hide highlights:** Do not show the highlighting
-* **Switch to base screenshot:** Show the base screenshot in large
+* **Switch to selected screenshot:** Show the selected screenshot in large
 * **Switch to comparison screenshot:** Show the comparison screenshot in large
 
 

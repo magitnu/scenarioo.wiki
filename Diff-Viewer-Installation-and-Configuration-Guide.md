@@ -14,6 +14,8 @@ After that you are ready to use the Diff Viewer feature. Check out the [Diff Vie
 The [GraphicsMagick Image Processing System](http://www.graphicsmagick.org/) calls itself the swiss army knife of image processing. It is used by Diff Viewer feature to perform screenshot comparisons.
 
 ### Installation on Linux
+Diff Viewer is successfully tested on Ubuntu 14.04.3 LTS with GraphicsMagick Version 1.3.18:
+
 Simply run the following command:
 
    ```
@@ -29,18 +31,18 @@ If there is any error, add the ppa:dhor/myway repository:
    sudo apt-get install graphicsmagick
    ```
 
-For more informations refer to http://www.graphicsmagick.org/INSTALL-unix.html
+For more information refer to http://www.graphicsmagick.org/INSTALL-unix.html
 
 
 ### Installation on Windows
-Download and run the GraphicsMagick installer for Windows with administrator privilieges.
-Diff Viewer is successfully tested with GraphicsMagick Version 1.3.23:
+Download and run the GraphicsMagick installer for Windows with administrator privileges.
+Diff Viewer is successfully tested on Windows 10 with GraphicsMagick Version 1.3.23:
 ftp://ftp.graphicsmagick.org/pub/GraphicsMagick/windows/GraphicsMagick-1.3.22-windows-source.7z
 
 
 Follow the installation Guide:
 * You can leave the default settings.
-* After copmleting the installation, reopen all console windows/eclipse, so that they load the updated path variable.
+* After completing the installation, reopen all console windows/eclipse, so that they load the updated path variable.
 
 Detailed process:
 
@@ -86,7 +88,7 @@ Detailed process:
 
 **Reopen all cmd windows or eclipse, so that they get the new path variables**
 
-For more informations refer to http://www.graphicsmagick.org/INSTALL-windows.html
+For more information refer to http://www.graphicsmagick.org/INSTALL-windows.html
 
 ## 2. Add a comparison configuration
 In your config.xml file you can edit the comparison configuration.
@@ -100,7 +102,7 @@ Each comparisonConfiguration has the following settings:
 * **comparisonBranchName**: Name of the comparison branch.
 * **comparisonBuildName**: Name of the comparison build. This build gets compared to all builds in the defined baseBranch.
  * It is possible to compare to the following comparisons:
-   * last successful: The last successfull build gets compared
+   * last successful: The last successful build gets compared
     * most recent: The most recent build gets compared
     * the original buildname. For example '2014-01-20'
 
@@ -145,7 +147,8 @@ Sample configuration:
 To start the build comparison you have two options:
 * Reimport an existing build:
    * Scenario Viewer > Manage > Click on the reimport symbol next to the preferred build
-* Restart the scenarioo-server. The builds get compared on server startup.
+   * NOTE: The "Import & Update Builds" Button will only start a comparison if a build gets imported for the first time
+* Restart the scenarioo-server. The new builds are getting compared on server startup right after the import.
 
 If any problems occur during the comparison, check out the log file for detailed error information.
 You can find the log file in the following place:
@@ -162,3 +165,19 @@ To delete a comparison you only have to delete the appropriate folder.
 You have the following options:
 * Delete all the comparisons at once
 * Delete selected comparisons
+
+A filestructure as example:
+
+* [Root Folder]
+ * [branchName1]
+   * [buildName1]
+     * [useCaseName1]
+       * [scenarioName1]
+         * ...
+ * [branchName2]
+ * [scenarioo-application-data]
+   * [diffViewer]   <---- Delete this folder to remove all comparisons
+     * [baseBranchName1]   <---- Delete this folder to remove all comparisons from one branch
+       * [baseBuildName1]     <---- Delete this folder to remove all comparisons from one build
+         * [comparisonName1]     <---- Delete this folder to remove a specific comparison
+ * builds.states.derived.xml

@@ -176,8 +176,8 @@ A filestructure as example:
          * ...
  * [branchName2]
  * [scenarioo-application-data]
-   * [diffViewer]   <---- Delete this folder to remove all comparisons
-     * [baseBranchName1]   <---- Delete this folder to remove all comparisons from one branch
-       * [baseBuildName1]     <---- Delete this folder to remove all comparisons from one build
-         * [comparisonName1]     <---- Delete this folder to remove a specific comparison
+   * [diffViewer] > Delete this folder to remove all comparisons
+     * [baseBranchName1] > Delete this folder to remove all comparisons from one branch
+       * [baseBuildName1] > Delete this folder to remove all comparisons from one build
+         * [comparisonName1] > Delete this folder to remove a specific comparison
  * builds.states.derived.xml

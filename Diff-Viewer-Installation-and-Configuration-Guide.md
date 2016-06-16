@@ -155,7 +155,7 @@ You can find the log file in the following place:
 
 > scenarioo-application-data\diffViewer\\\<baseBranchName>\\\<baseBuildName>\\\<comparisonName>\comparison.derived.log
 
-In feature versions, there might be the possibility to start and configure comparisons in the web client.
+In future versions, there might be the possibility to start and configure comparisons in the web client.
 
 ## 4. Delete a comparison
 All comparisons are stored in the following folder:
